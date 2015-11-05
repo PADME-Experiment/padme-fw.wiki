@@ -4,4 +4,4 @@ Welcome to the Padme software wiki!
 
 Here you can find information about all the software packages used by the [PADME collaboration](http://www.lnf.infn.it/acceleratori/padme/)
 
-- [[Obtaining the Software|Obtaining the Software]]
+- [[Installing the Software|Installing the Software]]
