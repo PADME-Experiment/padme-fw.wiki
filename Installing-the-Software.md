@@ -4,4 +4,4 @@ From any machine where git is installed:
 
     git clone https://github.com/eleonardi/padme <mydir>
 
-If \<mydir\> is omitted, the padme directory is created inside the current directory.
+If \<mydir\> is omitted, a directory named "padme" is created inside the current directory.
