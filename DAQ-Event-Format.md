@@ -10,7 +10,7 @@ Version 1 is the first version used to write data after the CAEN corrections. Th
 ![DAQ Event Format v1](http://www.lnf.infn.it/~leonardi/padme/img/DAQEventStructureV1.png)
 
 ###Version 2###
-Version 2 is a simple modification of Version 1 where the "Board Id" event field was expanded from the CAEN native 5 bits to 8 bits to allow the use of up to 256 DAQ boards.
+Version 2 is a simple modification of Version 1 where the "Board Id" event field was expanded from the CAEN native 5 bits to 8 bits to allow the use of up to 256 DAQ boards. This format is in use since November 6, 2015.
 
 ![DAQ Event Format v2](http://www.lnf.infn.it/~leonardi/padme/img/DAQEventStructureV2.png)
 
