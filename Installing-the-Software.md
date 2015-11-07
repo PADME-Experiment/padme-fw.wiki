@@ -1,6 +1,6 @@
-You can obtain the lastest release of the PADME software from the main repository hosted on GitHub.
+You can obtain the lastest release of the PADME software from the [main repository](https://github.com/eleonardi/padme) hosted on [GitHub](https://github.com/).
 
-From any machine where git is installed:
+From any machine where git is installed give the following command:
 
     git clone https://github.com/eleonardi/padme <mydir>
 
