@@ -45,11 +45,11 @@ _Header_
 - Event Counter: progressive number of event (number of triggers) within the run
 - Event Time Tag: time of event since last reset (counter incremented at each sampling clock hit)
 - Active Channel Mask: 32 bit mask with map of active channels
-- Accepted Channel Mask: 32 bit mask with map of accepted channels
+- Accepted Channel Mask: 32 bit mask with map of accepted channels (= Active Channel Mask if 0-Suppression is not applied)
 
 _Trigger_ (repeated for each active group in Group Mask)
 
-- Start Index Cell: (???)
+- Start Index Cell: Starting cell of sampled data. Used by CAEN samples correction procedure.
 - Frq: frequency at which data was sampled (00: 5GHz, 01: 2.5GHz, 10: 1GHz, 11: not used)
 - TR: trigger signal was (01) or was not (00) sampled and written to readout
 - Trigger Size: size of current trigger structure in words of 4 bytes each
@@ -58,4 +58,4 @@ _Trigger_ (repeated for each active group in Group Mask)
 
 _Channel_ (repeated for each accepted channel in Accepted Channel Mask)
 
- -Sample n: value of sample n of current channel (short)
+- Sample n: value of sample n of current channel (short)
