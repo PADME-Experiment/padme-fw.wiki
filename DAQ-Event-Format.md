@@ -32,9 +32,7 @@ Version 2 is a simple modification of Version 1 where the "Board Id" event field
 - End of File Time Tag: time in seconds from the epoch when the file was closed
 - Event Structure (repeated for each event in file)
 
-**Event Structure**
-
-_Header_
+**Event Structure - _Header_**
 
 - Initial pattern: 1110 (0xE)
 - Event Size: total size of current event data structure in words of 4 bytes each
@@ -47,7 +45,7 @@ _Header_
 - Active Channel Mask: 32 bit mask with map of active channels
 - Accepted Channel Mask: 32 bit mask with map of accepted channels (= Active Channel Mask if 0-Suppression is not applied)
 
-_Trigger_ (repeated for each active group in Group Mask)
+**Event Structure - _Trigger_** (repeated for each active group in Group Mask)
 
 - Start Index Cell: Starting cell of sampled data. Used by CAEN samples correction procedure.
 - Frq: frequency at which data was sampled (00: 5GHz, 01: 2.5GHz, 10: 1GHz, 11: not used)
@@ -56,6 +54,6 @@ _Trigger_ (repeated for each active group in Group Mask)
 - Sample n: value of sample n of current trigger (short). Present only if TR=01
 - Trigger Time Tag: trigger arrival time since last reset (counter incremented every 8.5ns)
 
-_Channel_ (repeated for each accepted channel in Accepted Channel Mask)
+**Event Structure - _Channel_** (repeated for each accepted channel in Accepted Channel Mask)
 
 - Sample n: value of sample n of current channel (short)
