@@ -29,3 +29,15 @@ startdaq_mode | 0 | Method used to start/stop the run. 0: SW controlled (use sta
 trigger_mode | 1 | Trigger mode. 0: external trigger (not precise) - 1: fast trigger (preferred) - 2: SW trigger (not implemented yet)
 trigger_iolevel | NIM | Trigger IO level used. Can be NIM or TTL
 group_enable_mask | 0xf | 4 bits mask to choose which channel groups will be read
+channel_enable_mask | 0xffffffff | 32 bits mask to choose which channel will be written to output file
+offset_global | 0x5600 | Global DC offset (used for all channels unless offset_ch is specified)
+offset_ch [ch] | [=offset_global] | Per channel DC offset
+post_trigger_size | 65 | start time of DAQ window wrt trigger time
+max_num_events_blt | 128 | maximum number of events to keep in the board buffer
+zero_suppression | 0 | Choos zero-suppresion algorithm to apply. 0: no zero-suppression, 1: standard
+zs1_head | 80 | (zero_suppression=1) First [zs1_head] samples are used to compute [mean] and [RMS]
+zs1_tail | 30 | (zero_suppression=1) Last [zs1_tail] samples are ignored when applying zero-suppression
+zs1_nsigma | 3. | (zero_suppression=1) Threshold set at [mean]-[zs1_nsigma]*[RMS]
+zs1_nabovethr | 4 | (zero_suppression=1) Require at least [zs1_nabovethr] consecutive samples above threshold to accept the event
+drs4corr_enable | 1 | Control application of DRS4 corrections from CAEN. 0:disabled - 1:enabled
+daq_loop_delay | 100000 | Delay in usec between two consecutive polls of the board for new events
