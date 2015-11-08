@@ -13,7 +13,7 @@ where \<config file\> contains a list of configuration parameters in the form "*
 The available parameters are:
 
  Parameter | Default value | Description
-:---------:|:-------------:|:------------
+:---------:|:-------------:| ------------
 quit_file | run/quit | "Quit" tag file: when found PadmeDAQ will stop DAQ and exit
 start_file | run/start | "Start" tag file: when found PadmeDAQ will start DAQ (SW controlled DAQ only)
 initok_file | run/initok.b00 | "Init OK" tag file, created by PadmeDAQ when initialization is succesfully completed (used by RunControl)
