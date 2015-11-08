@@ -41,3 +41,6 @@ zs1_nsigma | 3. | (zero_suppression=1) Threshold set at [mean]-[zs1_nsigma]*[RMS
 zs1_nabovethr | 4 | (zero_suppression=1) Require at least [zs1_nabovethr] consecutive samples above threshold to accept the event
 drs4corr_enable | 1 | Control application of DRS4 corrections from CAEN. 0:disabled - 1:enabled
 daq_loop_delay | 100000 | Delay in usec between two consecutive polls of the board for new events
+file_max_duration | 900 | Maximum duration in sec for an output file. After this time the output file is closed and a new one is opened
+file_max_size | 1073741824 (=1GiB) | Maximum size in Bytes for an output file. When this size is reached the output file is closed and a new one is opened
+file_max_events | 100000 | Maximum number of events to write to an output file. After these events are written the output file is closed and a new one is opened
