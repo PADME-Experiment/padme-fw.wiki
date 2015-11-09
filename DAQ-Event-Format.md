@@ -1,5 +1,5 @@
 ##DAQ Event Format##
-The DAQ Event format is used by the PadmeDAQ program to write the events read from the V1742 ADC boards .
+The DAQ Event format is used by the PadmeDAQ program to write events read from the V1742 ADC boards .
 
 ###Version 0###
 Version 0 is the native uncorrected format with which data are read from the V1742 ADC board. This DAQ event format was used in the June 2015 test beam at BTF and is fully documented in the board manual available from the [CAEN site](http://www.caen.it/csite/CaenProd.jsp?parent=11&idmod=661).
