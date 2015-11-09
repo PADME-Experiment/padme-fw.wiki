@@ -38,7 +38,7 @@ Version 2 is a simple modification of Version 1 where the "Board Id" event field
 - Event Size: total size of current event data structure in words of 4 bytes each
 - Board Id: PADME board identifier (0:255)
 - LVDS Pattern: bit pattern latched on the V1742 LVDS I/O when trigger arrives
-- Status: event status (4 bits: b0:[0:empty|1:has data], b1:[0Sup 0:off|1:on], b2,b3:reserved)
+- Status: event status (4 bits: b0:[Event has data 0:no|1:yes], b1:[DRS4corr 0:off|1:on], b2:[0Supp 0:off|1:on], b3:reserved)
 - Group Mask: 4 bit mask with map of active groups
 - Event Counter: progressive number of event (number of triggers) within the run
 - Event Time Tag: time of event since last reset (counter incremented at each sampling clock hit)
