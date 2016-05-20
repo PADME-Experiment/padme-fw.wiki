@@ -7,7 +7,7 @@ From any machine where git is installed give the following command:
 If \<localdir\> is omitted, a directory named "padme" is created inside the current directory.
 
 If you want to be able to commit your changes to the software, you must first register to 
-[GitHub](https://github.com/) and then send a request for acces to emanuele.leonardi@roma1.infn.it specifying the GutHub user name you created.
+[GitHub](https://github.com/), create and register a ssh key (see HowTo guide below for details), and then send a request for acces to emanuele.leonardi@roma1.infn.it specifying the GutHub user name you created.
 
 After the registration is completed, you can get a copy of the PADME software with the command:
 
