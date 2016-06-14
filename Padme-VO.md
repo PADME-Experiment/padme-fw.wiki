@@ -12,6 +12,6 @@ The PADME experiment's VO is called **vo.padme.org** and is managed via a VOMS (
 
 ### Joining the PADME VO
 
-In order to join ther PADME VO each user must first obtain a GRID-enabled certificate and install it in their browser. Instructions on how to do this depend the user's home institute. INFN users can refer to [[this page|INFN Grid Certificate]].
+In order to join ther PADME VO each user must first obtain a GRID-enabled certificate and install it in their browser. Instructions on how to do this depend on the user's home institute. INFN users can refer to [[this page|INFN Grid Certificates]].
 
 Once obtained the certificate the user can go to the [VOMS registration page](https://voms2.cnaf.infn.it:8443/voms/vo.padme.org) using the GRID-enabled certificate for authentication and request to become member of the VO.
