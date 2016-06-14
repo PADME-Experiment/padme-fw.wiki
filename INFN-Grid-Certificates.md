@@ -15,6 +15,6 @@ Procedura da seguire:
 * Selezionare "Request Certificate"
 * L'emissione del certificato avverrà immediatamente.
 
-N.B. se si sta usando il browser Firefox, il nuovo certificato sarà installato automaticamente nel browser. Per altri browser è necessario scaricare e installare il certificato manualmente.
+N.B. se si sta usando il browser Firefox, il nuovo certificato sarà installato automaticamente nel browser. Per altri browser è necessario scaricare il certificato e installarlo nel repository dei certificati del nodo (su Windows 7/8/10 è sufficiente fare doppio-click sull'archivio P12 del certificato e selezionare "Personale" come cartella in cui inserirlo).
 
 Nella stessa pagina di richiesta è possibile verificare lo stato dei certificati richiesti, scaricarli e revocarli in caso di smarrimento.
