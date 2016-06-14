@@ -8,7 +8,7 @@ Before you can start using grid resources, you have to join one of these organiz
 
 ### The PADME VO
 
-The PADME experiment's VO is called **vo.padme.org** and is managed via a VOMS (VO membership service) hosted at INFN-CNAF.
+The PADME experiment's VO is called **vo.padme.org** and is managed via a VOMS (VO membership service) hosted at INFN-CNAF in Bologna (Italy).
 
 ### Joining the PADME VO
 
