@@ -7,4 +7,5 @@ Here you can find information about all the software packages used by the [PADME
 - [[Installing the Software|Installing the Software]]
 - [[PadmeDAQ|PadmeDAQ]]
 - [[DAQ Event Format|DAQ Event Format]]
+- [[The PADME VO|Padme VO]]
 - [Useful Git HowTo guide from the NA62 Collaboration](http://sergiant.web.cern.ch/sergiant/NA62FW/html/githowto.html)
