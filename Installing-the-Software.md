@@ -17,4 +17,6 @@ You can find a useful Git HowTo guide, explaining most standard use cases, here:
 
 [http://sergiant.web.cern.ch/sergiant/NA62FW/html/githowto.html](http://sergiant.web.cern.ch/sergiant/NA62FW/html/githowto.html)
 
+As stated in the HowTo guide, please make sure to switch tot the "develop" branch before making any change to the code.
+
 N.B. In order to run the PadmeDAQ software you need a [CAEN A3818 optical controller](http://www.caen.it/csite/CaenProd.jsp?parent=51&idmod=627) and the [CAENDigitizer](http://www.caen.it/csite/CaenProd.jsp?parent=38&idmod=717) and [CAENComm](http://www.caen.it/csite/CaenProd.jsp?parent=38&idmod=684) libraries installed on your computer.
