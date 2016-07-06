@@ -15,8 +15,7 @@ After the registration is completed, you can get a copy of the PADME software wi
     git clone ssh://<your_github_username>@github.com/PADME-Experiment/padme-fw <localdir>
 
 You can find a useful Git HowTo guide, explaining most standard use cases, here:
-
-[http://sergiant.web.cern.ch/sergiant/NA62FW/html/githowto.html](http://sergiant.web.cern.ch/sergiant/NA62FW/html/githowto.html)
+[https://na62-sw.web.cern.ch/sites/na62-sw.web.cern.ch/files/doxygen/githowto.html](https://na62-sw.web.cern.ch/sites/na62-sw.web.cern.ch/files/doxygen/githowto.html)
 
 As stated in the HowTo guide, please make sure to create a new branch based on "develop" and switch to it before making any change to the code.
 
