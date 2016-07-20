@@ -12,7 +12,7 @@ and then apply to join the PADME-Experiment developers team by sending a "reques
 
 After the registration is completed, you can get a copy of the PADME software with the command:
 
-    git clone ssh://<your_github_username>@github.com/PADME-Experiment/padme-fw <localdir>
+    git clone ssh://git@github.com/PADME-Experiment/padme-fw.git <localdir>
 
 You can find a useful Git HowTo guide, explaining most standard use cases, here:
 [https://na62-sw.web.cern.ch/sites/na62-sw.web.cern.ch/files/doxygen/githowto.html](https://na62-sw.web.cern.ch/sites/na62-sw.web.cern.ch/files/doxygen/githowto.html)
