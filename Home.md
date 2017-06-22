@@ -9,6 +9,6 @@ Here you can find information about all the software packages used by the [PADME
 - [[DAQ Event Format|DAQ Event Format]]
 - [[The PADME VO|Padme VO]]
 - [[PADME on the Grid|Padme Grid]]
-- [[MonteCarlo Production|MC Prod]]
+- [[MonteCarlo Production|MonteCarlo Production]]
 - [Useful Git HowTo guide from the NA62 Collaboration](https://na62-sw.web.cern.ch/sites/na62-sw.web.cern.ch/files/doxygen/githowto.html)
 - [Old link for the Git HowTo guide](http://sergiant.web.cern.ch/sergiant/NA62FW/html/githowto.html)
