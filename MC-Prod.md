@@ -1,0 +1,1 @@
+Divitias alius fulvo sibi congerat auro
