@@ -33,3 +33,37 @@ The production script will then:
 * when all jobs have ended, save final production information in the database and exit
 
 The current version of the production manager requires a terminal to be connected all the time. In the final version the production manager will "demonize" itself after initializing the jobs.
+
+## MC Production node configuration
+
+In order to run the PADME MC production software, nodes should be configured according to the following guidelines.
+
+### Production manager node
+
+This is generally a basic grid UI node providing the voms, gfal, and glite utility packages.
+
+The following python-related packages are required to run the production manager software:
+
+* python - version 2.3 or newer is required to use the subprocess package
+* MySQL-python - handles connection to the PadmeMCDB database
+* python-daemon - allows the production manager to demonize itself after starting the production
+
+The node must have access to the MySQL server hosting the PadmeMCDB database and the following related environment variables must be configured:
+
+* PADME_MCDB_HOST - Name of the host where the MySQL server is running
+* PADME_MCDB_PORT - Port to access the MySQL server, usually 3306
+* PADME_MCDB_USER - MySQL username with privileges on PadmeMCDB, usually padmemc
+* PADME_MCDB_PASSWD - Password for user PADME_MCDB_USER
+* PADME_MCDB_NAME - Name of the database containing MC production information, usually PadmeMCDB
+
+N.B. the official PadmeMCDB database will be hosted on the central MySQL server at LNF-IT. In order to access/update the database, a node must be included in the list of authorized nodes. (Need a procedure to add new nodes)
+
+### Worker Node
+
+In order to run the PadmeMC software, all worker nodes must have read access to the following CVMFS areas:
+
+* /cvmfs/padme.roma1.infn.it (will become /cvmfs/padme.infn.it)
+* /cvmfs/sft.cern.ch - LCG, gcc, and ROOT
+* /cvmfs/geant4.cern.ch - GEANT4
+
+As the PadmeMC output files are initially created in the job working directory, WNs must be configured to run the PADME jobs from an area providing >10GB of local disk space (this limit might grow).
