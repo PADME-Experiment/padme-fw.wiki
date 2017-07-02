@@ -59,11 +59,16 @@ The node must have access to the MySQL server hosting the PadmeMCDB database and
 
 N.B. the official PadmeMCDB database will be hosted on the central MySQL server at LNF-IT. In order to access/update the database, a node must be included in the list of authorized nodes. (Need a procedure to add new nodes)
 
+If node is used for code production and DB maintenance (e.g. DB backup), the following packages are also needed:
+
+* git - tools to interact with the PADME git repository at https://github.com/PADME-Experiment/padme-fw
+* mysql - tools to interact with the MySQl server
+
 ### Worker Node
 
 In order to run the PadmeMC software, all worker nodes must have read access to the following CVMFS areas:
 
-* /cvmfs/padme.roma1.infn.it (will become /cvmfs/padme.infn.it)
+* /cvmfs/padme.roma1.infn.it (will become /cvmfs/padme.infn.it) - grid-enabled PadmeMC software package
 * /cvmfs/sft.cern.ch - LCG, gcc, and ROOT
 * /cvmfs/geant4.cern.ch - GEANT4
 
