@@ -1,4 +1,3 @@
-N.B. The MC production package is under development and does not work yet.
 ## How to use the MonteCarlo production package
 
 Log on the production machine (to be defined) with the production account (to be defined).
@@ -42,13 +41,15 @@ In order to run the PADME MC production software, nodes should be configured acc
 
 This is generally a basic grid UI node providing the voms, gfal, and glite utility packages.
 
+The production manager software can be obtained from the PADME github repository and is located in the padme-fw/PadmeMCProd directory.
+
 The following python-related packages are required to run the production manager software:
 
 * python - version 2.3 or newer is required to use the subprocess package
 * MySQL-python - handles connection to the PadmeMCDB database
 * python-daemon - allows the production manager to demonize itself after starting the production
 
-The node must have access to the MySQL server hosting the PadmeMCDB database and the following related environment variables must be configured:
+The node must have access to the MySQL server hosting the PadmeMCDB database and the following related environment variables must be defined:
 
 * PADME_MCDB_HOST - Name of the host where the MySQL server is running
 * PADME_MCDB_PORT - Port to access the MySQL server, usually 3306
