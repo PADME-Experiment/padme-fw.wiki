@@ -59,7 +59,7 @@ The node must have access to the MySQL server hosting the PadmeMCDB database and
 
 N.B. the official PadmeMCDB database will be hosted on the central MySQL server at LNF-IT. In order to access/update the database, a node must be included in the list of authorized nodes. (Need a procedure to add new nodes)
 
-If node is used for code production and DB maintenance (e.g. DB backup), the following packages are also needed:
+If the production manager node is to be used for code production and DB maintenance (e.g. DB backup), the following packages are also needed:
 
 * git - tools to interact with the PADME git repository at https://github.com/PADME-Experiment/padme-fw
 * mysql - tools to interact with the MySQl server
@@ -73,3 +73,5 @@ In order to run the PadmeMC software, all worker nodes must have read access to 
 * /cvmfs/geant4.cern.ch - GEANT4
 
 As the PadmeMC output files are initially created in the job working directory, WNs must be configured to run the PADME jobs from an area providing >10GB of local disk space (this limit might grow).
+
+To be able to copy the output files to the CNAF tape library, the voms and gfal packages must be installed on the WN.
