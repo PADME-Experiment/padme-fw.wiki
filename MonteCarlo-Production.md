@@ -62,7 +62,7 @@ N.B. the official PadmeMCDB database will be hosted on the central MySQL server 
 
 If the production manager node is to be used also for code development and DB maintenance (e.g. DB backup), the following packages are also needed:
 
-* git - tools to interact with the PADME git repository at https://github.com/PADME-Experiment/padme-fw
+* git - tools to interact with the [PADME git repository](https://github.com/PADME-Experiment/padme-fw)
 * mysql - tools to interact with the MySQl server
 
 ### Worker Node
