@@ -39,7 +39,7 @@ In order to run the PADME MC production software, nodes should be configured acc
 
 ### Production manager node
 
-The production manager software can be obtained from the PADME github repository and is located in the padme-fw/PadmeMCProd directory.https://github.com/PADME-Experiment/padme-fw
+The production manager software can be obtained from the PADME github repository and is located in the padme-fw/PadmeMCProd directory of the [main repository](https://github.com/PADME-Experiment/padme-fw) on GitHub.
 
 The production manager node can be created starting from a basic grid UI. The following additional software packages are required to run the production manager software:
 
