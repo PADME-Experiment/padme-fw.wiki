@@ -4,7 +4,7 @@ In order to use the Grid-enabled certificate for your daily work, you have to ex
 
 If you obtained your certificate through a web-based procedure, it is now stored inside the browser you used for the operation and must be exported to a PKCS 12 (.p12) file.
 
-As an example, from Firefox you must do: Preferences → Privacy & Security → View Certificates → Your Certificates → (Select your personal certificate) → Backup. During the export procedure you will be asked to provide a password to protect this file.
+As an example, from Firefox you must do: Preferences → Privacy & Security → View Certificates → Your Certificates → (Select your personal certificate) → Backup. During the export procedure you will be asked to provide a password to protect the generated file.
 
 The certificate file must now be converted from .p12 to .pem format and installed to the ~/.globus directory inside your home directory. If the ~/.globus directory does not exist, create it now.
 
