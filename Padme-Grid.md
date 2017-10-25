@@ -2,9 +2,9 @@
 
 All data collected by the PADME eperiment are available from the INFN-CNAF tape library in Bologna (Italy). These data are freely available to all members of the PADME collaboration. In order to access them you need to have a Grid-enabled certificate and be registered on the PADME VO. The procedure for this is described in [[The PADME VO|Padme VO]] page.
 
-To access the data you must be logged on any Grid-interfaced node (any Grid UI node will do, e.g. the lxplus nodes at CERN). If this is the first time you use the node for Grid access, you must install your certificate there, as described on the [[Certificate installation|Cert install]] page.
+To access the data you must be logged on any Grid-interfaced node (any Grid UI node will do, e.g. the lxplus nodes at CERN). If this is the first time you use the node for Grid access, you must install your certificate in the .globus directory, as described in the [[Certificate installation|Cert install]] page.
 
-Once the certificate is in place, you can create a PADME-enabled proxy issuing the command "voms-proxy-init --voms vo.padme.org" and giving the pass phrase you used when installing the certificate, e.g.
+Once the certificate is in place, you can create a PADME-enabled proxy by issuing the command "voms-proxy-init --voms vo.padme.org" and giving the pass phrase you used when installing the certificate:
 
     [leonardi@atlasui grid-test]$ voms-proxy-init --voms vo.padme.org
     Enter GRID pass phrase for this identity:
@@ -18,7 +18,7 @@ To access the PADME data on the INFN-CNAF tape library you can use the GFAL comm
     gfal-ls -l srm://storm-fe-archive.cr.cnaf.infn.it:8444/srm/managerv2?SFN=/padmeTape/testbeam/rawdata
     gfal-copy srm://storm-fe-archive.cr.cnaf.infn.it:8444/srm/managerv2?SFN=/padmeTape/testbeam/rawdata/2017/run_899.root file:///home/leonardi/grid-test/
 
-Computing resources on the Grid will be available to the PADME Collaboration. Initially their use will be limited to a centralized production of simulation events with PadmeMC.
+Computing resources on the Grid will also be available to the PADME Collaboration. Initially their use will be limited to a centralized production of simulation events with PadmeMC.
 
 A cvmfs area /cvmfs/padme.infn.it containing all the relevant software was created at INFN CNAF in Bologna and is distributed to all sites supporting the [[PADME VO|Padme VO]], vo.padme.org. Instructions on how to configure a site to use this area will be published here.
 
