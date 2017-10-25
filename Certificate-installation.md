@@ -15,9 +15,9 @@ Assuming that the .p12 certificate exported from your browser is called usercert
     openssl pkcs12 -in usercert.p12 -nokeys -clcerts -out ~/.globus/usercert.pem
     openssl pkcs12 -in usercert.p12 -nocerts         -out ~/.globus/userkey.pem
 
-The newly created files (usercert.pem and userkey.pem) must have access permission 400 and 444 respectively. Use chmod to change that: 
+The newly created files (usercert.pem and userkey.pem) must have access permission 444 and 400 respectively. Use chmod to change that: 
 
-    chmod 400 ~/.globus/userkey.pem
-    chmod 444 ~/.globus/usercert.pem
+     chmod 444 ~/.globus/usercert.pem
+     chmod 400 ~/.globus/userkey.pem
 
 Your certificate is now ready.
