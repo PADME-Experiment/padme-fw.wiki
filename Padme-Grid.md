@@ -2,7 +2,7 @@
 
 All data collected by the PADME eperiment are available from the INFN-CNAF tape library in Bologna (Italy). These data are freely available to all members of the PADME collaboration. In order to access them you need to have a Grid-enabled certificate and be registered on the PADME VO. The procedure for this is described in [[The PADME VO|Padme VO]] page.
 
-To access the data you must be logged on any Grid-interfaced node (any Grid UI node will do, e.g. the lxplus nodes at CERN). If this is the first time you use the node for Grid access, you must install your certificate in the .globus directory, as described in the [[Certificate installation|Cert install]] page.
+To access the data you must be logged on any Grid-interfaced node (any Grid UI node will do, e.g. the lxplus nodes at CERN). If this is the first time you use the node for Grid access, you must install your certificate in the .globus directory, as described in the [[Certificate installation|Certificate installation]] page.
 
 Once the certificate is in place, you can create a PADME-enabled proxy by issuing the command "voms-proxy-init --voms vo.padme.org" and giving the pass phrase you used when installing the certificate:
 
