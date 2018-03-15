@@ -35,7 +35,7 @@ offset_ch [ch] | [=offset_global] | Per channel DC offset
 post_trigger_size | 65 | Start time of DAQ window wrt trigger time
 max_num_events_blt | 128 | Maximum number of events to keep in the board buffer
 drs4corr_enable | 1 | Control application of DRS4 corrections from CAEN. 0:disabled - 1:enabled
-zero_suppression | 0 | Choose zero-suppresion algorithm to apply. 0: no zero-suppression, 1: standard
+zero_suppression | 0 | Choose zero-suppresion mode and algorithm to apply - Parameter value is 100*mode+algorithm with mode=(0:rejection,1:flagging) and algorithm=(0:off,1-15:algorithm to use)
 zs1_head | 80 | (zero_suppression=1) First [zs1_head] samples are used to compute [mean] and [RMS]
 zs1_tail | 30 | (zero_suppression=1) Last [zs1_tail] samples are ignored when applying zero-suppression
 zs1_nsigma | 3. | (zero_suppression=1) Threshold set at [mean]-[zs1_nsigma]*[RMS]
