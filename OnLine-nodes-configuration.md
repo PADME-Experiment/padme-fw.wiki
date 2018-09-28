@@ -1,29 +1,38 @@
-# Guide to installing and cofiguring on-line nodes with CentOS 7
+# Installing and configuring on-line nodes with CentOS 7
+
+## Initial installation
 
 Language: English (US)
+
 Network & Hostname: Switch ON Eth port connected to LNF public LAN (leave all other ports OFF for the moment)
+
 Date & Time: Europe/Rome - Network time ON - Add ntp1(2,3).lnf.infn.it NTP servers
+
 Keyboard: English (US) and Italian
 
-Installation Destination: I will configure partitioning, then:
-BIOSboot   2MiB (default)
+Installation Destination: select "I will configure partitioning", then:
+
+```BIOSboot   2MiB (default)
 swap       Depends on local memory (e.g. RAM=8GB -> 16GB). Not really needed if lots of RAM is available.
 /boot      1024MiB ext4
 /var         80GiB ext4
 /           100GiB ext4
 /home      (all the rest) ext4
+```
 
-For nodes in Control Room (8GB RAM, 512GB HD)use this partitioning:
-swap	     32GiB   	  swap
+For nodes in Control Room (8GB RAM, 512GB HD) use this partitioning:
+
+```swap	     32GiB   	  swap
 /boot	     1GiB	  ext4
 /boot/efi    1GiB	  EFI system partition
 /	     100GiB	  ext4
 /var	     20GiB	  ext4
 /home	     311GiB (all) ext4
+```
 
 On disk servers: leave big disk unconfigured here. Create one big xfs partition after OS is installed.
 
-Software Selection: Development & Creative Workstation, then select:
+Software Selection: "Development & Creative Workstation", then select:
 - Additional development
 - Compatibility libs
 - Development tools
@@ -40,62 +49,79 @@ Software Selection: Development & Creative Workstation, then select:
 - Technical writing
 
 Root password: (ask Emanuele)
+
 User: daq   (usual password, administrator) <- for DAQ nodes
+
 User: padme (usual password, administrator) <- for Control Room and Off-line nodes
 
-Reboot.
+Reboot the node.
 
 On final configuration screen (appears after reboot):
 1) accept license
 2) if node has additional network interfaces on any PADME private VLAN, enable them now:
-- Select interface and switch it ON
-- Go to advanced settings (small wheel on the bottom-right) and:
-  - Identity -> Enable "Connect automatically"
-  - IPv4 -> Enable "Use this connection only for resources on its network" (bottom)
+  - Select interface and switch it ON
+  - Go to advanced settings (small wheel on the bottom-right) and:
+    - Identity -> Enable "Connect automatically"
+    - IPv4 -> Enable "Use this connection only for resources on its network" (bottom)
 
 N.B. Network interface configuration can also be done later from:
+
 Applications -> System Tools -> Settings -> Network
-or using the line-mode tool nmtui.
+
+or using the line-mode tool `nmtui`.
 
 Update software packages to latest version (takes several minutes):
-Applications -> System Tools -> Software Updates -> Install Updates
-N.B. Huawei machines do not work with kernel 3.10.0-862(.x.x): deselect kernel packages from installation procedure.
 
---------- Proxy ------------------
+Applications -> System Tools -> Software Updates -> Install Updates
+
+N.B. Huawei machines have problems with kernel 3.10.0-862(.x.x): deselect these kernel packages from installation procedure.
+
+## Proxy configuration
 If node is not on the public network (i.e. it is only on private LNF VLANs) then configure proxy service:
+
 Applications -> System Tools -> Settings -> Network -> Network Proxy
+
 Method: Automatic
+
 Config URL: http://www.lnf.infn.it/proxy.pac
 
-Also yum must use the proxy service: edit file /etc/yum.conf and add line
-proxy=http://squid.lnf.infn.it:3128
----------------------------------
+Also yum must use the proxy service: edit file `/etc/yum.conf` and add line
 
-# Add EPEL repository as several needed packages are found there
-[root@localhost ~]# yum install http://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
+`proxy=http://squid.lnf.infn.it:3128`
 
-# If you need a specific version of the repository (?) use instead
-[root@localhost ~]# yum install http://dl.fedoraproject.org/pub/epel/7/x86_64/Packages/e/epel-release-7-11.noarch.rpm
+## Repository configuration
 
------------ CVMFS ------------
-# Install and configure CVMFS (only for nodes with public access)
+Several needed packages can be found in the EPEL repository. To add it do:
 
-[root@localhost ~] yum install https://ecsft.cern.ch/dist/cvmfs/cvmfs-release/cvmfs-release-latest.noarch.rpm
+`[root@localhost ~]# yum install http://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm`
+
+If you need a specific version of the repository (why?) use instead, e.g.
+
+`[root@localhost ~]# yum install http://dl.fedoraproject.org/pub/epel/7/x86_64/Packages/e/epel-release-7-11.noarch.rpm`
+
+## CVMFS configuration
+Install and configure CVMFS (only for nodes with public access)
+
+```[root@localhost ~] yum install https://ecsft.cern.ch/dist/cvmfs/cvmfs-release/cvmfs-release-latest.noarch.rpm
 [root@localhost ~] yum install cvmfs cvmfs-config-default
 [root@localhost ~] cvmfs_config setup
+```
 
-# Create /etc/cvmfs/default.local with content shown below
-# N.B. Re-insert CNAF proxy when it is back on
-[root@localhost ~] cat /etc/cvmfs/default.local
+Create /etc/cvmfs/default.local with content shown below. N.B. CNAF proxy should be reinserted as it is now on
+
+```[root@localhost ~] cat /etc/cvmfs/default.local
 CVMFS_REPOSITORIES=atlas.cern.ch,atlas-condb.cern.ch,grid.cern.ch
 CVMFS_HTTP_PROXY="http://atlassquid1.lnf.infn.it:3128;http://atlassquid.lnf.infn.it:3128;http://squid-cvmfs01.na.infn.it:3128;DIRECT"
 CVMFS_QUOTA_LIMIT=30000
+```
+Verify that everything works fine:
 
-[root@localhost ~] cvmfs_config probe
+```[root@localhost ~] cvmfs_config probe
 Probing /cvmfs/atlas.cern.ch... OK
 Probing /cvmfs/atlas-condb.cern.ch... OK
 Probing /cvmfs/grid.cern.ch... OK
--------------------------------
+```
+
 
 If this is a disk server, you can now create the big partition with fdisk (use xfs by preference) and mount it to /data
 
