@@ -14,9 +14,24 @@ Start RunControl client with command
 
 `./RunControl --no-gui`
 
-This will start the RunControl client in text mode. All commands will be given on this terminal.
+This will start the RunControl client in text mode. All commands will be given on this terminal. The `help` command can be used to know which commands are available at any point of the RunControl procedure.
 
-## To initialize a new run
+## Verifying and changing the setup
+
+Before starting a new run it is wise to verify which setup is currently loaded and change it if needed.
+
+```
+SEND (q or Q to Quit): get_setup
+Sending get_setup
+full201809
+SEND (q or Q to Quit): get_setup_list
+Sending get_setup_list
+['full201809', 'sac201807', 'single201810', 'target201809', 'test201806', 'test201809', 'veto201809']
+SEND (q or Q to Quit): change_setup target201809
+Sending change_setup target201809
+target201809
+```
+## Initializing a new run
 ```
 SEND (q or Q to Quit): new_run
 Sending new_run
@@ -41,14 +56,14 @@ init_ready
 ```
 Warning: the initialization procedure takes up to 2 minutes, so wait patiently.
 
-## To start a new run after initialization
+## Starting a new run after initialization
 ```
 SEND (q or Q to Quit): start_run
 Sending start_run
 Run started correctly
 run_started
 ```
-## To stop a run
+## Stopping a run
 ```
 SEND (q or Q to Quit): stop_run
 Sending stop_run
@@ -62,7 +77,7 @@ level1 0 terminate_ok
 Run terminated correctly
 terminate_ok
 ```
-## To exit from the system
+## Exiting from the system
 ```
 SEND (q or Q to Quit): shutdown
 Sending shutdown
