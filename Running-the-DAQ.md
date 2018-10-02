@@ -86,4 +86,4 @@ Server's gone. I'll take my leave as well...
 Closing socket
 ```
 ## Notes
-If initialization fails, there is a long timeout before the system will give back control to the user. This will be improved. In the meanwhile one can stop both the client and the server with CTRL-C and then apply the standard [[general cleanup procedure|DAQ Clean-up Procedure]].
+If initialization fails, there is a long timeout before the system will give back control to the user. This will be improved. In the meanwhile one can stop both the client and the server with CTRL-C and then apply the standard [[Clean-up Procedure]].
