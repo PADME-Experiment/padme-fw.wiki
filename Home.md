@@ -6,6 +6,7 @@ Here you can find information about all the software packages used by the [PADME
 
 - [[Software Requirements|Software Requirements]]
 - [[Installing the Software|Installing the Software]]
+- [[Shifter Instructions]]
 - [[Running the DAQ (preliminary)|Running the DAQ]]
 - [[PadmeDAQ|PadmeDAQ]]
 - [[DAQ Event Format|DAQ Event Format]]
