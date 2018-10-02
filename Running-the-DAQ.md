@@ -1,30 +1,22 @@
-This procedure needs three terminals logged on l0padme1 as daq. After logging on, cd to directory DAQ.
+This procedure needs two terminals logged on l0padme1 as daq. After logging on, cd to directory DAQ.
 
 **Terminal 1 (T1): RunControl server**
 
 Start RunControl server with command
 
-`./RunControl —server —interactive`
+`./RunControl --server --interactive`
 
-This will start the server leaving it connected to the current terminal
+This will start the server leaving it connected to the current terminal so that the user can see all the 
 
 **Terminal 2 (T2): RunControl client**
 
 Start RunControl client with command
 
-`./RunControl —no-gui`
+`./RunControl --no-gui`
 
-This will start the RunControl client in text mode
+This will start the RunControl client in text mode. All commands will be given on this terminal.
 
-**Terminal 3 (T3): Trigger controller**
-
-Start Trigger controller with command
-
-`./PadmeTrig.exe -c btftrig.cfg >> PadmeTrig.Log &`
-
-This will start the Trigger controller and disable all triggers
-
-**Frist step: on T2 initialize and start the new run**
+**To initialize a new run**
 ```
 SEND (q or Q to Quit): new_run
 Sending new_run
@@ -46,22 +38,15 @@ adc 0 init
 adc 0 ready
 New run initialization completed correctly
 init_ready
+```
+**To start a new run after initialization**
+```
 SEND (q or Q to Quit): start_run
 Sending start_run
 Run started correctly
 run_started
 ```
-**Second step: on T3 start the triggers**
-
-`./start_trig.sh`
-
-The run is now active.
-
-**To stop the run**
-
-On T3 `./stop_trig.sh`
-
-On T2
+**To stop a run**
 ```
 SEND (q or Q to Quit): stop_run
 Sending stop_run
@@ -76,8 +61,6 @@ Run terminated correctly
 terminate_ok
 ```
 **To exit from the system**
-
-On T2
 ```
 SEND (q or Q to Quit): shutdown
 Sending shutdown
@@ -85,3 +68,4 @@ exiting
 Server's gone. I'll take my leave as well...
 Closing socket
 ```
+N.B. If initialization fails, there is a long timeout
