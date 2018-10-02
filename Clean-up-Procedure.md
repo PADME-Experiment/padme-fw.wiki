@@ -14,7 +14,7 @@ kill 120215 120300 120387 120472 120558 120645 120732 120819 120906 120993 12107
 ```
 Please note that, as a safety measure, the kill_lvl1 and kill_nc scripts only shows the command needed to kill all Level1 and network processes. It is up to the user to copy these commands and execute them, as shown in the example.
 
-At this point issuing the `ps -fu daq` command should not show any PadmeLevel1, PadmeMerger or nc processes. If this is not the case, repeat the procedure and, if this fails, contact an expert.
+At this point issuing the `ps -fu daq` command should not show any PadmeLevel1, PadmeMerger or nc processes. If this is not the case, repeat the procedure and, if this fails again, contact an expert.
 
 ## DAQ nodes clean-up
 
@@ -32,13 +32,21 @@ kill 23567 23656 23658 23747 23833 23922 24011 24102 24192 24281 24370 24457 245
 [daq@l0padme4 DAQ]$ cd local/run
 [daq@l0padme4 run]$ rm *
 ```
-=== Logon l0padme1 as test.
+At this point issuing the `ps -fu daq` command should not show any PadmeDAQ or nc processes. If this is not the case, repeat the procedure and, if this fails again, contact an expert.
 
-> cd DAQ
-> ps -fu test
-Find PadmeTrig.exe process (if any) and kill it.
+## Trigger node clean-up
 
-> cd local/run
-Remove all files in this directory.
+Logon **l0padme1** as **daq**
+```
+[daq@l0padme1 ~]$ cd DAQ
+[daq@l0padme1 DAQ]$ ps -fu daq | grep PadmeTrig
+daq       95949  86608  0 16:36 pts/1    00:00:00 ssh -i /home/daq/.ssh/id_rsa_daq 192.168.60.2 ( /home/daq/DAQ/padme-fw/PadmeTrig/PadmeTrig.exe -c /home/daq/DAQ/runs/run_0000000_20181002_143526/cfg/run_0000000_20181002_143526_trigger.cfg )
+daq       95995  95986  0 16:36 ?        00:00:00 bash -c ( /home/daq/DAQ/padme-fw/PadmeTrig/PadmeTrig.exe -c /home/daq/DAQ/runs/run_0000000_20181002_143526/cfg/run_0000000_20181002_143526_trigger.cfg )
+daq       96072  95995  1 16:36 ?        00:00:10 /home/daq/DAQ/padme-fw/PadmeTrig/PadmeTrig.exe -c /home/daq/DAQ/runs/run_0000000_20181002_143526/cfg/run_0000000_20181002_143526_trigger.cfg
+[daq@l0padme1 DAQ]$ kill 96072
+[daq@l0padme1 DAQ]$ cd local/run
+[daq@l0padme1 run]$ rm *
+```
 
-After this you can issue the "new_run" command on RunControl client window to start a new run.
+## Notes
+When this procedure is completed you can restart the DAQ system as described in [[Running the DAQ]].
