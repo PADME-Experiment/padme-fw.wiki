@@ -12,7 +12,7 @@ kill 112873 112958 113045 113132 113217 113304 113389 113476 113563 113650 11633
 kill 120215 120300 120387 120472 120558 120645 120732 120819 120906 120993 121078 121163 121248 121333 121418 121503 121588 121675 121762 121849 121936 122023 122108 122193 122278 122365 122449 122537 122624 122711
 [daq@l1padme1 DAQ]$ kill 120215 120300 120387 120472 120558 120645 120732 120819 120906 120993 121078 121163 121248 121333 121418 121503 121588 121675 121762 121849 121936 122023 122108 122193 122278 122365 122449 122537 122624 122711
 ```
-Please note that, as a safety measure, the kill_lvl1 and kill_nc scripts only shows the command needed to kill all Level1 and network processes. It is up to the user to copy these commands and execute them, as shown in the example.
+Please note that, as a safety measure, the kill_lvl1 and kill_nc scripts only show the command needed to kill all Level1 and network processes. It is up to the user to copy these commands and execute them, as shown in the example.
 
 At this point issuing the `ps -fu daq` command should not show any PadmeLevel1, PadmeMerger or nc processes. If this is not the case, repeat the procedure and, if this fails again, contact an expert.
 
