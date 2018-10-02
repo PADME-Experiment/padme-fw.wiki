@@ -6,7 +6,7 @@ Start RunControl server with command
 
 `./RunControl --server --interactive`
 
-This will start the server leaving it connected to the current terminal so that the user can see all the 
+This will start the server leaving it connected to the current terminal so that the user can see all the log messages (useful for troubleshooting).
 
 **Terminal 2 (T2): RunControl client**
 
@@ -16,7 +16,7 @@ Start RunControl client with command
 
 This will start the RunControl client in text mode. All commands will be given on this terminal.
 
-**To initialize a new run**
+## To initialize a new run
 ```
 SEND (q or Q to Quit): new_run
 Sending new_run
@@ -39,14 +39,16 @@ adc 0 ready
 New run initialization completed correctly
 init_ready
 ```
-**To start a new run after initialization**
+Warning: the initialization procedure takes up to 2 minutes, so wait patiently.
+
+## To start a new run after initialization
 ```
 SEND (q or Q to Quit): start_run
 Sending start_run
 Run started correctly
 run_started
 ```
-**To stop a run**
+## To stop a run
 ```
 SEND (q or Q to Quit): stop_run
 Sending stop_run
@@ -60,7 +62,7 @@ level1 0 terminate_ok
 Run terminated correctly
 terminate_ok
 ```
-**To exit from the system**
+## To exit from the system
 ```
 SEND (q or Q to Quit): shutdown
 Sending shutdown
@@ -68,4 +70,5 @@ exiting
 Server's gone. I'll take my leave as well...
 Closing socket
 ```
-N.B. If initialization fails, there is a long timeout
+## Notes
+If initialization fails, there is a long timeout before the system will give back control to the user. This will be improved. In the meanwhile one can stop both the client and the server with CTRL-C and then apply the standard [[general cleanup procedure|DAQ Clean-up Procedure]].
