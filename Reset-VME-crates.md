@@ -6,7 +6,7 @@ This procedure must be done if the DAQ boards are not initialized during a new r
 
 3) Type "c" to display the crate map. 
 
-4) The "o" button both switch off and on the board, then type "o" once to turn them off, wait some seconds and turn them on again, always with the "o" button.
+4) The "o" button both switch off and on the board, then type "o" and then "↵" once to turn them off, wait some seconds and turn them on again, always with the "o" and "↵" button.
 
 5) Type "q" twice to exit, then "ctrl"+"]", and finally "quit" and "↵".
 
