@@ -38,13 +38,24 @@ Sending new_run
 Run number (next or dummy): dummy
 Sending dummy
 new_run - new run will have number 0
+```
+WARNING: for the time being, only **dummy** is supported.
+```
 Run type: TEST
 Sending TEST
 new_run - new run will have type TEST
+```
+Note: supported run types are TEST, DAQ, CALIBRATION, COSMICS, RANDOM. Uppercase is mandatory.
+```
 Shift crew: Emanuele
 Sending Emanuele
 Start of run comment: My first test run
 Sending My first test run
+```
+Both "Shift crew" and "Start of run comment" accept free format text of (almost) indefinite length. Try to be as detailed as possible in describing the run conditions (beam status, HV status, ADC boards included, special conditions, etc...).
+
+Now the run initialization procedure can start. Expect a delay of several seconds before the first message is shown.
+```
 level1 0 ready
 merger ready
 trigger ready
@@ -54,7 +65,7 @@ adc 0 ready
 New run initialization completed correctly
 init_ready
 ```
-Warning: the initialization procedure takes up to 2 minutes, so wait patiently.
+Warning: the initialization procedure for the full experiment (29 ADC boards) takes up to 2 minutes, so wait patiently.
 
 ## Starting a new run after initialization
 ```
