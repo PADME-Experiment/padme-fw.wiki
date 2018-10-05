@@ -89,6 +89,7 @@ Run terminated correctly
 terminate_ok
 ```
 ## Exiting from the system
+Use this procedure only if you want to `stop the main RunControl server`. This should be done only if the stop_run procedure fails and/or the system gets in a patological state. If you just want to stop the RunControl client (e.g. to move it to another terminal) then use the **Q** command.
 ```
 SEND (q or Q to Quit): shutdown
 Sending shutdown
@@ -98,3 +99,42 @@ Closing socket
 ```
 ## Notes
 If initialization fails, there is a long timeout before the system will give back control to the user. This will be improved. In the meanwhile one can stop both the client and the server with CTRL-C and then apply the standard [[Clean-up Procedure]].
+
+## Log files
+All active processes used in DAQ produce a log file which can be very useful to verify if the DAQ is running smoothly. All log files for a given run are stored in a single directory named after the run (e.g. `run_0000000_20181005_094240/log`). This directory is created inside the `DAQ/runs` subdirectory (i.e. `DAQ/runs/run_0000000_20181005_094240/log` for the previous example).
+
+To check if the **trigger board is correctly receiving the trigger from the BTF**:
+```
+[daq@l0padme1 log]$ tail -f run_0000000_20181005_094240_trigger.log 
+... Some setup messages ...
+2018/10/05 09:44:54 - Starting trigger generation
+- Opening output stream '/home/daq/DAQ/local/streams/run_0000000_20181005_094240/run_0000000_20181005_094240_trigger'
+Current masks: trig 0x01 busy 0x00 dummy 0x00 0x00
+- Trigger 0 0x3a418cf3f0c8fb  605388065019 0x1  233
+- Trigger 100 0x53418d0bc69413  605787952147 0x1  333 4998.588867ms 5s
+- Trigger 200 0x6c418d239c546c  606187836524 0x1  433 4998.554688ms 5s
+... Trigger number keeps growing steadly ...
+```
+To check if the **event merger is receiving data from all boards with the correct synchronization**:
+```
+[daq@l0padme1 log]$ tail -f run_0000000_20181005_094240_merger.log 
+... Some setup messages ...
+Board 26 has id 7 and SN 203
+Board 27 has id 8 and SN 187
+Board 28 has id 9 and SN 188
+- Written 100 events
+- Written 200 events
+... Number of written events keeps growing steadily ...
+```
+Any problem in the DAQ will immediately show up in the **event merger log file**. In this case the run should be stopped and the clean-up procedure should be applied before starting a new run.
+
+An example of problems linked to the **trigger board loosing packets** looks like this:
+```
+... all good up to now ...
+- Written 7000 events
+- Written 7100 events
+*** Board  0 - Board time 357818173696 less than Trigger time 394468561288: skip event and try to recover
+*** Board  0 - Board time 357838171793 less than Trigger time 394468561288: skip event and try to recover
+*** Board  0 - Board time 357878168337 less than Trigger time 394468561288: skip event and try to recover
+... problem messages keep repeating over and over ...
+```
