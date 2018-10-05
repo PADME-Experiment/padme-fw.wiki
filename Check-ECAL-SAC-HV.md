@@ -1,0 +1,6 @@
+1. Log in to ssh -XY daq@l0padme3 (pw: work-1),then type ssh admin@192.168.0.1 (pw: admin)
+2. To see all the channels, move to "Main", push "↵", select "Channels" and "↵"
+3. Move with the down arrow to see all the channels. Please **DON'T** change the values in V0set!
+4. All the channels belong to Group00. If you want to see only the SAC HV channels, use the tab button to move to the top menu, go to "Groups" and then select "Group01". To see again all the channels, use the same procedure selecting "Group00"
+6. If you need to turn off/on all the channels, use the "⇆" key to move on the top menu, go to "Groups" and select "Group mode". Move to the "Pw" area, and use the space bar to turn off/on the channels. If you only need to turn off/on SAC channels, select "Group01" as described in 4. and use the "Group mode"
+7. To exit the HV controller, use the "⇆" key to move to the top menu, go to "Main" and select "Log out", then "↵"
