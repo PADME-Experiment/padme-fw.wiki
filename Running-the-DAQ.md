@@ -126,6 +126,8 @@ Board 28 has id 9 and SN 188
 - Written 200 events
 ... Number of written events keeps growing steadily ...
 ```
+When the event merger is not synchronized with the event trigger, please check the setup: for example, if we are taking data at 50 Hz with the complete set of detectors, "full201809" is the setup to choose. Another setup at this rate could cause a de-synchronization.
+
 Any problem in the DAQ will immediately show up in the **event merger log file**. In this case the run should be stopped and the clean-up procedure should be applied before starting a new run.
 
 An example of problems linked to the **trigger board loosing packets** looks like this:
