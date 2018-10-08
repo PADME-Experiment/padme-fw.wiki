@@ -150,7 +150,7 @@ exiting
 Server's gone. I'll take my leave as well...
 Closing socket
 ```
-If the server is stuck and does not respond, it can be killed with the standard `kill` (or `kill -9` if needed) command:
+If the server gets stuck and does not respond, it can be killed with the standard `kill` (or `kill -9` if needed) command:
 ```
 [daq@l0padme1 DAQ]$ ps -fu daq | grep RunControl
 UID         PID   PPID  C STIME TTY          TIME CMD
@@ -160,7 +160,7 @@ daq      177988      1  0 10:05 ?        00:00:00 /usr/bin/python ./RunControl -
 [daq@l0padme1 DAQ]$ kill 177988
 ```
 ## Notes
-If the server get stuck or the run initialization fails, there is a long timeout before the system will give back control to the user. This will be improved. In the meanwhile one can stop both the client and the server with `CTRL-C` and/or `kill` and then apply the standard [[Clean-up Procedure]] before restarting the whole DAQ system.
+If the server gets stuck or the run initialization fails, there is a long timeout before the system will give back control to the user. This will be improved. In the meanwhile one can stop both the client and the server with `CTRL-C` and/or `kill` and then apply the standard [[Clean-up Procedure]] before restarting the whole DAQ system.
 
 ## Log files
 All active processes created during the DAQ produce individual log files which can be very useful to verify if the DAQ is running smoothly. All log files for a given run are stored in a single directory named after the run (e.g. `run_0000000_20181005_094240/log`). This directory is created inside the `DAQ/runs` subdirectory (i.e. `DAQ/runs/run_0000000_20181005_094240/log` for the previous example).
