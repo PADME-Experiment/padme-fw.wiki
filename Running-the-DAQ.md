@@ -1,4 +1,4 @@
-This procedure needs two terminals logged on l0padme1 as daq. After logging on, cd to directory DAQ.
+This procedure needs two terminals logged on **l0padme1** as **daq**. After logging on, cd to directory DAQ.
 
 **Terminal 1 (T1): RunControl server**
 
