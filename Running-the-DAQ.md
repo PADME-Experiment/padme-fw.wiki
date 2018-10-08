@@ -27,7 +27,7 @@ All output from the RunControl server process is written to the `log/RunControlS
 
 ## Starting the RunControl client
 
-The RunControl client is used to give command to the RunControl server (start a new run, stop the run, ...). To start it:
+The RunControl client is used to issue commands to the RunControl server (start a new run, stop the run, ...). To start the client:
 ```
 [daq@l0padme1 DAQ]$ ./RunControl --no-gui
 Connecting to RunControl server on host localhost port 10000
