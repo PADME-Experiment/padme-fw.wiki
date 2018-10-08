@@ -1,29 +1,68 @@
-This procedure needs two terminals logged on **l0padme1** as **daq**. After logging on, cd to directory DAQ.
+## Logging in
+To run the PADME DAQ system the shifter must log on **l0padme1** as **daq**. The **password** should be written somewhere in the Control Room (or ask anybody from the collaboration). After logging on, cd to directory **DAQ**.
+```
+[padme@padmecr4 ~]$ ssh -Y daq@l0padme1
+daq@l0padme1's password: 
+Last login: Mon Oct  8 09:39:46 2018 from padmecr4.lnf.infn.it
+[daq@l0padme1 ~]$ cd DAQ
+[daq@l0padme1 DAQ]$ 
+```
+## Starting the RunControl server
+All DAQ procedures are handled through the RunControl server. This is a daemon process running on l0padme1.
 
-**Terminal 1 (T1): RunControl server**
+To verify if the process is running:
+```
+[daq@l0padme1 DAQ]$ ps -fu daq
+UID         PID   PPID  C STIME TTY          TIME CMD
+...
+daq      177988      1  0 10:05 ?        00:00:00 /usr/bin/python ./RunControl --server
+...
+```
+If it is not running, please restart it:
+```
+[daq@l0padme1 DAQ]$ ./RunControl --server
+Starting RunControlServer in background
+```
+All output from the RunControl server process is written in the `log/RunControlServer.log` file in the DAQ directory. Looking into this file can help troubleshooting DAQ problems.
 
-Start RunControl server with command
+## Starting the RunControl client
 
-`./RunControl --server --interactive`
-
-This will start the server leaving it connected to the current terminal so that the user can see all the log messages (useful for troubleshooting).
-
-**Terminal 2 (T2): RunControl client**
-
-Start RunControl client with command
-
-`./RunControl --no-gui`
-
-This will start the RunControl client in text mode. All commands will be given on this terminal. The `help` command can be used to know which commands are available at any point of the RunControl procedure.
+The RunControl client is used to give command to the RunControl server (start a new run, stop the run, ...). To start it:
+```
+[daq@l0padme1 DAQ]$ ./RunControl --no-gui
+Connecting to RunControl server on host localhost port 10000
+SEND (q or Q to Quit):
+```
+This will start the RunControl client in text mode (a GUI is foreseen but is not available yet). All commands will be given from this terminal. The `help` command can be used to know which commands are available at any point of the RunControl procedure.
+```
+SEND (q or Q to Quit): help
+Sending help
+Available commands:
+help		Show this help
+get_state	Show current state of RunControl
+get_setup	Show current setup name
+get_setup_list	Show list of available setups
+get_board_list	Show list of boards in use with current setup
+get_board_config_daq <b>	Show current configuration of board DAQ process <b>
+get_board_config_zsup <b>	Show current configuration of board ZSUP process <b>
+get_trig_config	Show current configuration of trigger process
+get_run_number	Return last run number in DB
+change_setup <setup>	Change run setup to <setup>
+new_run		Initialize system for a new run
+shutdown		Tell RunControl server to exit (use with extreme care!)
+SEND (q or Q to Quit):
+```
 
 ## Verifying and changing the setup
 
-Before starting a new run it is wise to verify which setup is currently loaded and change it if needed. For the time being, unless told otherwise by the Run Coordinator, the correct setup is **full201809**, i.e. all boards are acquired.
-
+Before starting a new run it is wise to verify which setup is currently loaded and change it if needed. For the time being, unless told otherwise by the Run Coordinator, the correct setup is **`full201809`** which will enable all ADC boards and acquire data from all PADME detectors. Before starting any run, please make sure that the setup is correct:
 ```
 SEND (q or Q to Quit): get_setup
 Sending get_setup
 full201809
+```
+If asked by the Run Coordinator, you can change the setup:
+```
 SEND (q or Q to Quit): get_setup_list
 Sending get_setup_list
 ['full201809', 'sac201807', 'single201810', 'target201809', 'test201806', 'test201809', 'veto201809']
@@ -31,6 +70,16 @@ SEND (q or Q to Quit): change_setup target201809
 Sending change_setup target201809
 target201809
 ```
+The `change_setup` command is also used to reload a setup if any of its files did change (WARNING: only the RunCoordinator is allowed to edit the setup files):
+```
+SEND (q or Q to Quit): get_setup
+Sending get_setup
+full201809
+SEND (q or Q to Quit): change_setup full201809
+Sending change_setup full201809
+full201809
+```
+
 ## Initializing a new run
 ```
 SEND (q or Q to Quit): new_run
