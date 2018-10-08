@@ -18,7 +18,7 @@ This will start the RunControl client in text mode. All commands will be given o
 
 ## Verifying and changing the setup
 
-Before starting a new run it is wise to verify which setup is currently loaded and change it if needed. For the time being, unless told otherwise but the Run Manager, the correct setup is **full201809**, i.e. all boards are acquired.
+Before starting a new run it is wise to verify which setup is currently loaded and change it if needed. For the time being, unless told otherwise by the Run Coordinator, the correct setup is **full201809**, i.e. all boards are acquired.
 
 ```
 SEND (q or Q to Quit): get_setup
