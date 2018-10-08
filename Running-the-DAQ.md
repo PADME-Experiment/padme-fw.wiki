@@ -12,7 +12,7 @@ All DAQ procedures are handled through the RunControl server. This is a daemon p
 
 To verify if the process is running:
 ```
-[daq@l0padme1 DAQ]$ ps -fu daq
+[daq@l0padme1 DAQ]$ ps -fu daq | grep RunControl
 UID         PID   PPID  C STIME TTY          TIME CMD
 ...
 daq      177988      1  0 10:05 ?        00:00:00 /usr/bin/python ./RunControl --server
@@ -23,7 +23,7 @@ If it is not running, please restart it:
 [daq@l0padme1 DAQ]$ ./RunControl --server
 Starting RunControlServer in background
 ```
-All output from the RunControl server process is written in the `log/RunControlServer.log` file in the DAQ directory. Looking into this file can help troubleshooting DAQ problems.
+All output from the RunControl server process is written to the `log/RunControlServer.log` file in the DAQ directory. Looking into this file can help troubleshooting DAQ problems.
 
 ## Starting the RunControl client
 
