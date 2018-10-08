@@ -152,7 +152,7 @@ Closing socket
 ```
 If the server is stuck and does not respond, it can be killed with the standard `kill` (or `kill -9` if needed) command:
 ```
-[daq@l0padme1 DAQ]$ ps -fu daq
+[daq@l0padme1 DAQ]$ ps -fu daq | grep RunControl
 UID         PID   PPID  C STIME TTY          TIME CMD
 ...
 daq      177988      1  0 10:05 ?        00:00:00 /usr/bin/python ./RunControl --server
