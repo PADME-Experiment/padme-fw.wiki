@@ -33,23 +33,23 @@ The RunControl client is used to issue commands to the RunControl server (start 
 Connecting to RunControl server on host localhost port 10000
 SEND (q or Q to Quit):
 ```
-This will start the RunControl client in text mode (a GUI is foreseen but is not available yet). All commands will be given from this terminal. The `help` command can be used to know which commands are available at any point of the RunControl procedure.
+This will start the RunControl client in text mode (a GUI is foreseen but is not available yet). All commands will be given from this terminal. The `help` command can be used to get a list of available commands at any point of the RunControl procedure.
 ```
 SEND (q or Q to Quit): help
 Sending help
 Available commands:
-help		Show this help
-get_state	Show current state of RunControl
-get_setup	Show current setup name
-get_setup_list	Show list of available setups
-get_board_list	Show list of boards in use with current setup
+help		                Show this help
+get_state	                Show current state of RunControl
+get_setup	                Show current setup name
+get_setup_list	                Show list of available setups
+get_board_list	                Show list of boards in use with current setup
 get_board_config_daq <b>	Show current configuration of board DAQ process <b>
 get_board_config_zsup <b>	Show current configuration of board ZSUP process <b>
-get_trig_config	Show current configuration of trigger process
-get_run_number	Return last run number in DB
-change_setup <setup>	Change run setup to <setup>
-new_run		Initialize system for a new run
-shutdown		Tell RunControl server to exit (use with extreme care!)
+get_trig_config	                Show current configuration of trigger process
+get_run_number	                Return last run number in DB
+change_setup <setup>            Change run setup to <setup>
+new_run		                Initialize system for a new run
+shutdown		        Tell RunControl server to exit (use with extreme care!)
 SEND (q or Q to Quit):
 ```
 
@@ -70,7 +70,7 @@ SEND (q or Q to Quit): change_setup target201809
 Sending change_setup target201809
 target201809
 ```
-The `change_setup` command is also used to reload a setup if any of its files did change (WARNING: only the RunCoordinator is allowed to edit the setup files):
+The `change_setup` command is also used to reload a setup if any of its files did change (WARNING: only the Run Coordinator is allowed to edit the setup files):
 ```
 SEND (q or Q to Quit): get_setup
 Sending get_setup
@@ -106,15 +106,28 @@ Both "Shift crew" and "Start of run comment" accept free format text of (almost)
 Now the run initialization procedure can start. Expect a delay of several seconds before the first message is shown.
 ```
 level1 0 ready
+level1 1 ready
+...
 merger ready
 trigger ready
 adc 0 zsup_ready
+adc 1 zsup_ready
+...
+adc 9 zsup_ready
 adc 0 init
+adc 1 init
+...
+adc 9 init
 adc 0 ready
+adc 1 ready
+...
+adc 9 ready
 New run initialization completed correctly
 init_ready
 ```
-Warning: the initialization procedure for the full experiment (29 ADC boards) takes up to 2 minutes, so wait patiently.
+The initialization procedure for the full experiment (29 ADC boards) takes up to 2 minutes, so wait patiently.
+
+If one of the boards gets stuck, it will not respond to the initialization procedure. In this case the list of `adc NN ready` messages will be incomplete and the system will not give back control to the operator for a long time (several minutes). If this happens, the best strategy is to follow the procedure described in **Exiting from the system** below, execute the usual [[clean-up procedure|Clean-up Procedure]], then [[reset the VME crates|Reset VME Crates]] and finally restart the whole system starting with the RunControl server. This whole procedure should be tried a couple of times before giving up. If after this the initialization keeps failing, it is time to call an expert.
 
 ## Starting a new run after initialization
 ```
@@ -141,8 +154,9 @@ terminate_ok
 Only a single RunControl client can connect to the RunControl server at any given time. If you want to move the client from one terminal to another, issue the `Q` command on the original client and then start the new one with the usual command: this procedure will not affect the RunControl server in any way (e.g. if a run is in progress it will keep taking data).
 
 Please note that the client **MUST NOT** be stopped while the `new_run` procedure is in progress: this would leave the RunControl server in an indefinite state and will require stopping and restarting it.
+
 ## Exiting from the system
-Use this procedure only if you want to **stop the main RunControl server**. This should be done only if the stop_run procedure fails and/or the system gets in a pathological state.
+Use this procedure only if you want to **stop the main RunControl server**. This should be done only if the initialization or stop_run procedures fail and/or the system gets in a pathological state (no response to the client).
 ```
 SEND (q or Q to Quit): shutdown
 Sending shutdown
@@ -150,7 +164,7 @@ exiting
 Server's gone. I'll take my leave as well...
 Closing socket
 ```
-If the server gets stuck and does not respond, it can be killed with the standard `kill` (or `kill -9` if needed) command:
+If the server is stuck and does not respond to user commands, it can be killed with the Unix `kill` (or `kill -9` if needed) command:
 ```
 [daq@l0padme1 DAQ]$ ps -fu daq | grep RunControl
 UID         PID   PPID  C STIME TTY          TIME CMD
@@ -159,9 +173,6 @@ daq      177988      1  0 10:05 ?        00:00:00 /usr/bin/python ./RunControl -
 ...
 [daq@l0padme1 DAQ]$ kill 177988
 ```
-## Notes
-If the server gets stuck or the run initialization fails, there is a long timeout before the system will give back control to the user. This will be improved. In the meanwhile one can stop both the client and the server with `CTRL-C` and/or `kill` and then apply the standard [[Clean-up Procedure]] before restarting the whole DAQ system.
-
 ## Log files
 All active processes created during the DAQ produce individual log files which can be very useful to verify if the DAQ is running smoothly. All log files for a given run are stored in a single directory named after the run (e.g. `run_0000000_20181005_094240/log`). This directory is created inside the `DAQ/runs` subdirectory (i.e. `DAQ/runs/run_0000000_20181005_094240/log` for the previous example).
 
