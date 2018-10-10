@@ -14,7 +14,7 @@ The following instructions must be executed **twice**, once per IP address, whil
 2. Type "c" to display the crate map. 
 3. Type "o" and then "↵" to turn the crate off. Wait till you see the VME currents and fan speeds go to 0.
 4. Type "o" and then "↵" again to turn the crate back on. Wait till VME currents and fan speeds are back to normal.
-5. Type "q" twice to exit, then "ctrl"+"]" to get the `telnet` prompt, and finally type "quit" and "↵".
+5. Type "q" and "↵" to exit, then "q" and "↵" again, "ctrl"+"]" to get the `telnet` prompt, and finally type "quit" and "↵".
 
 Repeat the steps 1 to 5 for both IP addresses: all boards from 0 to 27 have now been restarted.
 
