@@ -201,25 +201,25 @@ To improve DAQ resiliency, the maximum buffer size of fifo pipes must be increas
 size of 64kiB to some large value, e.g. 128MiB.
 
 On all L0 and L1 nodes this is done as root with the commands
-
+```
 [root@localhost ~]# sysctl fs.pipe-max-size=134217728
 [root@localhost ~]# sysctl fs.pipe-user-pages-soft=0
-
+```
 Configuration can then be checked with
+```
 [root@localhost ~]# cat /proc/sys/fs/pipe-max-size
 134217728
 [root@localhost ~]# cat /proc/sys/fs/pipe-user-pages-soft
 0
-
-Both commands must then be added to the /etc/rc.d/rc.local file which must then be activated
+```
+Both commands must then be added to the `/etc/rc.d/rc.local` file which must then be activated
 by changing its execution bit:
-
+```
 [root@localhost ~]# chmod +x /etc/rc.d/rc.local
------------------------------------------------------------
-
-
-# If this is a machine for general DAQ tasks (including L0) then:
-
+```
+# Additional packages
+If this is a machine for general DAQ tasks (including L0) then install the following packages:
+```
 # MySQL DB access
 [root@localhost ~]# yum install mariadb
 
@@ -228,9 +228,9 @@ by changing its execution bit:
 
 # Python daemon module for RunControl (needs EPEL repository)
 [root@localhost ~]# yum install python-daemon
-
-# If you need to run DCS modules then you need:
-
+```
+If you need to run DCS modules then you need:
+```
 # CAEN HV Wrapper library
 [root@localhost CAENHVWrapper-5.82]# pwd
 /root/CAEN/CAENHVWrapper-5.82
@@ -241,35 +241,34 @@ by changing its execution bit:
 
 # YAML
 [root@localhost ~]# yum install libyaml libyaml-devel yaml-cpp yaml-cpp-devel
-
-# Now log as daq and install the PADME framework
-
+```
+## Installing PADME framework
+```
 [daq@localhost ~]$ git clone https://github.com/PADME-Experiment/padme-fw Padme
 [daq@localhost ~]$ cd Padme/
 [daq@localhost Padme]$ git checkout develop
 Branch develop set up to track remote branch develop from origin.
 Switched to a new branch 'develop'
-
-# Create file to enable DB access
-
+```
+## Enabling DB access
+```
 [daq@localhost ~]$ cat .padme-dbaccess.sh
 export PADME_DB_HOST=l0padme1
 export PADME_DB_PORT=3306
 export PADME_DB_USER=padme
 export PADME_DB_PASSWD=(ask Emanuele)
 export PADME_DB_NAME=PadmeDAQ
-
-# Add PADME configuration to default login procedure
-
-[daq@localhost ~]$ cat .bashrc
-...........
-# Use root from cvmfs
+```
+## PADME configuration at login
+To enable PADME enviroment configuration at login, edit `.bashrc` and add the following lines:
+```
+# Configure PADME enviroment with standard gcc and root from cvmfs
 if [ -f /home/daq/Padme/Configure/padme_init_cvmfs_centos7_root5.sh ]; then
     . /home/daq/Padme/Configure/padme_init_cvmfs_centos7_root5.sh
 fi
-
-# Logout and login again to check if configuration works
-
+```
+Logout and login again to check if configuration works:
+```
 [daq@localhost ~]$ echo $PADME
 /home/daq/Padme
 [daq@localhost ~]$ echo $PADMEROOT
@@ -278,9 +277,10 @@ fi
 /cvmfs/sft.cern.ch/lcg/app/releases/ROOT/5.34.36/x86_64-centos7-gcc49-opt/root
 [daq@localhost ~]$ echo $PADME_DB_HOST
 l0padme1
-
-# Compile needed PADME packages
-
+```
+## Compilation of PADME packages
+After downloading them, compile all needed PADME packages:
+```
 [daq@localhost ~]$ cd Padme/PadmeRoot/
 [daq@localhost PadmeRoot]$ make
 [daq@localhost PadmeRoot]$ mv PersistencyDict_rdict.pcm lib/
@@ -290,21 +290,17 @@ l0padme1
 
 [daq@localhost ~]$ cd Padme/Level1/
 [daq@localhost Level1]$ make
-
-# Create directory to handle DAQ activities
-
+```
+## Creating DAQ directory
+```
 [daq@localhost ~]$ mkdir DAQ
 [daq@localhost ~]$ cd DAQ/
 [daq@localhost DAQ]$ mkdir backup cfg log run setup test
 [daq@localhost DAQ]$ mkdir data rawdata
-# ...or link to some data directories
-
-[daq@localhost DAQ]$ ln -s /home/daq/Padme/Level1/MergeRuns
-[daq@localhost DAQ]$ ln -s /home/daq/Padme/Level1/PadmeLevel1.exe
-[daq@localhost DAQ]$ ln -s /home/daq/Padme/Level1/ReadTest.exe
 [daq@localhost DAQ]$ ln -s /home/daq/Padme/RunControl/code/RunControl.py RunControl
-
-# Prepare setup
+```
+## `setup` directory
+```
 [daq@localhost DAQ]$ cd setup/
 [daq@localhost setup]$ cd TestADC201711/
 [daq@localhost TestADC201711]$ ls -l
@@ -315,9 +311,9 @@ lrwxrwxrwx. 1 daq daq   9 Nov 13 08:57 board_01.cfg -> board.cfg
 lrwxrwxrwx. 1 daq daq   9 Nov 22 16:43 board_31.cfg -> board.cfg
 -rw-r--r--. 1 daq daq 605 Nov 13 08:56 board.cfg
 -rw-r--r--. 1 daq daq 245 Nov 22 16:43 run.cfg
-
-# This show an example for the setup files
-
+```
+This show an example for the setup files
+```
 [daq@localhost TestADC201711]$ cat run.cfg
 # GUI configuration for new ADC tests of November 2017
 boardid_list 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 24
@@ -351,22 +347,24 @@ post_trigger_size 75
 
 [daq@localhost TestADC201711]$ cd ..
 [daq@localhost setup]$ echo TestADC201711 > last_used_setup
-
----------------- Special connectivity for DAQ -------------
+```
+## Network ports for PadmeMerger
 Nodes runnning PadmeMerger (usually the disk servers) need to change firewall rules
 to open the ports from which they will receive data from L0 and Trigger nodes.
 
 Ports used are in the range 31400-31499 (0-29: ADC boards, 99: trigger)
 
+As `root` execute the following commands:
+```
 firewall-cmd --add-port=31400-31499/tcp --permanent
 firewall-cmd --add-port=31400-31499/tcp
-
-------------------- NFS ---------------
+```
+## NFS configuration
 Disk servers will export under NFS the big /data partition.
 Package nfs-utils is needed (should already be available in our configuration).
 
 On disk servers enable and start all services needed by NFS:
-
+```
 systemctl enable rpcbind
 systemctl enable nfs-server
 systemctl enable nfs-lock
@@ -375,60 +373,61 @@ systemctl start rpcbind
 systemctl start nfs-server
 systemctl start nfs-lock
 systemctl start nfs-idmap
-
-Edit file /etc/exports and add this line (192.168.60.* is the padmedaq VLAN 410):
-
+```
+Edit file `/etc/exports` and add this line (192.168.60.* is the padmedaq VLAN 410):
+```
 /data    192.168.60.*(rw,sync,no_root_squash,no_all_squash)
-
+```
 Then restart the NFS service:
-
+```
 systemctl restart nfs-server
-
+```
 Finally open firewall ports used by NFS:
-
+```
 firewall-cmd --permanent --zone=public --add-service=nfs
 firewall-cmd --permanent --zone=public --add-service=mountd
 firewall-cmd --permanent --zone=public --add-service=rpc-bind
 firewall-cmd --reload
-
-All client nodes (e.g. DAQ L0 nodes) can now mount the exported partitions.
+```
+All client nodes (e.g. the monitor node l0padme3) can now mount the exported partitions.
 
 On all clients first create the needed mount points:
-
+```
 mkdir -p /home/daq/DAQ
 mkdir -p /mnt/l1padme1/data
 mkdir -p /mnt/l1padme2/data
-
+```
 Then edit file /etc/fstab and add lines
-
+```
 192.168.60.2:/home/daq/DAQ /home/daq/DAQ nfs defaults 0 0
 192.168.60.5:/data /mnt/l1padme1/data nfs defaults 0 0
 192.168.60.6:/data /mnt/l1padme2/data nfs defaults 0 0
-
+```
 Finally mount new filesystems with
-
+```
 mount -a
-
+```
 If you want to test disk speed access to mounted partition, on client node go to a mounted directory,
-e.g. /mnt/l1padme1/data/rawdata and issue command (creates a 1GiB file)
-
+e.g. `/mnt/l1padme1/data/rawdata` and issue command (creates a 1GiB file)
+```
 > dd if=/dev/zero of=test bs=64k count=16k conv=fdatasync
 16384+0 records in
 16384+0 records out
 1073741824 bytes (1.1 GB) copied, 10.3556 s, 104 MB/s
------------------------------------------------
-
---------- TeamViewer ----------
+```
+## TeamViewer
 TeamViewer is needed on terminals in Control Room to get access to some Target PCs in BTF.
 
 As root:
+```
 wget https://download.teamviewer.com/download/linux/teamviewer.x86_64.rpm (or use browser)
 yum install teamviewer.x86_64.rpm
-
+```
 As user:
+```
 teamviewer
 Menu Extras -> Options -> Proxy settings -> Configure
 Use manual proxy - Proxy IP: 193.206.84.225 Port: 3128
 Apply - Ok
+```
 Then wait for green light in bottom left and "Ready to connect"
---------------------------------------------------------------
