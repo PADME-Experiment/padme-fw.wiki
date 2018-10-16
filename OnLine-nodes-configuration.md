@@ -93,48 +93,52 @@ Also yum must use the proxy service: edit file `/etc/yum.conf` and add line
 
 Several needed packages can be found in the EPEL repository. To add it do:
 
-`[root@localhost ~]# yum install http://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm`
+```
+[root@localhost ~]# yum install http://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
+```
 
 If you need a specific version of the repository (why?) use instead, e.g.
 
-`[root@localhost ~]# yum install http://dl.fedoraproject.org/pub/epel/7/x86_64/Packages/e/epel-release-7-11.noarch.rpm`
-
+```
+[root@localhost ~]# yum install http://dl.fedoraproject.org/pub/epel/7/x86_64/Packages/e/epel-release-7-11.noarch.rpm
+```
 ## CVMFS configuration
 Install and configure CVMFS (only for nodes with public access)
 
-```[root@localhost ~] yum install https://ecsft.cern.ch/dist/cvmfs/cvmfs-release/cvmfs-release-latest.noarch.rpm
+```
+[root@localhost ~] yum install https://ecsft.cern.ch/dist/cvmfs/cvmfs-release/cvmfs-release-latest.noarch.rpm
 [root@localhost ~] yum install cvmfs cvmfs-config-default
 [root@localhost ~] cvmfs_config setup
 ```
 
 Create /etc/cvmfs/default.local with content shown below. N.B. CNAF proxy should be reinserted as it is now on
 
-```[root@localhost ~] cat /etc/cvmfs/default.local
+```
+[root@localhost ~] cat /etc/cvmfs/default.local
 CVMFS_REPOSITORIES=atlas.cern.ch,atlas-condb.cern.ch,grid.cern.ch
 CVMFS_HTTP_PROXY="http://atlassquid1.lnf.infn.it:3128;http://atlassquid.lnf.infn.it:3128;http://squid-cvmfs01.na.infn.it:3128;DIRECT"
 CVMFS_QUOTA_LIMIT=30000
 ```
 Verify that everything works fine:
 
-```[root@localhost ~] cvmfs_config probe
+```
+[root@localhost ~] cvmfs_config probe
 Probing /cvmfs/atlas.cern.ch... OK
 Probing /cvmfs/atlas-condb.cern.ch... OK
 Probing /cvmfs/grid.cern.ch... OK
 ```
-
-
-If this is a disk server, you can now create the big partition with fdisk (use xfs by preference) and mount it to /data
+If this is a disk server, you can now create the big partition with fdisk (use xfs by preference) and mount it to `/data`
 
 Create mountpoint:
-
+```
 mkdir /data
-
+```
 Add mount point to fstab: edit /etc/fstab and add line
-
+```
 /dev/sdb1 /data xfs defaults 0 0
-
-# If this is a L0 DAQ node, then install all CAEN packages (mind the order).
-
+```
+If this is a L0 DAQ node, then install all CAEN packages (mind the order).
+```
 [root@localhost lib]# pwd
 /home/daq/Downloads/CAENVMELib-2.50/lib
 [root@localhost lib]# sh install_x64
@@ -166,8 +170,9 @@ lrwxrwxrwx. 1 root root    29 Apr  6 12:08 /lib/libCAENComm.so -> /usr/lib/libCA
 [root@localhost CAENDigitizer_2.9.1]# ls -l /lib/libCAENDigitizer*
 lrwxrwxrwx. 1 root root     34 Apr  6 12:15 /lib/libCAENDigitizer.so -> /usr/lib/libCAENDigitizer.so.2.9.1
 -rwxr-xr-x. 1 root root 238640 Apr  6 12:15 /lib/libCAENDigitizer.so.2.9.1
-
-# Reboot to load A3818 driver and check that everything is working
+```
+Reboot to load A3818 driver and check that everything is working
+```
 [root@localhost ~] reboot
 
 [root@localhost ~]# lsmod | grep a3818
@@ -190,8 +195,8 @@ a3818                  21582  0
 [   31.644234]   CAEN A3818 Loaded.
 [   31.647905]   CAEN PCIe: 1 device(s) found.
 ...........
-
--------------- PIPE size ---------------------------------
+```
+## PIPE size
 To improve DAQ resiliency, the maximum buffer size of fifo pipes must be increased from the default
 size of 64kiB to some large value, e.g. 128MiB.
 
