@@ -1,7 +1,7 @@
 In some, hopefully rare, cases, the DAQ system can have problems both during or at the end of a run. In this case one can stop the main server with the `shutdown` command (or with `CTRL-C` if the server is stuck) and then execute the following procedures to manually stop all DAQ processes and clean all DAQ control directories.
 
 ## Level1/Merger node clean-up
-This procedure must be executed on nodes **l1padme3** and **l1padme4**. Here we show the example for **l1padme4**.
+This procedure must be executed on nodes **l1padme3** (showed as l1padme1, once connected) and **l1padme4** (showed as l1padme2, once connected). Here we show the example for **l1padme4**.
 
 Logon **l1padme4** as **daq**
 ```
