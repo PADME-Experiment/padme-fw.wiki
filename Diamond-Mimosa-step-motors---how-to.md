@@ -34,7 +34,7 @@ The software will load the parameters from the driver
 
 These are not fixed names.
 If the system restarts, it may happen that the labels of the USB change. 
-Please contact [[federica.oliva@le.infn.it|Federica]] if the labels are not the same. A stable association will be sorted out as soon as possible. 
+Please contact [[Federica|federica.oliva@le.infn.it]] if the labels are not the same. A stable association will be sorted out as soon as possible. 
 
 
 ------------------------------
@@ -56,7 +56,7 @@ LOW-LEVEL FEEDBACK  ([[Fig. 3|http://www.le.infn.it/padme/forWEB/Motors_screensh
 
 BEFORE STARTING:
 We have a feedback of the movement for both drivers through the software (at low level).
-We have a visual check for the movement of the active Target (not yet for Mimosa): a small webcam (accessible [[http://192.168.62.102/target.html|here]]) allows checking the position of the target with respect to a ruler. 
+We have a visual check for the movement of the active Target (not yet for Mimosa): a small webcam (accessible [[here|http://192.168.62.102/target.html]]) allows checking the position of the target with respect to a ruler. 
 
 I suggest to use this feedback just to check if the detector has been moved.
 
