@@ -85,9 +85,10 @@ Example:
 *  -1000 steps applied to the target means 1 mm from the wall to the beam, i.e. the target x coordinate (in the PADME global reference frame) will move from x0 to x0+1mm;  
 *  -1000 steps applied to Mimosa means 1 mm from the door to the beam, i.e. Mimosa x coordinate (in the PADME global reference frame) will move from x1 to x0-1mm. 
 
-Power On:  the status word changes from 0x2660 -> 0x237   
-When the detector is moving,  after pushing Start  0x237 ->0x267   
-When the detector has reached the destination (the final position has been reached) 0x267->0x237
+Main _status word_ transitions:    
+Power On:  the _status word_ changes from 0x2660 -> 0x237   
+When the detector is moving,  after pushing Start:  0x237 ->0x267   
+When the detector has reached the destination:  0x267->0x237
 
 BE CAREFUL FOR THE MOMENT ALWAYS CHEK VISUALLY YOUR MOVEMENT!
 
