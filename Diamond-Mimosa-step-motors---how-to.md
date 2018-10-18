@@ -1,13 +1,13 @@
-Operating Voltage of the driver:  28 to 48 V DC (to be checked during access to the BTF experimental area).   
-The motors are controlled through a laptop running Windows (located in the BTF - Target area), connected to the drivers through two USB to CAN cables.
+Operating Voltage of the motor drivers:  28 to 48 V DC (to be checked on the LV supply during access to the BTF experimental area - Target area -).   
 
-## Instructions to operate the step motors (remotely) ##
-Connect to the Windows laptop through Team Viewer
+## Instructions to operate the step motors ##
+The software to control the motors is installed on a laptop running Windows (located in the BTF - Target area), connected to the drivers through two USB to CAN cables.
 
-ID:      1139180582
-Pass:    padmemotors 
+_If you need to operate remotly, connect to the Windows laptop through Team Viewer  _
+_ID:      1139180582_
+_Pass:    padmemotors _
 
-Open MiniMon (on the desktop) and check if there is the connection with the CAN (not necessary, just for control).
+A preliminary check of the communication between laptop and motors: Open MiniMon (on the desktop) and check if there is the connection with the CAN (not necessary, just for control).
 
 
 ------------------------------
@@ -20,7 +20,7 @@ Open the software NanoCan (on the Desktop).
 
 ------------------------------
 
-INITIALIZE ([[Fig. 1|http://www.le.infn.it/padme/forWEB/Motors_screenshot/figure1motors.png]])
+INITIALIZATION ([[Fig. 1|http://www.le.infn.it/padme/forWEB/Motors_screenshot/figure1motors.png]])
 
 
 From Configuration&NMT select Initialize CAN
