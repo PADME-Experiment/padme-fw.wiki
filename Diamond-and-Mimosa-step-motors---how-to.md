@@ -61,25 +61,22 @@ The motor control software provides a (coarse) feedback via a _status word._
 At the moment, a visual inspection of the movement and position of the active Target (not yet for Mimosa) is provided by a  webcam (accessible [[here|http://192.168.62.102/target.html]]) framing a gauge which moves with the active target across a fixed ruler. PLEASE, use it to monitor the target movement.   
 No visual inspecton of the position of Mimosa is available yet.   
 
-To access the _status word:_ before operating the motors select _Pre Operational mode_ from the _Configuration&NMT_ tab. Then, select _Object and Management_ and later _PDO Receveid._   
+**To access the _status word:_** before operating the motors, select _Pre Operational mode_ from the _Configuration&NMT_ tab. Then, select _Object and Management_ and later _PDO Receveid._   
 Double click on **status word** (it will appear on the right). Come back to _Configuration&NMT_ and select _Start node._
 
 
 
 ------------------------------
 
-HOW TO MOVE THE DETECTORS?   ([[Fig. 4 | http://www.le.infn.it/padme/forWEB/Motors_screenshot/figure4motors.png]])
+HOW TO MOVE THE DETECTORS   ([[Fig. 4 | http://www.le.infn.it/padme/forWEB/Motors_screenshot/figure4motors.png]])
 
-From _Drives Mode_ select _Profile Position Mode_
-
-
+From _Drives Mode_ select _Profile Position Mode_ and follows the following sequence of steps:  
 
 1)POWER ON   
-2)MOVEMENT MODE RELATIVE    
+2)set MOVEMENT MODE RELATIVE    
 3)INSERT THE VALUE OF THE MOVEMENT IN THE BOX TARGET (in um)     
 4)START    
 5)POWER OFF     
-
 
 
 
