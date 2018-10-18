@@ -20,7 +20,7 @@ Open the software NanoCan (on the Desktop).
 
 ------------------------------
 
-INITIALIZE (Fig. 1 @ [[Fig. 1|http://www.le.infn.it/padme/forWEB/Motors_screenshot/figure1motors.png]])
+INITIALIZE ([[Fig. 1|http://www.le.infn.it/padme/forWEB/Motors_screenshot/figure1motors.png]])
 
 
 From Configuration&NMT select Initialize CAN
@@ -33,15 +33,15 @@ IO device D4: MIMOSA
 The software will load the parameters from the driver
 
 These are not fixed names.
-If the system restarts, it can be possible that the labels of the USB change. 
-Please contact me if the label are not the same, I have to find a better way to distinguish between them.
+If the system restarts, it may happen that the labels of the USB change. 
+Please contact [[federica.oliva@le.infn.it|Federica]] if the labels are not the same. A stable association will be sorted out as soon as possible. 
 
 
 ------------------------------
 
-TYPE OF THE MOTOR  (Fig. 2)
+TYPE OF THE MOTOR  ([[Fig. 2|http://www.le.infn.it/padme/forWEB/Motors_screenshot/figure2motors.png]])
 
-Check if it is set the correct type of the motor.
+Check if the motor model and series are correct: 
 Node Configuration -> Motor and Drive Settings
 
 Motor series:  ST6018 
