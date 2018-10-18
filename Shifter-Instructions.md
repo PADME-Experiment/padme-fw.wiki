@@ -6,6 +6,6 @@
 - [[TARGET map]]
 - [[Check ECAL/SAC HV]]
 - [[Diamond target guide]]
+- [[Diamond/Mimosa step motors - how to]]
 - [[Setup vetos]]
 - [[Run list]]
-
