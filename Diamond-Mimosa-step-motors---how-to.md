@@ -1,4 +1,4 @@
-Operating Voltage of the driver:  28 to 48 V DC (to be checked during access to the BTF experimental area)
+Operating Voltage of the driver:  28 to 48 V DC (to be checked during access to the BTF experimental area).   
 The motors are controlled through a laptop running Windows (located in the BTF - Target area), connected to the drivers through two USB to CAN cables.
 
 ==== Instructions to operate the step motors (remotely) ====
@@ -7,7 +7,7 @@ Connect to the Windows laptop through Team Viewer
 ID:      1139180582
 Pass:    padmemotors 
 
-Open MiniMon (on the desktop) and chek if there is the connection with the CAN (not necessary, just for control).
+Open MiniMon (on the desktop) and check if there is the connection with the CAN (not necessary, just for control).
 
 
 ------------------------------
