@@ -20,7 +20,7 @@ Open the software NanoCan (on the Desktop).
 
 ------------------------------
 
-INITIALIZE (Fig. 1)![Fig. 1](http://www.le.infn.it/padme/forWEB/Motors_FirstGuide.pdf)
+INITIALIZE (Fig. 1 @ http://www.le.infn.it/padme/forWEB/Motors_FirstGuide.pdf)
 
 
 From Configuration&NMT select Initialize CAN
