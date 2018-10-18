@@ -34,7 +34,7 @@ IO device D4: MIMOSA
 
 The software will load the parameters from the driver
 
-These are not fixed names.
+These names are not stable.
 If the system restarts, it may happen that the labels of the USB CAN adapter change. 
 Please contact Federica (federica.oliva@le.infn.it) if this happen. A stable association will be sorted out as soon as possible. 
 
@@ -58,7 +58,7 @@ CROSS-CHECKS and LOW-LEVEL FEEDBACK  ([[Fig. 3|http://www.le.infn.it/padme/forWE
 BEFORE STARTING:
 The motor control software provides a (coarse) feedback via a _status word._  
 
-At the moment, a visual inspection of the movement and position of the active Target (not yet for Mimosa) is provided by a  webcam (accessible [[here|http://192.168.62.102/target.html]]) framing a gauge which moves with the active target across a fixed ruler. PLEASE, use it to monitor the target movement.   
+At the moment, a **visual inspection of the movement and position of the active Target** is provided by a  webcam (accessible [[here|http://192.168.62.102/target.html]]) framing a gauge which moves with the active target across a fixed ruler. PLEASE, use it to monitor the target movement.   
 No visual inspecton of the position of Mimosa is available yet.   
 
 **To access the _status word:_** before operating the motors, select _Pre Operational mode_ from the _Configuration&NMT_ tab. Then, select _Object and Management_ and later _PDO Receveid._   
@@ -70,24 +70,24 @@ Double click on **status word** (it will appear on the right). Come back to _Con
 
 HOW TO MOVE THE DETECTORS   ([[Fig. 4 | http://www.le.infn.it/padme/forWEB/Motors_screenshot/figure4motors.png]])
 
-From _Drives Mode_ select _Profile Position Mode_ and follows the following sequence of steps:  
+From _Drives Mode_ select _Profile Position Mode_ and go through the following steps:  
 
 1)POWER ON   
 2)set MOVEMENT MODE RELATIVE    
-3)INSERT THE VALUE OF THE MOVEMENT IN THE BOX TARGET (in um)     
+3)INSERT THE VALUE OF THE TRANSLATION IN THE BOX TARGET (units are microns)     
 4)START    
 5)POWER OFF     
 
 
 
-Choose a negative movement to go from the detectors towards the beam.
-(i.e. -1000 steps of the target means -1 mm from the wall to the beam, for Mimosa means -1 mm from the door to the target)
+Choose a **negative translation** to move the detectors in the direction going from their parking position toward the beam line.   
+Example:   
+*  -1000 steps applied to the target means 1 mm from the wall to the beam, i.e. the target x coordinate (in the PADME global reference frame) will move from x0 to x0+1mm;  
+*  -1000 steps applied to Mimosa means 1 mm from the door to the beam, i.e. Mimosa x coordinate (in the PADME global reference frame) will move from x1 to x0-1mm. 
 
-
-Power On:  the status word changes from 0x2660 -> 0x237 
-
-When the detector is moving,  after pushing Start  0x237 ->0x267
-When the detector has been moved (the final position has been reached) 0x267->0x237
+Power On:  the status word changes from 0x2660 -> 0x237   
+When the detector is moving,  after pushing Start  0x237 ->0x267   
+When the detector has reached the destination (the final position has been reached) 0x267->0x237
 
 BE CAREFUL FOR THE MOMENT ALWAYS CHEK VISUALLY YOUR MOVEMENT!
 
