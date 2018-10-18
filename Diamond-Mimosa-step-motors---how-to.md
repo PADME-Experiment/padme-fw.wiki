@@ -41,8 +41,9 @@ Please contact [[federica.oliva@le.infn.it|Federica]] if the labels are not the 
 
 TYPE OF THE MOTOR  ([[Fig. 2|http://www.le.infn.it/padme/forWEB/Motors_screenshot/figure2motors.png]])
 
-Check if the motor model and series are correct: 
-Node Configuration -> Motor and Drive Settings
+To check that the motor model and series are correct, navigate through the following tabs: 
+Node Configuration -> Motor and Drive Settings    
+The values to be selected in the menu are:  
 
 Motor series:  ST6018 
 Motor model: ST6018K2008
