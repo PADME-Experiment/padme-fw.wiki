@@ -17,7 +17,7 @@ Open **NanoCan** (on the Desktop).
 The sequence of steps to follows is:   
 * initialization
 * check of the configuration
-* operation AND cross-check (only basic checks are available at the moment)   
+* operation AND cross-checks (only basic checks are available at the moment)   
 
 
 ------------------------------
@@ -52,22 +52,17 @@ Motor model: ST6018K2008
 
 ------------------------------
 
-LOW-LEVEL FEEDBACK  ([[Fig. 3|http://www.le.infn.it/padme/forWEB/Motors_screenshot/figure3motors.png]])
+CROSS-CHECKS and LOW-LEVEL FEEDBACK  ([[Fig. 3|http://www.le.infn.it/padme/forWEB/Motors_screenshot/figure3motors.png]])
 
 
 BEFORE STARTING:
-We have a feedback of the movement for both drivers through the software (at low level).
-We have a visual check for the movement of the active Target (not yet for Mimosa): a small webcam (accessible [[here|http://192.168.62.102/target.html]]) allows checking the position of the target with respect to a ruler. 
+The motor control software provides a (coarse) feedback via a _status word._  
 
-I suggest to use this feedback just to check if the detector has been moved.
+At the moment, a visual inspection of the movement and position of the active Target (not yet for Mimosa) is provided by a  webcam (accessible [[here|http://192.168.62.102/target.html]]) framing a gauge which moves with the active target across a fixed ruler. PLEASE, use it to monitor the target movement.   
+No visual inspecton of the position of Mimosa is available yet.   
 
-Before working, select Pre Operational mode from Configuration&NMT
-
-Select from Object and Management, than PDO Receveid. 
-Double click on status word (has to appear on the right)
-
-
-Then return to Configuration&NMT and select Start node.
+To access the _status word:_ before operating the motors select _Pre Operational mode_ from the _Configuration&NMT_ tab. Then, select _Object and Management_ and later _PDO Receveid._   
+Double click on **status word** (it will appear on the right). Come back to _Configuration&NMT_ and select _Start node._
 
 
 
