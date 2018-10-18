@@ -9,7 +9,8 @@ If possible avoid using this procedure.
 **How to turn off the Active Target (HV ramp down, HV first, LV last)**
 1) source init_dcs_user.sh
 2) root -q -b Diamond_TURNOFF.C
-__Be careful: this macro is supposed to turn off first the HV and later the LV. It will be replaced soon by a more refined macro (including more checks for faulty situations).__ If possible avoid using this procedure. 
+Be careful: this macro is supposed to turn off first the HV and later the LV. It will be replaced soon by a more refined macro (including more checks for faulty situations).
+If possible avoid using this procedure. 
 
 **How to check LV**
 1) source init_dcs_user.sh
