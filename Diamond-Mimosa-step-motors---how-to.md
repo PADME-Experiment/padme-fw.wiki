@@ -34,7 +34,7 @@ The software will load the parameters from the driver
 
 These are not fixed names.
 If the system restarts, it may happen that the labels of the USB change. 
-Please contact [[Federica|federica.oliva@le.infn.it]] if the labels are not the same. A stable association will be sorted out as soon as possible. 
+Please contact Federica (federica.oliva@le.infn.it) if the labels are not the same. A stable association will be sorted out as soon as possible. 
 
 
 ------------------------------
