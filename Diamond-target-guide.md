@@ -2,8 +2,9 @@ Login to target@l0padme3 (pw: PadmeTarget) and go to "/home/target/DCS/DiamondUs
 
 **How to turn on the Active Target (LV first, HV last, HV ramp up to -250 V)**
 1) source init_dcs_user.sh
-2) root -q -b Diamond_TURNON.C
-__Be careful: this macro is supposed to turn on first the LV and later the HV. It will be replaced soon by a more refined macro (including more checks for faulty situations).__ If possible avoid using this procedure. 
+2) root -q -b Diamond_TURNON.C // 
+Be careful: this macro is supposed to turn on first the LV and later the HV. It will be replaced soon by a more refined macro (including more checks for faulty situations). \\  
+If possible avoid using this procedure. 
 
 **How to turn off the Active Target (HV ramp down, HV first, LV last)**
 1) source init_dcs_user.sh
