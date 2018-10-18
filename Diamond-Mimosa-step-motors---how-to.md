@@ -40,7 +40,7 @@ Please contact Federica (federica.oliva@le.infn.it) if this happen. A stable ass
 
 ------------------------------
 
-TYPE OF THE MOTOR  ([[Fig. 2|http://www.le.infn.it/padme/forWEB/Motors_screenshot/figure2motors.png]])
+CHECK of the CONFIGURATION  ([[Fig. 2|http://www.le.infn.it/padme/forWEB/Motors_screenshot/figure2motors.png]])
 
 To check that the motor model and series are correct, navigate through the following tabs: 
 Node Configuration -> Motor and Drive Settings    
