@@ -3,9 +3,9 @@ Operating Voltage of the motor drivers:  28 to 48 V DC (to be checked on the LV 
 ## Instructions to operate the step motors ##
 The software to control the motors is installed on a laptop running Windows (located in the BTF - Target area), connected to the drivers through two USB to CAN cables.
 
-_If you need to operate remotly, connect to the Windows laptop through Team Viewer  _
-_ID:      1139180582_
-_Pass:    padmemotors _
+If you need to operate remotly, connect to the Windows laptop through Team Viewer  _
+ID:      113918058
+Pass:    padmemotors 
 
 A preliminary check of the communication between laptop and motors: Open MiniMon (on the desktop) and check if there is the connection with the CAN (not necessary, just for control).
 
