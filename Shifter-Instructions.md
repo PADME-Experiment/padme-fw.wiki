@@ -3,6 +3,7 @@
 - [[Reset VME crates]]
 - [[ECAL map]]
 - [[SAC map]]
+- [[TARGET map]]
 - [[Check ECAL/SAC HV]]
 - [[Diamond target guide]]
 - [[Setup vetos]]
