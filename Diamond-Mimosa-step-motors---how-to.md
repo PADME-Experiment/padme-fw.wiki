@@ -45,23 +45,20 @@ To check that the motor model and series are correct, navigate through the follo
 Node Configuration -> Motor and Drive Settings    
 The values to be selected in the menu are:  
 
-Motor series:  ST6018 
-Motor model: ST6018K2008
+Motor series:  ST6018     
+Motor model: ST6018K2008 
 
 
 ------------------------------
 
-LOW LEVEL FEEDBACK  (Fig. 3)
+LOW-LEVEL FEEDBACK  ([[Fig. 3|http://www.le.infn.it/padme/forWEB/Motors_screenshot/figure3motors.png]])
 
 
 BEFORE STARTING:
-We have a feedback of the movement only through the software (at low level).
-We don't have a real feedback for Mimosa's movement, we have a small webcam to control the ruler of the target, just to check the position.
-
-http://192.168.62.102/target.html
+We have a feedback of the movement for both drivers through the software (at low level).
+We have a visual check for the movement of the active Target (not yet for Mimosa): a small webcam (accessible [[http://192.168.62.102/target.html|here]]) allows checking the position of the target with respect to a ruler. 
 
 I suggest to use this feedback just to check if the detector has been moved.
-
 
 Before working, select Pre Operational mode from Configuration&NMT
 
