@@ -1,5 +1,5 @@
 ## Active TARGET Operation ##
-
+____________
 Login to target@l0padme3 (pw: PadmeTarget) and go to "/home/target/DCS/DiamondUser".
 
 **How to turn on the Active Target (LV first, HV last, HV ramp up to -250 V)**
@@ -21,5 +21,3 @@ If possible avoid using this procedure.
 **How to check HV**
 1) source init_dcs_user.sh
 2) root -q -b readhv.C
-
-
