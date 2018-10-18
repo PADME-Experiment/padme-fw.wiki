@@ -1,0 +1,103 @@
+Operating Voltage of the driver:  28 to 48 V DC
+
+
+Connect to the laptop windows through Team Viewer
+
+ID:         1139180582
+Pass:    padmemotors 
+
+Open MiniMon (on the desktop) and chek if there is the connection with the CAN (not necessary, just for control).
+
+
+------------------------------
+
+
+
+Open the software NanoCan (on the Desktop).
+
+
+
+------------------------------
+
+INITIALIZE (Fig. 1)
+
+
+From Configuration&NMT select Initialize CAN
+
+Select USB CAN Adapter
+
+IO device C3: TARGET
+IO device D4: MIMOSA
+
+The software will load the parameters from the driver
+
+These are not fixed names.
+If the system restarts, it can be possible that the labels of the USB change. 
+Please contact me if the label are not the same, I have to find a better way to distinguish between them.
+
+
+------------------------------
+
+TYPE OF THE MOTOR  (Fig. 2)
+
+Check if it is set the correct type of the motor.
+Node Configuration -> Motor and Drive Settings
+
+Motor series:  ST6018 
+Motor model: ST6018K2008
+
+
+------------------------------
+
+LOW LEVEL FEEDBACK  (Fig. 3)
+
+
+BEFORE STARTING:
+We have a feedback of the movement only through the software (at low level).
+We don't have a real feedback for Mimosa's movement, we have a small webcam to control the ruler of the target, just to check the position.
+
+http://192.168.62.102/target.html
+
+I suggest to use this feedback just to check if the detector has been moved.
+
+
+Before working, select Pre Operational mode from Configuration&NMT
+
+Select from Object and Management, than PDO Receveid. 
+Double click on status word (has to appear on the right)
+
+
+Then return to Configuration&NMT and select Start node.
+
+
+
+------------------------------
+
+HOW TO MOVE THE DETECTORS?   (Fig. 4)
+
+From Drives Mode select Profile Position Mode
+
+
+
+1)POWER ON 
+2)MOVEMENT MODE RELATIVE
+3)INSERT THE VALUE OF THE MOVEMENT IN THE BOX TARGET (in um)
+4)START
+5)POWER OFF
+
+
+
+
+Choose a negative movement to go from the detectors towards the beam.
+(i.e. -1000 steps of the target means -1 mm from the wall to the beam, for Mimosa means -1 mm from the door to the target)
+
+
+Power On:  the status word changes from 0x2660 -> 0x237 
+
+When the detector is moving,  after pushing Start  0x237 ->0x267
+When the detector has been moved (the final position has been reached) 0x267->0x237
+
+BE CAREFUL FOR THE MOMENT ALWAYS CHEK VISUALLY YOUR MOVEMENT!
+
+
+------------------------------
