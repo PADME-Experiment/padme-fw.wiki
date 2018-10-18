@@ -1,7 +1,7 @@
 Operating Voltage of the driver:  28 to 48 V DC (to be checked during access to the BTF experimental area).   
 The motors are controlled through a laptop running Windows (located in the BTF - Target area), connected to the drivers through two USB to CAN cables.
 
-==== Instructions to operate the step motors (remotely) ====
+## Instructions to operate the step motors (remotely) ##
 Connect to the Windows laptop through Team Viewer
 
 ID:      1139180582
@@ -27,15 +27,14 @@ From Configuration&NMT select Initialize CAN
 
 Select USB CAN Adapter
 
-IO device C3: TARGET
-IO device D4: MIMOSA
+IO device C3: TARGET  
+IO device D4: MIMOSA   
 
 The software will load the parameters from the driver
 
 These are not fixed names.
-If the system restarts, it may happen that the labels of the USB change. 
-Please contact Federica (federica.oliva@le.infn.it) if the labels are not the same. A stable association will be sorted out as soon as possible. 
-
+If the system restarts, it may happen that the labels of the USB CAN adapter change. 
+Please contact Federica (federica.oliva@le.infn.it) if this happen. A stable association will be sorted out as soon as possible. 
 
 ------------------------------
 
@@ -72,9 +71,9 @@ Then return to Configuration&NMT and select Start node.
 
 ------------------------------
 
-HOW TO MOVE THE DETECTORS?   (Fig. 4)
+HOW TO MOVE THE DETECTORS?   ([[Fig. 4 | http://www.le.infn.it/padme/forWEB/Motors_screenshot/figure4motors.png]])
 
-From Drives Mode select Profile Position Mode
+From _Drives Mode_ select _Profile Position Mode_
 
 
 
