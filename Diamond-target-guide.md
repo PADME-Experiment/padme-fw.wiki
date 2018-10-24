@@ -47,5 +47,6 @@ The potentiometers have to be fixed better and the written position on the GUI i
 
 
 Safety suggestion: don't move the Diamond while is ON in this phase of the experiment.
+The instructions of the motors software is available from: [[Diamond and Mimosa step motors - how to]]
 
 Please contact Federica (federica.oliva@le.infn.it) for any problem.
