@@ -5,7 +5,7 @@
 - [[SAC map]]
 - [[TARGET map]]
 - [[Check ECAL/SAC HV]]
-- [[Diamond target guide]]
+- [[USER Target GUI]]
 - [[Diamond and Mimosa step motors - how to]]
 - [[Setup vetos]]
 - [[Run list]]
