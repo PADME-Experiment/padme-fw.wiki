@@ -38,7 +38,7 @@ Even if there are some low levels safety control in the GUI, please don't hesita
 b)  **USER FEEDBACK MOTORS**
 
 Two potentiometers allow to have a readback of the position of the Target and Mimosa.  
-The GUI provides the readback of the voltage and current of the potentiometer.
+The GUI provides the readback of the voltage and current of the potentiometer.  
 In addiction another box provides the related position of each detector.    
 
 If the output of the LV is disabled, it's not possible to have a readback of the position for the motors, turn on the diamond before doing any operation (a new version of the GUI will be used).    
