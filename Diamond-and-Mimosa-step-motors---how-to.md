@@ -60,6 +60,8 @@ The motor control software provides a (coarse) feedback via a _status word._
 
 At the moment, a **visual inspection of the movement and position of the active Target** is provided by a  webcam (accessible [[here|http://192.168.62.102/target.html]]) framing a gauge which moves with the active target across a fixed ruler. PLEASE, use it to monitor the target movement.   
 No visual inspecton of the position of Mimosa is available yet.   
+From the USER Target GUI is possible to have a feedback of the potentiometers connected to each detector.   
+More informations are available on: [[Diamond target guide]].
 
 **To access the _status word:_** before operating the motors, select _Pre Operational mode_ from the _Configuration&NMT_ tab. Then, select _Object and Management_ and later _PDO Receveid._   
 Double click on **status word** (it will appear on the right). Come back to _Configuration&NMT_ and select _Start node._
