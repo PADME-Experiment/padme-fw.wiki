@@ -37,9 +37,10 @@ b)  **USER FEEDBACK MOTORS**
 
 Two potentiometers allow to have a readback of the position of the Target and Mimosa.  
 The GUI provides the readback of the voltage, current and the related position of each detector.  
-If the output of the LV is disabled, it's not possible to have a readback of the position for the motors, turn on the diamond before doing any operation (a new version of the GUI will improve this point).    
+If the output of the LV is disabled, it's not possible to have a readback of the position for the motors, turn on the diamond before doing any operation (a new version of the GUI will be used).    
 
 The potentiometers have to be fixed better and the written position on the GUI in principle could not be exactly the same of the real one of the ruler.
 
 
+Safety suggestion: don't move the Diamond while is ON in this phase of the experiment.
 
