@@ -102,7 +102,7 @@ Detector reached the destination:  0x267->0x237
 BE CAREFUL FOR THE MOMENT ALWAYS CHEK VISUALLY YOUR MOVEMENT!
 
 To better understand the position of each detector IN and OUT of the beam, please go 
-[[here|http://http://www.le.infn.it/padme/forWEB/PositionTargetMimosa.pdf]]
+[[here|http://www.le.infn.it/padme/forWEB/PositionTargetMimosa.pdf]]
 
 
 ------------------------------
