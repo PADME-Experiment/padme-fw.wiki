@@ -16,7 +16,7 @@ ____________________________________
 
 a)  **USER CONTROL DIAMOND**
 
-A ReadBack of the Low Voltage and High Voltage of the Diamond is provided.
+A ReadBack of the Low Voltage and High Voltage of the Diamond is provided with a fast refresh.
 
 In addiction there are two buttons:
 
@@ -24,7 +24,20 @@ In addiction there are two buttons:
 
 "Turn OFF HV and LV" that allows to TURN OFF the Diamond.  
 
+Please, Be Careful!
+
+Once the Turn ON button is pressed, the button is disabled and a Turn OFF is necessary.
+
+For ant necessity, press the "Help" button.
+Even if there are some low levels safety control in the GUI, please don't hesitate to stop the GUI if there are written values are not the ones that we expected (REMEMBER: HV -250 V if ON, few um for the current; LV 5 V, limit current 0.25).
+
 b)  **USER FEEDBACK MOTORS**
+
+Two potentiometers allow to have a readback of the position of the Target and Mimosa.
+The GUI provides the readback of the voltage, current and the related position of each detector.
+
+The written position is the same as the one of the ruler. 
+The potentiometers have to be fixed better and the written position on the GUI in principle could not be exactly the same of the real one.
 
 
 
