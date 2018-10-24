@@ -22,9 +22,9 @@ A ReadBack of the Low Voltage and High Voltage of the Diamond is provided with a
 
 In addiction there are two buttons:
 
-"SET LV at 5V and HV at -250 V" that allows to TURN ON of the Diamond;
+"**SET LV at 5V and HV at -250 V**" that allows to TURN ON of the Diamond;
 
-"Turn OFF HV and LV" that allows to TURN OFF the Diamond.  
+"**Turn OFF HV and LV**" that allows to TURN OFF the Diamond.  
 
 Please, Be Careful!
 
