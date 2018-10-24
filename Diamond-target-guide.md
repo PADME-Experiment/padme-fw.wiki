@@ -10,8 +10,9 @@ Be careful: from the Target PC in the CR, everyone should be able to use, it is 
 
 The GUI is divided in two parts:
 
-a)  **USER CONTROL DIAMOND**     
-b)  **USER FEEDBACK MOTORS**
+a)  **USER CONTROL DIAMOND** on the left;     
+b)  **USER FEEDBACK MOTORS** on the right.  
+____________________________________
 
 a)  **USER CONTROL DIAMOND**
 
