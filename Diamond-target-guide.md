@@ -2,22 +2,26 @@
 ____________
 Login to target@l0padme3 (pw: YouShouldKnowYourself) and go to "/home/target/DCS/DiamondUser".
 
-**How to turn on the Active Target (LV first, HV last, HV ramp up to -250 V)**
+**How to run the USER Target GUI**
 1) source init_dcs_user.sh
-2) root -q -b Diamond_TURNON.C   
-Be careful: this macro is supposed to turn on first the LV and later the HV. It will be replaced soon by a more refined macro (including more checks for faulty situations).   
-If possible avoid using this procedure. 
+2) root -l UserGUI_Target.C
 
-**How to turn off the Active Target (HV ramp down, HV first, LV last)**
-1) source init_dcs_user.sh
-2) root -q -b Diamond_TURNOFF.C    
-Be careful: this macro is supposed to turn off first the HV and later the LV. It will be replaced soon by a more refined macro (including more checks for faulty situations).
-If possible avoid using this procedure. 
+Be careful: from the Target PC in the CR, everyone should be able to use, it is always open.    
 
-**How to check LV**
-1) source init_dcs_user.sh
-2) root -q -b readlv.C
+The GUI is divided in two parts:
 
-**How to check HV**
-1) source init_dcs_user.sh
-2) root -q -b readhv.C
+a) USER CONTROL DIAMOND     
+b)  USER FEEDBACK MOTORS
+
+a) A ReadBack of the Low Voltage and High Voltage of the Diamond is provided.
+
+In addiction there are two buttons:
+
+"SET LV at 5V and HV at -250 V" that allows to TURN ON of the Diamond;
+
+"Turn OFF HV and LV" that allows to TURN OFF the Diamond.
+
+
+
+
+
