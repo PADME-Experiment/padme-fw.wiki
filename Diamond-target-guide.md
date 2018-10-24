@@ -14,7 +14,7 @@ ______________________
 
 [[http://www.le.infn.it/padme/forWEB/USERDiamondGUI.png]]
 
-The GUI is divided in two parts ):
+The GUI is divided in two parts:
 
 a)  **USER CONTROL DIAMOND** on the left;    
  
