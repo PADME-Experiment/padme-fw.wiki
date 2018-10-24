@@ -10,17 +10,20 @@ Be careful: from the Target PC in the CR, everyone should be able to use, it is 
 
 The GUI is divided in two parts:
 
-a) USER CONTROL DIAMOND     
-b)  USER FEEDBACK MOTORS
+a)  **USER CONTROL DIAMOND**     
+b)  **USER FEEDBACK MOTORS**
 
-a) A ReadBack of the Low Voltage and High Voltage of the Diamond is provided.
+a)  **USER CONTROL DIAMOND**
+
+A ReadBack of the Low Voltage and High Voltage of the Diamond is provided.
 
 In addiction there are two buttons:
 
 "SET LV at 5V and HV at -250 V" that allows to TURN ON of the Diamond;
 
-"Turn OFF HV and LV" that allows to TURN OFF the Diamond.
+"Turn OFF HV and LV" that allows to TURN OFF the Diamond.  
 
+b)  **USER FEEDBACK MOTORS**
 
 
 
