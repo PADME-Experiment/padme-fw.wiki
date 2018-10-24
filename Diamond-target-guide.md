@@ -30,7 +30,7 @@ Please, Be Careful!
 
 Once the Turn ON button is pressed, the button is disabled and a Turn OFF is necessary.
 
-For any necessity, press the "Help" button.
+For any necessity, press the "Help" button.  
 Even if there are some low levels safety control in the GUI, please don't hesitate to stop the GUI if there are any problems - such as written values are not the ones that we expected (REMEMBER: HV -250 V if ON, few um for the current; LV 5 V, limit current 0.25 A).
 
 b)  **USER FEEDBACK MOTORS**
