@@ -10,7 +10,7 @@ Login to target@l0padme3 (pw: YouShouldKnowYourself) and go to "/home/target/DCS
 
 Be careful: from the Target PC in the CR, everyone should be able to use, it is always open.    
 
-The GUI is divided in two parts ([[Fig. GUI|http://www.le.infn.it/padme/forWEB/USERDiamondGUI.png]]):
+The [GUI|[[http://www.le.infn.it/padme/forWEB/USERDiamondGUI.png]] is divided in two parts ):
 
 a)  **USER CONTROL DIAMOND** on the left;    
  
