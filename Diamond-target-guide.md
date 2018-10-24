@@ -3,6 +3,7 @@ ____________
 Login to target@l0padme3 (pw: YouShouldKnowYourself) and go to "/home/target/DCS/DiamondUser".
 
 **How to run the USER Target GUI**
+
 1) source init_dcs_user.sh  
 
 2) root -l UserGUI_Target.C   
@@ -45,3 +46,4 @@ The potentiometers have to be fixed better and the written position on the GUI i
 
 Safety suggestion: don't move the Diamond while is ON in this phase of the experiment.
 
+Please contact Federica (federica.oliva@le.infn.it) for any problem.
