@@ -6,3 +6,4 @@
 7. If you only need to turn off/on SAC channels, select "Group01" as described in 4. and use the "Group mode"
 8. Please **DON'T** turn on Group00 in group mode, since there are other scintillators connected which could be uncovered
 9. To exit the HV controller, use the "⇆" key to move to the top menu, go to "Main" and select "Log out", then "↵"
+10. Sometimes the crate looses the group configuration, so please check SUs' status when you turn ECAL/SAC on/off. Selecting "Group00", use up/down arrows to check the single channels status
