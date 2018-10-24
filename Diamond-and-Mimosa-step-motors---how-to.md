@@ -41,7 +41,9 @@ Please contact Federica (federica.oliva@le.infn.it) if this happen. A stable ass
 
 ------------------------------
 
-CHECK of the CONFIGURATION  ([[Fig. 2|http://www.le.infn.it/padme/forWEB/Motors_screenshot/figure2motors.png]])
+CHECK of the CONFIGURATION  
+
+[[http://www.le.infn.it/padme/forWEB/Motors_screenshot/figure2motors.png]]
 
 To check that the motor model and series are correct, navigate through the following tabs: 
 Node Configuration -> Motor and Drive Settings    
@@ -53,7 +55,9 @@ Motor model: ST6018K2008
 
 ------------------------------
 
-CROSS-CHECKS and LOW-LEVEL FEEDBACK  ([[Fig. 3|http://www.le.infn.it/padme/forWEB/Motors_screenshot/figure3motors.png]])
+CROSS-CHECKS and LOW-LEVEL FEEDBACK  
+
+[[http://www.le.infn.it/padme/forWEB/Motors_screenshot/figure3motors.png]]
 
 
 BEFORE STARTING:
@@ -71,7 +75,9 @@ Double click on **status word** (it will appear on the right). Come back to _Con
 
 ------------------------------
 
-HOW TO MOVE THE DETECTORS   ([[Fig. 4 | http://www.le.infn.it/padme/forWEB/Motors_screenshot/figure4motors.png]])
+HOW TO MOVE THE DETECTORS   
+
+[[http://www.le.infn.it/padme/forWEB/Motors_screenshot/figure4motors.png]]
 
 From _Drives Mode_ select _Profile Position Mode_ and go through the following steps:  
 
