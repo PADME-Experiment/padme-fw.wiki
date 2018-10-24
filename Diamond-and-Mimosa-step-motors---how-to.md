@@ -22,8 +22,9 @@ The sequence of steps to follows is:
 
 ------------------------------
 
-INITIALIZATION ([[Fig. 1|http://www.le.infn.it/padme/forWEB/Motors_screenshot/figure1motors.png]])
+INITIALIZATION
 
+[[http://www.le.infn.it/padme/forWEB/Motors_screenshot/figure1motors.png]]
 
 From Configuration&NMT select Initialize CAN
 
