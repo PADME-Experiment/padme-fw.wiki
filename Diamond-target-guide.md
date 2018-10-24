@@ -1,4 +1,4 @@
-## Active TARGET Operation ##
+## Active TARGET Operation and Readback Position Target/Mimosa ##
 ____________
 Login to target@l0padme3 (pw: YouShouldKnowYourself) and go to "/home/target/DCS/DiamondUser".
 
