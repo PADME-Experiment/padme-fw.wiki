@@ -3,8 +3,8 @@ ____________
 Login to target@l0padme3 (pw: YouShouldKnowYourself) and go to "/home/target/DCS/DiamondUser".
 
 **How to run the USER Target GUI**
-1) source init_dcs_user.sh
-2) root -l UserGUI_Target.C
+1) source init_dcs_user.sh  
+2) root -l UserGUI_Target.C   
 
 Be careful: from the Target PC in the CR, everyone should be able to use, it is always open.    
 
