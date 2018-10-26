@@ -8,4 +8,5 @@
 - [[USER Target GUI]]
 - [[Diamond and Mimosa step motors - how to]]
 - [[Setup vetos]]
+- Restart Reco online and RecoMonitor]]
 - [[Run list]]
