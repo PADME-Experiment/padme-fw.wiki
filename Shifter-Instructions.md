@@ -10,4 +10,3 @@
 - [[Setup vetos]]
 - [[Restart Reco online and RecoMonitor]]
 - [[Run list]]
-- [[How to restart Reco and Recomonitor]]
