@@ -5,7 +5,7 @@ ____________________
 **NOMINAL POSITION**
 __________________
 
-Target and Mimosa on beam
+**Target and Mimosa on beam**
 
 Target
 5.2 cm on the ruler 
