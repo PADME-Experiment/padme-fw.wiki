@@ -7,10 +7,10 @@ __________________
 
 Target and Mimosa on beam  
 
-Target  
-5.2 cm on the ruler 
-Mimosa.    
-9.5 cm on the ruler
+Target       
+5.2 cm on the ruler    
+Mimosa      
+9.5 cm on the ruler    
 
 Please now for the movement of the Target use the webcam feedback.  
 ____________
