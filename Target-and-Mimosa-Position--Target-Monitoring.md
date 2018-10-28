@@ -12,13 +12,13 @@ Target
 Mimosa
 9.5 cm on the ruler
 
-Please now for the movement of the Target use the webcam feedback.
+Please now for the movement of the Target use the webcam feedback.  
 ____________
 
 **Target High Voltage and Low Voltage Values**
 _______________
 
-The LV voltage must be under 5 V, with a current of max 0.2 A.
+The LV voltage must be under 5 V, with a current of max 0.2 A.    
 The HV voltage for this runs is of -250 V, with a current of few umA.
 
 
