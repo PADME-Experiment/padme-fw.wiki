@@ -5,7 +5,7 @@ ____________________
 **NOMINAL POSITION**
 __________________
 
-**Target and Mimosa on beam**
+Target and Mimosa on beam
 
 Target
 5.2 cm on the ruler 
@@ -15,7 +15,7 @@ Mimosa
 Please now for the movement of the Target use the webcam feedback.
 ____________
 
-Target High Voltage and Low Voltage Values
+**Target High Voltage and Low Voltage Values**
 _______________
 
 The LV voltage must be under 5 V, with a current of max 0.2 A.
