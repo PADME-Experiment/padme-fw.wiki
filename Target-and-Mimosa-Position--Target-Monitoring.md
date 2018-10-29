@@ -1,5 +1,5 @@
 _____________________
-Target and Mimosa position  
+**Target and Mimosa position**  
 ____________________
 In the section DCS, in the online monitor, a feedback of the position of Target and Mimosa online is available (MAX value is the MAX position before the mechanical stop (a screw).
 
