@@ -13,8 +13,8 @@ Target and Mimosa on beam, nominal position
 
 Please now for the movement of the Target use the webcam feedback.  
 
-Here a picture in which both of the detectors are on beam:
-[[http://www.le.infn.it/padme/forWEB/TargetMimosaOnBeam.png]]
+[Here|[http://www.le.infn.it/padme/forWEB/TargetMimosaOnBeam.png]] a picture in which both of the detectors are on beam:
+
 
 Here a picture in which both of the detectors are out of beam:
 [[http://www.le.infn.it/padme/forWEB/TargetMimosaOutOfBeam.png]]
