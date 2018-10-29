@@ -1,11 +1,9 @@
+_____________________
 Target and Mimosa position  
-
-In the section DCS, in the online monitor, a feedback of the position of Target and Mimosa online is available (MAX value is the MAX position before the mechanical stop (a screw).
 ____________________
-**NOMINAL POSITION**
-__________________
+In the section DCS, in the online monitor, a feedback of the position of Target and Mimosa online is available (MAX value is the MAX position before the mechanical stop (a screw).
 
-Target and Mimosa on beam  
+Target and Mimosa on beam, nominal position 
 
 Target       
 5.2 cm on the ruler (MAX value 5.3 cm)   
