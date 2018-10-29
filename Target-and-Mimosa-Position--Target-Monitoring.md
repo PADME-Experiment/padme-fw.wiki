@@ -7,7 +7,7 @@ Target and Mimosa on beam, nominal position
 
 **Target**       
 5.2 cm on the ruler (MAX value 5.3 cm)   
-____
+
 **Mimosa**      
 9.2-9.3 cm on the ruler (MAX value 9.5 cm)    
 
