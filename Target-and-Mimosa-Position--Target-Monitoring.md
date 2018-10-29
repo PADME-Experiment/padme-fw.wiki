@@ -19,7 +19,7 @@ ____________
 _______________
 
 The LV voltage must be under 5 V, with a current of max 0.2 A.       
-The HV voltage for this runs is of -250 V, with a current of few umA.
+The HV voltage for this runs is at -250 V, with a current of few umA.
 
 
   
