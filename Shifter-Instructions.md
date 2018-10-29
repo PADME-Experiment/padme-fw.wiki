@@ -7,6 +7,7 @@
 - [[Check ECAL/SAC HV]]
 - [[USER Target GUI]]
 - [[Diamond and Mimosa step motors - how to]]
+- [[Target and Mimosa Position -  Target Monitoring]]
 - [[Setup vetos]]
 - [[Restart Reco online and RecoMonitor]]
 - [[Run list]]
