@@ -12,6 +12,10 @@ Target and Mimosa on beam, nominal position
 9.2-9.3 cm on the ruler (MAX value 9.5 cm)    
 
 Please now for the movement of the Target use the webcam feedback.  
+
+Here a picture in which both of the detectors are on beam:
+[[http://www.le.infn.it/padme/forWEB/TargetMimosaOnBeam.png]]
+
 ____________
 
 **Target High Voltage and Low Voltage Values**
