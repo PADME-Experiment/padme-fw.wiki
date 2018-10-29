@@ -17,7 +17,7 @@ Here a picture in which both of the detectors are on beam:
 [[http://www.le.infn.it/padme/forWEB/TargetMimosaOnBeam.png]]
 
 
-[Here|http://www.le.infn.it/padme/forWEB/TargetMimosaOnBeam.png]] a picture in which both of the detectors are out of beam:
+[[Here|http://www.le.infn.it/padme/forWEB/TargetMimosaOnBeam.png]] a picture in which both of the detectors are out of beam:
 
 ____________
 
