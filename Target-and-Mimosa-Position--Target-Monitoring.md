@@ -5,9 +5,10 @@ In the section DCS, in the online monitor, a feedback of the position of Target 
 
 Target and Mimosa on beam, nominal position 
 
-Target       
+**Target**       
 5.2 cm on the ruler (MAX value 5.3 cm)   
-Mimosa      
+____
+**Mimosa**      
 9.2-9.3 cm on the ruler (MAX value 9.5 cm)    
 
 Please now for the movement of the Target use the webcam feedback.  
