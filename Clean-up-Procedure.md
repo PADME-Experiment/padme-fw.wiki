@@ -3,7 +3,7 @@ In some, hopefully rare, cases, the DAQ system can have problems both during or 
 ## Level1/Merger node clean-up
 This procedure must be executed on nodes **l1padme3** (showed as l1padme1, once connected) and **l1padme4** (showed as l1padme2, once connected). Here we show the example for **l1padme4**.
 
-Logon **l1padme4** as **daq**
+Logon **l1padme4** as **daq** (password for daq is on the board in Control Room)
 ```
 [daq@l1padme2 ~]$ cd DAQ
 [daq@l1padme2 DAQ]$ tools/kill_lvl1.sh
