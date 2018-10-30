@@ -1,5 +1,11 @@
 ## Active TARGET Operation and Readback Position Target/Mimosa ##
 ____________
+
+Be careful: from the Target PC in the CR, everyone should be able to use, it is always open.  
+
+If it's not already open, follow the instructions.
+
+
 Login to target@l0padme3 (pw: YouShouldKnowYourself) and go to "/home/target/DCS/DiamondUser".
 
 **How to run the USER Target GUI**
@@ -8,8 +14,7 @@ Login to target@l0padme3 (pw: YouShouldKnowYourself) and go to "/home/target/DCS
 
 2) root -l UserGUI_Target.C   
 
-Be careful: from the Target PC in the CR, everyone should be able to use, it is always open.    
-
+  
 ______________________
 
 [[http://www.le.infn.it/padme/forWEB/USERDiamondGUI.png]]
@@ -43,9 +48,13 @@ Two potentiometers allow to have a readback of the position of the Target and Mi
 The GUI provides the readback of the voltage and current of the potentiometer.  
 In addiction another box provides the related position of each detector.    
 
-If the output of the LV is disabled, it's not possible to have a readback of the position for the motors, turn on the diamond before doing any operation (a new version of the GUI will be used).    
+**!**  
+**Be careful:**    
 
-The potentiometers have to be fixed better and the written position on the GUI in principle could not be exactly the same of the real one of the ruler.
+1) this first version of the GUI doesn't allow to have a readback of the motors while the diamond is OFF.
+This point will be implemented in the next version;
+
+2) the potentiometers have to be fixed better and the written position on the GUI in principle could not be exactly the same of the real one of the ruler.
 
 
 Safety suggestion: don't move the Diamond while is ON in this phase of the experiment.
