@@ -1,9 +1,9 @@
 ## Active TARGET Operation and Readback Position Target/Mimosa ##
 ____________
 
-Be careful: from the Target PC in the CR, everyone should be able to use, it is always open.  
-
-If it's not already open, follow the instructions.
+On the Target PC in the CR the USER Target GUI is always open;  everyone should be able to use it.
+  
+If it's not already open (check to be sure, don't open another GUI if it's already open!), follow the instructions.
 
 
 Login to target@l0padme3 (pw: YouShouldKnowYourself) and go to "/home/target/DCS/DiamondUser".
