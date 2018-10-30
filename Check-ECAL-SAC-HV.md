@@ -1,4 +1,4 @@
-1. Log in to ssh -XY daq@l0padme1 (password for daq is on the board in Control Room),then type ssh admin@192.168.62.10 (same here, password in on the board in Control Room)
+1. Log in to ssh -XY daq@l0padme1 (password for daq is on the board in Control Room),then type ssh admin@192.168.62.10 (same here, password on the board in Control Room)
 2. To see all the channels, move to "Main", push "↵", select "Channels" and "↵"
 3. Move with the down arrow to see all the channels. Please **DON'T** change the values in V0set!
 4. All the channels belong to Group00. If you want to see only the SAC HV channels, use the tab button to move to the top menu, go to "Groups" and then select "Group01". To see again all the channels, use the same procedure selecting "Group00"
