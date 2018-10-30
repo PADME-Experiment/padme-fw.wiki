@@ -1,4 +1,4 @@
-Login to dcs@l0padme1 (pw: Padme$$DCS).
+Login to dcs@l0padme1 (dcs password).
 
 1. To read the status of all vetos online: status_sipmcomm
 2. To put on all vetos online: on_sipmcomm
