@@ -52,5 +52,23 @@ kill 23567 23656 23658 23747
 [daq@l0padme1 run]$ rm *
 ```
 
+## Streams folders clean-up
+
+Sometimes, it could happen that the merger file looks like this:
+
+```
+- Opening output stream  4 '/home/daq/DAQ/local/streams/run_0000000_20181030_173618/run_0000000_20181030_173618_lvl1_04'
+Default pipe size: 65536
+Pipe size: 65536
+set pipe size failed.: Cannot allocate memory
+set pipe size failed.: Cannot allocate memory
+- Using a total of 5 output Level1 streams
+File /home/daq/DAQ/local/streams/run_0000000_20181030_173618/run_0000000_20181030_173618_trigger opened with format version 3
+ERROR - File does not start with the right tag - Expected 0x9 - Found 0x0
+ERROR while reading header of file /home/daq/DAQ/local/streams/run_0000000_20181030_173618/run_0000000_20181030_173618_b00_zsup. Aborting
+```
+
+In this case, you need to remove all the files inside the DAQ/local/streams folder, in **every machine** (that means daq user for l1padme3, l1padme4, l0padme4, l0padme5).
+
 ## Notes
 When this procedure is completed you can restart the DAQ system as described in [[Running the DAQ]].
