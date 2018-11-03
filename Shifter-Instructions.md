@@ -12,3 +12,4 @@
 - [[Restart Reco online and RecoMonitor]]
 - [[Run list]]
 - [[DCS alarm on shifter console]]
+- [[HV automatically set for all the ECAL channels]]
