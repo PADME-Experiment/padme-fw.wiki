@@ -1,7 +1,7 @@
 Since 3/11/2018 the DCS gives on the shifter console alarm concerning ECAL,SAC HV and SIPM HV,temp and error status.
 
 When the alarm window with red alerts appears on the shifter terminal (padmecr3) just click on the OK button and the alarm message will disappear.
-However the shifter should react quickly to these messages :+1: 
+However the shifter should react quickly to these messages :
 1) in case it's an ECAL or SAC HV alarm , please refer to the "Check ECAL/SAC HV" instructions and please pull back 
     the standard voltage on the channel giving an alarm
 2) in case it's a SIPM alarm, plase refer to the "Setup vetos" instructions and put back on ALL sipms (by default the shifter can't pull on a single channel - only for experts). This should be enough to cure the problem.
