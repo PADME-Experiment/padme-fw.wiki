@@ -11,3 +11,4 @@
 - [[Setup vetos]]
 - [[Restart Reco online and RecoMonitor]]
 - [[Run list]]
+- [[DCS alarm on shifter console]]
