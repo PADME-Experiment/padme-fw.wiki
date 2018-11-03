@@ -5,7 +5,10 @@ However the shifter should react quickly to these messages :
 1) in case it's an ECAL or SAC HV alarm , please refer to the "Check ECAL/SAC HV" instructions and please pull back 
     the standard voltage on the channel giving an alarm.
     The slot anc channel giving problem is listed in the alarm box
-2) in case it's a SIPM alarm, plase refer to the "Setup vetos" instructions and put back on ALL sipms (by default the shifter can't pull on a single channel - only for experts). This should be enough to cure the problem.
+2) in case it's a SIPM alarm, plase refer to the "Setup vetos" instructions and if necessary put back on ALL sipms (by default the shifter can't pull on a single channel - only for experts). This should be enough to cure the problem if it is a HV problem.
+If instead :
+a) it's a temperature problem first wait some minutes and then try to raise back all channels
+b) if it's an error status try to switch back again  the SIPMs. If the error persists, expert intervention is needed.
 
 If the alarm shows again quite often, please call experts:
 - ECAL/SAC refer to Clara Taruggi or Mauro Raggi
