@@ -1,4 +1,4 @@
-It's possibile tosate automatically the HV for each channel the calorimeter.
+It's possibile to set automatically the HV for all the ECAL channels.
 
 In **dcs@l0padme1**
 in the folder padme-dcs look for the setvolt_ecal.cc program and setvolt_ecal.exe
