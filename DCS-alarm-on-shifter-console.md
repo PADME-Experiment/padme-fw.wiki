@@ -1,7 +1,7 @@
 Since 3/11/2018 the DCS gives on the shifter console alarm concerning all channels with  ECAL,SAC HV and SIPM HV,temp and error status.
 
 When the alarm window with red alerts appears on the shifter terminal (padmecr3) just click on the OK button and the alarm message will disappear, but **before please annotate which alarm is that**.
-If you have closed the winopw anyhow, do not panic : anyhow, if the alarm reason has not been cured, the alarm will reappar in ~ 30 secs.
+If you have closed the window anyhow, do not panic : anyhow, if the alarm reason has not been cured, the alarm will reappar in ~ 30 secs.
 
 However the shifter should react quickly to these messages :
 1) in case it's an ECAL or SAC HV alarm , please refer to the "Check ECAL/SAC HV" instructions and please pull back 
