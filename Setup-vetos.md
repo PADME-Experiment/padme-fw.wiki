@@ -9,7 +9,6 @@ instruction to put them on or off.
 
 At the end, logout from dcs@l0padme1.
 
-At the moment status strips are being written to the monitor to check every 20 sec or so the V,I,Temp all all
+At the moment status strips are being written to the monitor to check every 20 sec or so the V,I,Temp of all
 veto stations
-in the DCS monitor windows and we're working to show it up in the DCS monitoring (please keep your fingers
-crossed!).
+in the DCS monitor - detector - pveto,eveto and hepveto windows and alarms are shown up in the shifter windows if necessary. 
