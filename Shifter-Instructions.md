@@ -14,3 +14,4 @@
 - [[DCS alarm on shifter console]]
 - [[HV automatically set for all the ECAL channels]]
 - [[Set up to its standard value  one single HV channel]]
+- [[Instructions for timepix3]]
