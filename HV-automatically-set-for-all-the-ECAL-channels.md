@@ -6,6 +6,8 @@ in the folder padme-dcs look for the **setvolt_ecal_all.cc** program and **setvo
 Execute in same folder with **./setvolt_ecal_all.exe**.
 The program sets each channel in the Calorimeter Map file at its calibrated value and sets it ON.
 
+The program sets ONLY ECAL channels. For SAC, please use the standard procedure to set them ON.
+
 By default the program is taking the values from:   
 **CalorimeterMap15pC.txt** file (hardcoded in the program) - Map with 15 pC/MeV voltages.  
 
