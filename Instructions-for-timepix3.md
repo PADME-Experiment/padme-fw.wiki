@@ -13,6 +13,7 @@ You have now to start a virtual machine properly configured to act on the detect
 [daq@l0padme3 timepix3]$ VirtualBox &
 
 ```
-
+The following panel will open
+![VirtualBox](file://home/padme/Pictures/VirtualBox.png)
 ..... work still in progress .......
 
