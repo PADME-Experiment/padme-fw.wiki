@@ -17,5 +17,8 @@ The following panel will open
 
 ![VirtualBox](file:///home/padme/Pictures/VirtualBox.png)
 
+click on the green arrow to start an Ubuntu 18.04.1 machine
+After a while you will see a desktop on the left is the icon to launch a Terminal
+
 ..... work still in progress .......
 
