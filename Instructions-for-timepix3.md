@@ -8,6 +8,11 @@ Last login: Sun Nov 11 12:39:34 2018 from padmecr3.lnf.infn.it
 [daq@l0padme3 ~]$ cd DAQ
 [daq@l0padme3 DAQ]$ cd timepix3/
 ```
+You have now to start a virtual machine properly configured to act on the detector
+```
+[daq@l0padme3 timepix3]$ VirtualBox &
+
+```
 
 ..... work still in progress .......
 
