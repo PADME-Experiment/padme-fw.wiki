@@ -15,7 +15,7 @@ You have now to start a virtual machine properly configured to operate the detec
 ```
 The following panel will open
 
-![VirtualBox](file:///home/padme/Pictures/VirtualBox.png)
+![VirtualBox](http://www.lnf.infn.it/~gianotti/Images/VirtualBox.png)
 
 click on the green arrow to start an Ubuntu 18.04.1 machine
 
