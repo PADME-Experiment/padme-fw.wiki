@@ -8,7 +8,7 @@ Last login: Sun Nov 11 12:39:34 2018 from padmecr3.lnf.infn.it
 [daq@l0padme3 ~]$ cd DAQ
 [daq@l0padme3 DAQ]$ cd timepix3/
 ```
-You have now to start a virtual machine properly configured to act on the detector
+You have now to start a virtual machine properly configured to operate on the detector
 ```
 [daq@l0padme3 timepix3]$ VirtualBox &
 
@@ -20,9 +20,9 @@ The following panel will open
 click on the green arrow to start an Ubuntu 18.04.1 machine
 
 
-After a while, you will see a desktop on the left is the icon to launch a Terminal.
+After a while, you will see a desktop, on the left is the icon to launch a Terminal.
 
-On the Terminal window make a cd in the directory controlscripts
+On the Terminal window make a cd in the directory **controlscripts**
 ```
 timepix3@timepix3-vb:$ cd controlscripts
 ```
