@@ -1,6 +1,13 @@
 **Make a run with Timepix3 detector** 
-First of all log on **l0padme3** username daq password the usual one
 
+First of all log on **l0padme3** username daq password the usual one. After logging on, cd to directory **DAQ/timepix3**.
+```
+[padme@padmecr3 ~]$ ssh -Y daq@l0padme3
+daq@l0padme3's password: 
+Last login: Sun Nov 11 12:39:34 2018 from padmecr3.lnf.infn.it
+[daq@l0padme3 ~]$ cd DAQ
+[daq@l0padme3 DAQ]$ cd timepix3/
+```
 
 ..... work still in progress .......
 
