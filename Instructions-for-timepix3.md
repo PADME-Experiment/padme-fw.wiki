@@ -26,7 +26,10 @@ On the Terminal window make a cd in the directory **controlscripts**
 ```
 timepix3@timepix3-vb:$ cd controlscripts
 ```
-
+Now you can launch the pyton script to make a timepix3 data acquisition
+```
+timepix3@timepix3-vb:~/controlscripts$ ./main.py 
+```
 
 ..... work still in progress .......
 
