@@ -20,7 +20,13 @@ The following panel will open
 click on the green arrow to start an Ubuntu 18.04.1 machine
 
 
-After a while you will see a desktop on the left is the icon to launch a Terminal
+After a while, you will see a desktop on the left is the icon to launch a Terminal.
+
+On the Terminal window make a cd in the directory controlscripts
+```
+timepix3@timepix3-vb:$ cd controlscripts
+```
+
 
 ..... work still in progress .......
 
