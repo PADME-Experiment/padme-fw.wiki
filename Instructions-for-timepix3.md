@@ -14,6 +14,8 @@ You have now to start a virtual machine properly configured to act on the detect
 
 ```
 The following panel will open
-![VirtualBox](file://home/padme/Pictures/VirtualBox.png)
+
+![VirtualBox](file:///home/padme/Pictures/VirtualBox.png)
+
 ..... work still in progress .......
 
