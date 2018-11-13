@@ -155,6 +155,8 @@ Only a single RunControl client can connect to the RunControl server at any give
 
 Please note that the client **MUST NOT** be stopped while the `new_run` procedure is in progress: this would leave the RunControl server in an indefinite state and will require stopping and restarting it.
 
+If you are leaving after your shift and none is coming after you, please close the client window: in this way, everyone who is not in control room can manage runs.
+
 ## Exiting from the system
 Use this procedure only if you want to **stop the main RunControl server**. This should be done only if the initialization or stop_run procedures fail and/or the system gets in a pathological state (no response to the client).
 ```
