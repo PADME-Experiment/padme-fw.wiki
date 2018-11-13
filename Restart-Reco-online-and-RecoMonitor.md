@@ -1,12 +1,12 @@
 1) Reco Online
  - login as  daq@l0padme3
  - go to Padme/PadmeReco
- - restart reco online with ./RunReco2.sh
+ - if you are saving data on **l1padme1**, restart reco online with ./RunReco.sh . If you are saving data on **l1padme2**, restart reco online with ./RunReco2.sh 
 
 2) RecoMonitor
  - login as monitor@l0padme3
  - go to monitor/RecoMonitor
- - restart reco monitor with ./RunRecoMonitor2.sh
+ - if you are saving data on **l1padme1**, restart reco monitor with ./RunRecoMonitor.sh . . If you are saving data on **l1padme2**, restart reco online with ./RunRecoMonitor2.sh
 
  Control that PadmeReco and RecoMonitor are taking the last run data file from the windows
  Be sure that the monitoring windows refresh the plots regularly and that they are consistent
