@@ -15,3 +15,4 @@
 - [[HV automatically set for all the ECAL channels]]
 - [[Set up to its standard value  one single HV channel]]
 - [[Data acquisition of Timepix3]]
+- [[Timepix hard reset]]
