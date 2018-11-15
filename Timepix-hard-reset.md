@@ -11,4 +11,4 @@ If Timepix DAQ is not working, first of all make a login to the master Timepix3 
 
 everything is fine. Otherwise, you need to enter Padme Hall to do an hard reset of Timepix3. The first attempt is trying to disconnect the two USBs connector from Timepix master PC (picture attached), and then execute "pingSlavePC" to see if anything changed. If not, you need to switch off the power to the Timepix master PC, and then switch it on again (button is on the other side of USB connectors).
 
-![VirtualBox](http://www.lnf.infn.it/~gianotti/Images/IMG_20181115_170832664.jpg
+![VirtualBox](http://www.lnf.infn.it/~gianotti/Images/IMG_20181115_170832664.jpg)
