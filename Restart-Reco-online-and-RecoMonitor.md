@@ -10,3 +10,9 @@
 
  Control that PadmeReco and RecoMonitor are taking the last run data file from the windows
  Be sure that the monitoring windows refresh the plots regularly and that they are consistent
+
+3) If the shifter sees trend plots are zero-ed and are not restarting after a few :
+ - login as monitor@l0padme3
+ - go to DigiDaq/Trends
+- if you are saving data on **l1padme1**, restart trend plots  with ./run.sh . 
+- If you are saving data on **l1padme2**, restart trend plots  with ./run2.sh
