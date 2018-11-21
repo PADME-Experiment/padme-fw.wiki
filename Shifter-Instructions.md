@@ -9,7 +9,7 @@
 - [[Diamond and Mimosa step motors - how to]]
 - [[Target and Mimosa Position -  Target Monitoring]]
 - [[Setup vetos]]
-- [[Restart Reco online and RecoMonitor]]
+- [[Restart Reco online, RecoMonitor and trends]]
 - [[Run list]]
 - [[DCS alarm on shifter console]]
 - [[HV automatically set for all the ECAL channels]]
