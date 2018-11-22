@@ -2,7 +2,7 @@
  - login as  daq@l0padme3
  - go to Padme/PadmeReco
  - if you are saving data on **l1padme1**, restart reco online with ./RunReco.sh . If you are saving data on **l1padme2**, restart reco online with ./RunReco2.sh 
- - an alternative script, currently in use, automatically detects the mergernode and launches PadmeRecoOk with the appropriate path for the input and output files: ./RunReco_mergernode.sh
+ - an alternative script, currently in use, automatically detects the mergernode and launches PadmeRecoOk with the appropriate path for the input and output files: **./RunReco_mergernode.sh**
 
 2) RecoMonitor
  - login as monitor@l0padme3
