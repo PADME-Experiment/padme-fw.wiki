@@ -27,8 +27,6 @@ This is the primary GRID-enabled tape-based storage system for the PADME experim
 
 This is the secondary **non-GRID-enabled** tape-based storage system for the PADME experiment. It is located at the KLOE experiment at the INFN LNF. Here PADME has a dedicated 350TB tape volume where all rawdata produced by the collaboration are copied as an emergency backup in case of faults at the CNAF tape library.
 
-
-
 ## CDR Setup
 These are the steps required for a user to run the PADME CDR on **padmeui**:
 1. Obtain a personal account from the [INFN LNF computing services](http://www.lnf.infn.it/computing/): this is needed for any computing-related activities at LNF and is mandatory to take shifts and access the PADME DAQ system.
@@ -60,3 +58,63 @@ mkdir run log
 ln -s $HOME/padme-fw/PadmeCDR/code/PadmeCDR.py PadmeCDR
 ```
 8. The system is now ready. All CDR activities will take place from within the **cdr** directory.
+
+## Starting the CDR service
+The current data distribution schema requires 4 instances of PadmeCDR to run simultaneously:
+
+1. Copy of new files from the l1padme3 DAQ data server to the LNF Tier2 disk system
+
+2. Copy of new files from the l1padme4 DAQ data server to the LNF Tier2 disk system
+
+3. Copy of new files from the LNF Tier2 disk system to the CNAF tape library
+
+4. Copy of new files from the LNF Tier2 disk system to the KLOE tape library
+
+To start the four instances you must run the following commands:
+```
+cd $HOME/cdr
+./PadmeCDR -S DAQ -D LNF -s l1padme3
+./PadmeCDR -S DAQ -D LNF -s l1padme4
+./PadmeCDR -S LNF -D CNAF
+./PadmeCDR -S LNF -D KLOE
+```
+The complete syntax of PadmeCDR is
+```
+PadmeCDR -S src_site -D dst_site [-s data_srv] [-i] [-h]
+  -S src_site     Source site ['DAQ', 'LNF', 'CNAF']
+  -D dst_site     Destination site ['LNF', 'CNAF', 'KLOE']
+  -s data_srv     Data server from which data are copied ['l1padme3', 'l1padme4']
+                  N.B. -s is only used when -S is DAQ
+  -i              Run the PadmeCDR server in interactive mode
+  -h              Show this help message and exit
+```
+Each instance of PadmeCDR will write a full log of its activities in the `log/PadmeCDRServer_<SRC>_<DST>.log` file. The log files of the four instances are therefore:
+```
+log/PadmeCDRServer_DAQ_l1padme3_LNF.log
+log/PadmeCDRServer_DAQ_l1padme4_LNF.log
+log/PadmeCDRServer_LNF_CNAF.log
+log/PadmeCDRServer_LNF_KLOE.log
+```
+
+## GRID Proxies
+When each of the four instances is started, it will ask for the password of the GRID-enabled certificate stored in `$HOME/.globus` (see above). This is needed to create a long term local proxy which is then stored in `run/long_proxy` and is used by PadmeCDR to renew the short term grid-enabled proxies needed to access the LNF storage system and the CNAF tape library. This long term proxy lasts 20 days and must be explicitly renewed before it expires.
+
+The command `voms-proxy-info --file run/long_proxy --timeleft` returns the number of seconds before the long term proxy expires, while the full information about the long term proxy can be obtained with:
+```
+voms-proxy-info --file run/long_proxy
+subject   : /DC=org/DC=terena/DC=tcs/C=IT/O=Istituto Nazionale di Fisica Nucleare/CN=Emanuele Leonardi leonardi@infn.it/CN=1182573855
+issuer    : /DC=org/DC=terena/DC=tcs/C=IT/O=Istituto Nazionale di Fisica Nucleare/CN=Emanuele Leonardi leonardi@infn.it
+identity  : /DC=org/DC=terena/DC=tcs/C=IT/O=Istituto Nazionale di Fisica Nucleare/CN=Emanuele Leonardi leonardi@infn.it
+type      : RFC3820 compliant impersonation proxy
+strength  : 1024
+path      : /home/leonardi/cdr/run/long_proxy
+timeleft  : 406:44:55
+key usage : Digital Signature, Key Encipherment, Data Encipherment
+```
+The command to renew the long term proxy for 20 days is
+```
+voms-proxy-init --valid 480:00 --out run/long_proxy 
+Enter GRID pass phrase for this identity:
+Created proxy in run/long_proxy.
+Your proxy is valid until Sun Dec 16 17:36:19 CET 2018
+```
