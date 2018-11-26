@@ -16,3 +16,4 @@
 - [[Set up to its standard value  one single HV channel]]
 - [[Data acquisition of Timepix3]]
 - [[Timepix hard reset]]
+- [[How to restart the DAQ status monitor in DCS summary page]]
