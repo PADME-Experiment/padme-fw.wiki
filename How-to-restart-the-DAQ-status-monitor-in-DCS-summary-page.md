@@ -4,7 +4,9 @@ Since these info are of primary importance for the shifters (specially if remote
 To get **ALL** the informations needed the script **HAS to run** from _daq@l0padme3_
 
 You can restart it by going to Padme/PadmeReco   and doing the following :
+
                **nohup ./control_merger.sh > /dev/null**
+
 to avoid cluttering the terminal and/or a log file with a lot of info
 
 The general summary page of the dcs in the monitoring updates every ~30' showing :
