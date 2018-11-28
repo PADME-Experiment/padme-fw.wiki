@@ -1,5 +1,5 @@
 # The PADME CDR System
-This section explains how to setup the PADME Central Data Recording (CDR) system.
+This section explains how the PADME Central Data Recording (CDR) system works and how to set it up on a new account.
 
 ## CDR Central Server
 All CDR activities must run on a dedicated server with good connections to both PADME DAQ system and to the GRID. The current CDR central server is **padmeui** (192.84.128.222) and is located at the INFN LNF Tier2. This node has a 10Gbps connection to the central Tier2 switch which is in turn connected to the PADME DAQ system with a 10Gbps link, to the CNAF Tier1 site with a >10Gbps link and to the KLOE library (see below) with a 1Gbps link.
@@ -13,7 +13,7 @@ PADME data can be stored into 4 different storage systems:
 
 These are two data servers directly connected to the PADME DAQ system, each providing 19TB of RAID6 disk space. From the LNF network they are known as **l1padme3** with ip address 193.206.82.206 and **l1padme4** with ip address 193.206.82.205 (for completeness, when seen from the online network, l1padme3 corresponds to l1padme1 and l1padme4 to l1padme2).
 
-All DAQ data are initially stored on these two nodes. These data are routinely deleted after the data are copied to the other (more permanent) storage systems in order to free space for the DAQ.
+All DAQ data are initially stored on these two nodes in rawdata format. These data are routinely deleted after the data are copied to the other (more permanent) storage systems in order to free space for the DAQ.
 
 **2. LNF Tier2 storage system**
 
@@ -56,6 +56,7 @@ mkdir $HOME/cdr
 cd $HOME/cdr
 mkdir run log
 ln -s $HOME/padme-fw/PadmeCDR/code/PadmeCDR.py PadmeCDR
+ln -s $HOME/padme-fw/PadmeCDR/tools/VerifyRunsToRemove.py VerifyRunsToRemove
 ```
 8. The system is now ready. All CDR activities will take place from within the **cdr** directory.
 
@@ -80,11 +81,13 @@ cd $HOME/cdr
 ```
 The complete syntax of PadmeCDR is
 ```
-PadmeCDR -S src_site -D dst_site [-s data_srv] [-i] [-h]
+PadmeCDR [-S src_site -D dst_site] [-L site] [-s data_srv] [-i] [-h]
   -S src_site     Source site ['DAQ', 'LNF', 'CNAF']
   -D dst_site     Destination site ['LNF', 'CNAF', 'KLOE']
+  -L site         Get list of files at given site ['ALL', 'DAQ', 'LNF', 'CNAF', 'KLOE']
+                  ALL will compare content of all sites (SLOW!)
   -s data_srv     Data server from which data are copied ['l1padme3', 'l1padme4']
-                  N.B. -s is only used when -S is DAQ
+                  N.B. -s is only used when -S/-L is DAQ
   -i              Run the PadmeCDR server in interactive mode
   -h              Show this help message and exit
 ```
@@ -101,7 +104,7 @@ When each of the four instances is started, it will ask for the password of the 
 
 The command `voms-proxy-info --file run/long_proxy --timeleft` returns the number of seconds before the long term proxy expires, while the full information about the long term proxy can be obtained with:
 ```
-voms-proxy-info --file run/long_proxy
+[leonardi@padmeui cdr]$ voms-proxy-info --file run/long_proxy
 subject   : /DC=org/DC=terena/DC=tcs/C=IT/O=Istituto Nazionale di Fisica Nucleare/CN=Emanuele Leonardi leonardi@infn.it/CN=1182573855
 issuer    : /DC=org/DC=terena/DC=tcs/C=IT/O=Istituto Nazionale di Fisica Nucleare/CN=Emanuele Leonardi leonardi@infn.it
 identity  : /DC=org/DC=terena/DC=tcs/C=IT/O=Istituto Nazionale di Fisica Nucleare/CN=Emanuele Leonardi leonardi@infn.it
@@ -111,13 +114,15 @@ path      : /home/leonardi/cdr/run/long_proxy
 timeleft  : 406:44:55
 key usage : Digital Signature, Key Encipherment, Data Encipherment
 ```
-The command to renew the long term proxy for 20 days is
+The command to renew the long term proxy for an additional 20 days is
 ```
-voms-proxy-init --valid 480:00 --out run/long_proxy 
+[leonardi@padmeui cdr]$ voms-proxy-init --valid 480:00 --out run/long_proxy 
 Enter GRID pass phrase for this identity:
 Created proxy in run/long_proxy.
 Your proxy is valid until Sun Dec 16 17:36:19 CET 2018
 ```
+Note that the long term proxy can be renewed without restarting the PadmeCDR instances: the new proxy will be automatically used when needed.
+
 ## CDR Tools
 ### VerifyRunsToRemove
 VerifyRunsToRemove compares the current content of the DAQ data servers (l1padme3 and l1padme4) with the files already stored on the CNAF Tape Library and reports a list of run directories which can be safely removed from the data servers.
