@@ -124,6 +124,11 @@ Your proxy is valid until Sun Dec 16 17:36:19 CET 2018
 ```
 Note that the long term proxy can be renewed without restarting the PadmeCDR instances: the new proxy will be automatically used when needed.
 
+## Stopping the CDR
+To ensure that the file copy processes are handled as "atomic" activities, thus minimizing the probability of getting only part of a file copied to its destination, a "soft stop" mechanism is in place. To ask each instance of PadmeCDR to stop as soon as it is in a safe condition, the user can create (touch) the `run/stop_cdr_<SRC>_<DST>` files (e.g. `touch run/stop_cdr_LNF_CNAF` will tell the instance which copies file from LNF to CNAF to stop). The corresponding PadmeCDR instance checks for the existence of this file every time it is in a "safe" state: if the file is found, PadmeCDR will delete it and gracefully exit. Note that, depending on the current copy state and on the bandwidth of the network connections, several seconds or even minutes can pass before PadmeCDR reacts to the stop_cdr file.
+
+Of course the good old `kill` of the PadmeCDR instances still works, but this should only be used as the last resort when the "soft stop" mechanism is not working or a gfal command gets stuck.
+
 ## CDR Tools
 ### VerifyRunsToRemove
 VerifyRunsToRemove compares the current content of the DAQ data servers (l1padme3 and l1padme4) with the files already stored on the CNAF Tape Library and reports a list of run directories which can be safely removed from the data servers.
