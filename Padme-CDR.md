@@ -91,13 +91,14 @@ PadmeCDR [-S src_site -D dst_site] [-L site] [-s data_srv] [-i] [-h]
   -i              Run the PadmeCDR server in interactive mode
   -h              Show this help message and exit
 ```
-Each instance of PadmeCDR will write a full log of its activities in the `log/PadmeCDRServer_<SRC>_<DST>.log` file. The log files of the four instances are therefore:
+Each instance of PadmeCDR will append a full log of its activities to the `log/PadmeCDRServer_<SRC>_<DST>.log` file. The log files of the four instances are therefore:
 ```
 log/PadmeCDRServer_DAQ_l1padme3_LNF.log
 log/PadmeCDRServer_DAQ_l1padme4_LNF.log
 log/PadmeCDRServer_LNF_CNAF.log
 log/PadmeCDRServer_LNF_KLOE.log
 ```
+Note that these log files are updated even when the `-i` option is selected.
 
 ## GRID Proxies
 When each of the four instances is started, it will ask for the password of the GRID-enabled certificate stored in `$HOME/.globus` (see above). This is needed to create a long term local proxy which is then stored in `run/long_proxy` and is used by PadmeCDR to renew the short term grid-enabled proxies needed to access the LNF storage system and the CNAF tape library. This long term proxy lasts 20 days and must be explicitly renewed before it expires.
