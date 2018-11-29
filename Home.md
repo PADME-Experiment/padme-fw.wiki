@@ -4,8 +4,6 @@ Welcome to the Padme software wiki!
 
 Here you can find information about all the software packages used by the [PADME collaboration](http://www.lnf.infn.it/acceleratori/padme/)
 
-- [[Software Requirements|Software Requirements]]
-- [[Installing the Software|Installing the Software]]
 - [[Instructions for the Shifter|Shifter Instructions]]
 - [[The PADME Software framework|Padme Software Home]]
 - [[The PADME DAQ system|Padme DAQ Home]]
