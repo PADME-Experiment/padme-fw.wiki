@@ -4,14 +4,14 @@ VerifyRunsToRemove compares the current content of the DAQ data servers (l1padme
 The tool syntax is:
 ```
 [leonardi@padmeui cdr]$ ./VerifyRunsToRemove -h
-VerifyRunsToRemove [-s server] [-c] [-Y year] [-h]
-  -s server  Select a single DAQ data server to check. Defalut: check both servers
+VerifyRunsToRemove [-s server] [-c] [-Y year] [-v] [-h]
+  -s server  Select a single DAQ data server to check (default: check both servers)
   -c         Enable checksum verification of files (safer but VERY SLOW)
   -Y year    Look for data from given year (default: current year)
   -v         Run in verbose mode (repeat to increase verbose output)
   -h         Show this help message and exit
 ```
-If no arguments are given, the script will get a full list of the rawdata files on the data servers and print a line for each run directory specifying if that directory can be deleted. E.g.
+If no arguments are given, the script will get a full list of the rawdata files on the data servers and print a line for each run directory specifying if that directory can be deleted or not. E.g.
 ```
 [leonardi@padmeui cdr]$ ./VerifyRunsToRemove
 l1padme3 - run_0000000_20181126_133741 - can be removed
