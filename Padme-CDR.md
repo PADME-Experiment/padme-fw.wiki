@@ -1,6 +1,11 @@
 # The PADME CDR System
 This section explains how the PADME Central Data Recording (CDR) system works and how to set it up on a new account.
-
+- [[The CDR Central Server]]
+- [[The CDR Data Servers]]
+- [[CDR Setup]]
+- [[Starting the CDR service]]
+- [[GRID Proxies]]
+- [[CDR Tools]]
 ## CDR Central Server
 All CDR activities must run on a dedicated server with good connections to both PADME DAQ system and to the GRID. The current CDR central server is **padmeui** (192.84.128.222) and is located at the INFN LNF Tier2. This node has a 10Gbps connection to the central Tier2 switch which is in turn connected to the PADME DAQ system with a 10Gbps link, to the CNAF Tier1 site with a >10Gbps link and to the KLOE library (see below) with a 1Gbps link.
 
