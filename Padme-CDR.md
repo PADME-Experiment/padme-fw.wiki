@@ -42,9 +42,9 @@ openssl pkcs12 -in myCert.p12 -nocerts -out $HOME/.globus/userkey.pem
 cp id_rsa_cdr $HOME/.ssh
 cp id_rsa_cdr.pub $HOME/.ssh
 ```
-These keys are needed to access the PADME DAQ data servers and the PADME account **pdm** on the KLOE tape library.
+These keys are needed to access the **daq** account on the PADME DAQ data servers and the PADME account **pdm** on the KLOE tape library.
 
-6. Get the latest version of the PADME software from the github repository and select the **develop** branch
+6. Get the latest version of the PADME software framework from the github repository and select the **develop** branch
 ```
 git clone https://github.com/PADME-Experiment/padme-fw $HOME/padme-fw
 cd $HOME/padme-fw
@@ -125,9 +125,9 @@ Your proxy is valid until Sun Dec 16 17:36:19 CET 2018
 Note that the long term proxy can be renewed without restarting the PadmeCDR instances: the new proxy will be automatically used when needed.
 
 ## Stopping the CDR
-To ensure that the file copy processes are handled as "atomic" activities, thus minimizing the probability of getting only part of a file copied to its destination, a "soft stop" mechanism is in place. To ask each instance of PadmeCDR to stop as soon as it is in a safe condition, the user can create (touch) the `run/stop_cdr_<SRC>_<DST>` files (e.g. `touch run/stop_cdr_LNF_CNAF` will tell the instance which copies file from LNF to CNAF to stop). The corresponding PadmeCDR instance checks for the existence of this file every time it is in a "safe" state: if the file is found, PadmeCDR will delete it and gracefully exit. Note that, depending on the current copy state and on the bandwidth of the network connections, several seconds or even minutes can pass before PadmeCDR reacts to the stop_cdr file.
+To ensure that the file copy processes are handled as "atomic" activities, thus minimizing the probability of getting only part of a file copied to its destination, a "soft stop" mechanism is in place. To ask each instance of PadmeCDR to stop as soon as it is in a safe condition, the user can create (touch) the `run/stop_cdr_<SRC>_<DST>` files. E.g. `touch run/stop_cdr_LNF_CNAF` will tell the instance which copies file from LNF to CNAF to stop. Each PadmeCDR instance checks for the existence of its corresponding stop_cdr file every time it is in a "safe" state: if the file is found, PadmeCDR will delete it and gracefully exit. Note that, depending on the current copy state and on the bandwidth of the network connections, several seconds or even minutes can pass before PadmeCDR reacts to the stop_cdr file.
 
-Of course the good old `kill` of the PadmeCDR instances still works, but this should only be used as the last resort when the "soft stop" mechanism is not working or a gfal command gets stuck.
+Of course the good old `kill` of the PadmeCDR instances still works, but this should only be used as the last resort when the "soft stop" mechanism is not working or a gfal command gets stuck. If a PadmeCDR process is `kill`ed, the CDR manager should verify from the log file if the last file was completely copied and remove any partially copied file from the destination system.
 
 ## CDR Tools
 ### VerifyRunsToRemove
