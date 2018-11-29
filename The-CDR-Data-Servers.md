@@ -16,4 +16,4 @@ This is the primary GRID-enabled tape-based storage system for the PADME experim
 
 **4. KLOE tape library**
 
-This is the secondary **non-GRID-enabled** tape-based storage system for the PADME experiment. It is located at the KLOE experiment at the INFN LNF. Here PADME has a dedicated 350TB tape volume where all rawdata produced by the collaboration are copied as an emergency backup in case of faults at the CNAF tape library.
+This is the secondary **non-GRID-enabled** tape-based storage system for the PADME experiment. It is located by the KLOE experiment at the INFN LNF. Here PADME has a dedicated 350TB tape volume where all rawdata produced by the collaboration are copied as an emergency backup in case of faults at the CNAF tape library.
