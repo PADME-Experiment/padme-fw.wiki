@@ -1,4 +1,4 @@
-- [[The CDR Data Servers]]
+- The CDR Data Servers
 - [[The CDR Central Server]]
 - [[CDR Setup]]
 - [[Starting the CDR service]]
