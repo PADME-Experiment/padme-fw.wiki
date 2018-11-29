@@ -1,3 +1,11 @@
+- [[The CDR Data Servers]]
+- [[The CDR Central Server]]
+- CDR Setup
+- [[Starting the CDR service]]
+- [[Stopping the CDR service]]
+- [[GRID Proxies]]
+- [[CDR Tools]]
+
 These are the steps required for a user to run the PADME CDR on **padmeui**:
 1. Obtain a personal account from the [INFN LNF computing services](http://www.lnf.infn.it/computing/): this is needed for any computing-related activities at LNF and is mandatory to take shifts and access the PADME DAQ system.
 2. Apply for a personal account on **padmeui** by sending an e-mail to the Tier2 manager [Elisabetta Vilucchi](mailto:elisabetta.vilucchi@lnf.infn.it). In your e-mail you must specify who you are and why you need the account on the node.
