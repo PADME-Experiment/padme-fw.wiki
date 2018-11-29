@@ -7,6 +7,7 @@ Here you can find information about all the software packages used by the [PADME
 - [[Software Requirements|Software Requirements]]
 - [[Installing the Software|Installing the Software]]
 - [[Shifter Instructions]]
+- [[The PADME DAQ|Padme DAQ Home]]
 - [[PadmeDAQ|PadmeDAQ]]
 - [[DAQ Event Format|DAQ Event Format]]
 - [[PADME and the Grid|Padme Grid Home]]
