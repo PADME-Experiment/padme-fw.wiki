@@ -7,9 +7,9 @@ Here you can find information about all the software packages used by the [PADME
 - [[Software Requirements|Software Requirements]]
 - [[Installing the Software|Installing the Software]]
 - [[Shifter Instructions]]
-- [[The PADME DAQ|Padme DAQ Home]]
-- [[PADME and the Grid|Padme Grid Home]]
+- [[The PADME DAQ system|Padme DAQ Home]]
 - [[The Padme CDR system|Padme CDR]]
+- [[PADME and the Grid|Padme Grid Home]]
 - [[MonteCarlo Production|MonteCarlo Production]]
 - [[OnLine nodes configuration|OnLine nodes configuration]]
 - [Useful Git HowTo guide from the NA62 Collaboration](https://na62-sw.web.cern.ch/sites/na62-sw.web.cern.ch/files/doxygen/githowto.html)
