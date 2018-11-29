@@ -4,6 +4,7 @@ This section explains how the PADME Central Data Recording (CDR) system works an
 - [[The CDR Data Servers]]
 - [[CDR Setup]]
 - [[Starting the CDR service]]
+- [[Stopping the CDR service]]
 - [[GRID Proxies]]
 - [[CDR Tools]]
 ## CDR Central Server
