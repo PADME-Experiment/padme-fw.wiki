@@ -6,7 +6,8 @@ Here you can find information about all the software packages used by the [PADME
 
 - [[Software Requirements|Software Requirements]]
 - [[Installing the Software|Installing the Software]]
-- [[Shifter Instructions]]
+- [[Instructions for the Shifter|Shifter Instructions]]
+- [[The PADME Software framework|Padme Software Home]]
 - [[The PADME DAQ system|Padme DAQ Home]]
 - [[The Padme CDR system|Padme CDR]]
 - [[PADME and the Grid|Padme Grid Home]]
