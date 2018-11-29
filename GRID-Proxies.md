@@ -1,3 +1,11 @@
+- [[The CDR Data Servers]]
+- [[The CDR Central Server]]
+- [[CDR Setup]]
+- [[Starting the CDR service]]
+- [[Stopping the CDR service]]
+- GRID Proxies
+- [[CDR Tools]]
+
 When each of the four instances is started, it will ask for the password of the GRID-enabled certificate stored in `$HOME/.globus` (see above). This is needed to create a long term local proxy which is then stored in `run/long_proxy` and is used by PadmeCDR to renew the short term grid-enabled proxies needed to access the LNF storage system and the CNAF tape library. This long term proxy lasts 20 days and must be explicitly renewed before it expires.
 
 The command `voms-proxy-info --file run/long_proxy --timeleft` returns the number of seconds before the long term proxy expires, while the full information about the long term proxy can be obtained with:
