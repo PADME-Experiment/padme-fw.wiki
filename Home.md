@@ -9,6 +9,7 @@ Here you can find information about all the software packages used by the [PADME
 - [[Shifter Instructions]]
 - [[PadmeDAQ|PadmeDAQ]]
 - [[DAQ Event Format|DAQ Event Format]]
+- [[PADME and the Grid|Padme Grid Head]]
 - [[The PADME VO|Padme VO]]
 - [[PADME on the Grid|Padme Grid]]
 - [[The Padme CDR system|Padme CDR]]
