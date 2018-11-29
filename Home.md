@@ -9,7 +9,7 @@ Here you can find information about all the software packages used by the [PADME
 - [[Shifter Instructions]]
 - [[PadmeDAQ|PadmeDAQ]]
 - [[DAQ Event Format|DAQ Event Format]]
-- [[PADME and the Grid|Padme Grid Head]]
+- [[PADME and the Grid|Padme Grid Home]]
 - [[The Padme CDR system|Padme CDR]]
 - [[MonteCarlo Production|MonteCarlo Production]]
 - [[OnLine nodes configuration|OnLine nodes configuration]]
