@@ -17,3 +17,4 @@
 - [[Data acquisition of Timepix3]]
 - [[Timepix hard reset]]
 - [[How to restart the DAQ status monitor in DCS summary page]]
+- [[How to restart the monitor]]
