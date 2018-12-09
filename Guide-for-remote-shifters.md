@@ -1,1 +1,3 @@
-[Guide for remote shifters](https://agenda.infn.it/getFile.py/accesscontribId=0&resId=0&materialId=slides&confId=17471)
+For the moment see the indico Padme working group meetings page at the meeting of 29 November and click on the "Remote Shifter Instructions" slides
+
+.. working to provide also a local copy visible from github wiki
