@@ -1,0 +1,1 @@
+[Guide for remote shifters](https://agenda.infn.it/getFile.py/accesscontribId=0&resId=0&materialId=slides&confId=17471)
