@@ -40,7 +40,7 @@ l1padme4 - run_0000000_20181121_112534 - can be removed
 Please note that, to improve performance, files are just checked for existance in the CNAF Tape Library. The `-c` option enables the much safer but much much slower adler32 checksum verification of the compared files. If you feel paranoid and there is plenty of time before the data servers fill up, you can enable this feature. However note that an adler32 checksum verification is active during each step of the PadmeCDR file copying process, so in principle this check is redundant.
 
 ### VerifyRun
-VerifyRun checks if all files of a given run have been correctly copied from teh DAQ server to LNF and CNAF. As it retrieves the checksum of each file from the three sites, it is quite slow. Any file missing from a site or with the wrong checksum is reported.
+VerifyRun checks if all files of a given run have been correctly copied from the DAQ server to LNF and CNAF. As it retrieves the checksum of each file from the three sites, it is quite slow. Any file missing from a site or with the wrong checksum is reported.
 
 The tool syntax is:
 ```
