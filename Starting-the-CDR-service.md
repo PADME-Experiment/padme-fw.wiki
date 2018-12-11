@@ -44,3 +44,5 @@ log/PadmeCDRServer_LNF_CNAF.log
 log/PadmeCDRServer_LNF_KLOE.log
 ```
 Note that these log files are updated even when the `-i` option is selected.
+
+The CDR Manager should also start the CDRMonitor service which will update the CDR page on the DCS monitor system running on l0padme3. CDRMonitor can be started from the CDR directory with the command `./CDRMonitor` and will write some log information to `log/CDRMonitor.log`. Information will then be visible from the DCS monitor system on `l0padme3:9090` at page `DCS - CDR - CDR_Summary - Summary`.
