@@ -5,7 +5,7 @@
 - [[SAC map]]
 - [[TARGET map]]
 - [[Check ECAL/SAC HV]]
-- Fixing tripped channel on ECAL
+- [[Fixing tripped channel on ECAL]]
 - [[Diamond Target GUIDE]]
 - [[Diamond and Mimosa step motors - how to]]
 - [[Target and Mimosa Position -  Target Monitoring]]
