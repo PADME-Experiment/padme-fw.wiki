@@ -1,5 +1,6 @@
 - [[Running the DAQ]]
 - [[Clean-up Procedure]]
+- [[DAQ Troubleshooting]]
 - [[Reset VME crates]]
 - [[ECAL map]]
 - [[SAC map]]
