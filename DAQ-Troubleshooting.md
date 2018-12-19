@@ -53,3 +53,7 @@ If the beam is in stable conditions and the triggers are being sent, then the pr
 * turn the crate ON with the same switch
 
 After completing this procedure: close the experimental area, go back to the control room, do the [[Clean-up Procedure]], ask for the beam to be restarted, and when the beam is back to normal restart the DAQ.
+
+Before restarting normal DAQ , remember that if you have reset manually (or from remote) the NIM crate
+ the Veto HV HAS to be reset to nominal values , because it's OFF !!
+For the procedure see  
