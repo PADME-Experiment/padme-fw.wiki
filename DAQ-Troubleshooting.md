@@ -30,9 +30,9 @@ Reconnect the cable as shown in the picture above and verify that now the PLLLCK
 
 When all PLLLCK lights are ON (including that of board 28 in the target area!), you are done: close the experimental area, go back to the control room, execute the [[Clean-up Procedure]] (init failures usually leave the DAQ in an unhealthy status), ask the DAFNE shifters for beam, and restart the DAQ checking that now all boards complete initialization correctly.
 
-### Trigger board gets stuck
+### No triggers
 
-It is possible that the trigger board gets stuck. In this case the trigger log file stops showing incoming triggers:
+It is possible that the trigger log file stops showing incoming triggers:
 ```
 [daq@l0padme1 runs]$ tail -f run_0000000_20181219_153625/log/run_0000000_20181219_153625_trigger.log 
 - Trigger 11400 0x24901108df3a820   71101032480 0x1  292 2040.125122ms 2s
@@ -43,4 +43,13 @@ It is possible that the trigger board gets stuck. In this case the trigger log f
 ```
 The first thing to do is to check with the DAFNE shifter if the beam is ON and the triggers are correctly being sent. If the problem is with the beam, just stop the DAQ, do the [[Clean-up Procedure]], and wait for the beam to be back to normal before restarting the DAQ.
 
-If the beam is in stable conditions and the triggers are being sent, then the problem might be with the Trigger board getting stuck. In this case it should be reset: ask for access, go to the experimental area, locate the NIM crate in the right side rack (close to the entrance door), turn the crate OFF with the switch on the bottom right of the front panel, wait a few seconds and then turn the crate ON again with the same switch.
+If the beam is in stable conditions and the triggers are being sent, then the problem might be that the Trigger board got stuck. The procedure to reset it is:
+* stop the DAQ
+* ask for access
+* go to the experimental area
+* locate the NIM crate in the rack on the right (close to the entrance door)
+* turn the crate OFF with the switch on the bottom right of the front panel
+* wait a few seconds
+* turn the crate ON with the same switch
+
+After completing this procedure: close the experimental area, go back to the control room, do the [[Clean-up Procedure]], ask for the beam to be restarted, and when the beam is back to normal restart the DAQ.
