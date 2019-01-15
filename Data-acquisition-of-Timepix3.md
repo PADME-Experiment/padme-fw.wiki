@@ -35,3 +35,12 @@ As an alternative you can log on the Master PC controlling the detector
 ```
 [daq@l0padme3 timepix3]$ ssh -Y advacam@192.168.60.97
 ```
+Move in the proper directory where is the control python script 
+```
+advacam@nucm:~$ cd controlapp/
+```
+Then launch the script with the command
+```
+advacam@nucm:~/controlapp$ python3 main.py &
+```
+
