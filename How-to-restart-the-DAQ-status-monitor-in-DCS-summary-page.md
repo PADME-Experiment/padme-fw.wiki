@@ -5,7 +5,7 @@ To get **ALL** the informations needed the script **HAS to run** from _daq@l0pad
 
 You can restart it by going to Padme/PadmeReco   and doing the following :
 
-               nohup ./control_merger.sh > /dev/null
+               nohup ./control_merger_2019.sh > /dev/null
 
 to avoid cluttering the terminal and/or a log file with a lot of info
 
