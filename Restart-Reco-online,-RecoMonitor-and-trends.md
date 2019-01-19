@@ -14,5 +14,4 @@
 3) If the shifter sees trend plots are zero-ed and are not restarting after a few :
  - login as monitor@l0padme3
  - go to DigiDaq/Trends
-- if you are saving data on **l1padme1**, restart trend plots  with ./run.sh . 
-- If you are saving data on **l1padme2**, restart trend plots  with ./run2.sh
+ - restart trend plots  with **./run_t_2019.sh**
