@@ -20,4 +20,5 @@
 - [[Timepix hard reset]]
 - [[How to restart the DAQ status monitor in DCS summary page]]
 - [[How to restart the monitor]]
+- [[ECAL Temperature readout]]
 - [[Guide for remote shifters]]
