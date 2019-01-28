@@ -1,5 +1,4 @@
-At the moment only the crate on the right side of the ECAL in BTF (IP=192.168.62.20) is remotely
-monitored.
+At the moment only the crate on the right side of ECal when seen from the back in BTF (IP=192.168.62.20) is remotely monitored.
 This crate houses the Trigger Board AND the Veto HV and amplified readout from SiPMs.
 In case you follow the reset procedure **YOU HAVE TO RESET THE VETOS MANUALLY** as described in the 
 corresponding shifter page.
