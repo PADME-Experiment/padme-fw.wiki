@@ -2,7 +2,7 @@
 - [[Clean-up Procedure]]
 - [[DAQ Troubleshooting]]
 - [[Reset VME crates]]
-- [[Reset NIM crates]]
+- [[Reset NIM crate]]
 - [[ECAL map]]
 - [[SAC map]]
 - [[TARGET map]]
