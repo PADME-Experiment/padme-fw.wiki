@@ -109,23 +109,26 @@ level1 0 ready
 level1 1 ready
 ...
 merger ready
+trigger init
+adc 0 zsup_init
+adc 1 zsup_init
+...
+adc 28 zsup_init
+adc 0 daq_init
+adc 1 daq_init
+...
+adc 28 daq_init
 trigger ready
-adc 0 zsup_ready
-adc 1 zsup_ready
-...
-adc 9 zsup_ready
-adc 0 init
-adc 1 init
-...
-adc 9 init
 adc 0 ready
 adc 1 ready
 ...
-adc 9 ready
+adc 28 ready
 New run initialization completed correctly
 init_ready
 ```
 The initialization procedure for the full experiment (29 ADC boards) takes up to 2 minutes, so wait patiently.
+
+In some occasions the initialization procedure can time-out, fail or get stuck. In any of this happens, please check the [[DAQ Troubleshooting]] page for the correct recovery procedure. If all recovery procedures fail, it is time to call an expert.
 
 If one of the boards gets stuck, it will not respond to the initialization procedure. In this case the list of `adc NN ready` messages will be incomplete and the system will not give back control to the operator for a long time (several minutes). If this happens, the best strategy is to follow the procedure described in **Exiting from the system** below, execute the usual [[clean-up procedure|Clean-up Procedure]], then [[reset the VME crates|Reset VME Crates]] and finally restart the whole system starting with the RunControl server. This whole procedure should be tried a couple of times before giving up. If after this the initialization keeps failing, it is time to call an expert.
 
