@@ -15,6 +15,20 @@ Relevant files:
 <run>_b<n>_zsup.log    ADC board <n> zero suppression process. n=00-28
 ```
 
+### RunControl stuck when changing setup
+In rare occasions (under investigation), the RunControl server gets stuck when executing the `change_setup` procedure. In this case the shifter must exit from the RunControl client with `CTRL-C`, identify the process associated to the RunControl server with the `ps` command, `kill -9` this process, and finally restart the RunControl server.
+
+```
+[daq@l0padme1 DAQ]$ ps -fu daq | grep RunControl
+daq       14622      1  0 11:27 ?        00:00:00 /usr/bin/python ./RunControl --server
+daq       15288  61101  0 12:30 pts/2    00:00:00 grep RunControl
+[daq@l0padme1 DAQ]$ kill -9 14622
+[daq@l0padme1 DAQ]$ ./RunControl --server
+```
+
+### Trigger initialization problem
+If the run initialization procedure fails or times out before showing the `trigger ready` message, the problem is usually due to the trigger board getting stuck. In this case the shifter should follow the reset procedure described in the **No triggers** paragraph below.
+
 ### Board initialization problem
 If several boards fail at the initialization stage (message `adc <n> fail` on the RunControl client) this could be a problem with the clock signal propagation. A clear indication for this is that all boards up to a given one succeed and all (most) the others fail, e.g. 0->4 ok and 5->28 fail.
 
@@ -62,4 +76,4 @@ If this does not work, then you may try to reset the crate manually following th
 * execute the [[Clean up Procedure]]
 * restart the DAQ
 
-**PLEASE NOTE** that after resetting the NIM crate, either via network or manually, you MUST re-enable the Veto controller boards following the procedure described in [[Setup Vetos]] page.
+**PLEASE NOTE** that after resetting the NIM crate, either via network or manually, you MUST re-enable the Veto controller boards following the procedure described in the [[Setup Vetos]] page.
