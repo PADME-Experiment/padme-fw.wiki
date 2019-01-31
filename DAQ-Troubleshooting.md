@@ -30,6 +30,8 @@ daq       15288  61101  0 12:30 pts/2    00:00:00 grep RunControl
 If the run initialization procedure fails or times out before showing the `trigger ready` message, the problem is usually due to the trigger board getting stuck. In this case the shifter should follow the reset procedure described in the **No triggers** paragraph below.
 
 ### Board initialization problem
+If one of the boards gets stuck, it will not respond to the initialization procedure. In this case the list of `adc NN ready` messages will be incomplete and the system will not give back control to the operator for a long time (several minutes). If this happens, the best strategy is to follow the procedure described in **Exiting from the system** below, execute the usual [[clean-up procedure|Clean-up Procedure]], then [[reset the VME crates|Reset VME Crates]] and finally restart the whole system starting with the RunControl server. This whole procedure should be tried a couple of times before giving up. If after this the initialization keeps failing, it is time to call an expert.
+
 If several boards fail at the initialization stage (message `adc <n> fail` on the RunControl client) this could be a problem with the clock signal propagation. A clear indication for this is that all boards up to a given one succeed and all (most) the others fail, e.g. 0->4 ok and 5->28 fail.
 
 To verify if this is the problem (and to fix it), first ask for access to the experimental area, then go to the VME crates and look at the PLLLCK light of each ADC board: if this light is ON, clock signal is correctly synchronized, if it is OFF or blinking then there is a problem with the clock signal.
