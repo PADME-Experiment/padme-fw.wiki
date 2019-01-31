@@ -43,17 +43,23 @@ It is possible that the trigger log file stops showing incoming triggers:
 ```
 The first thing to do is to check with the DAFNE shifter if the beam is ON and the triggers are correctly being sent. If the problem is with the beam, just stop the DAQ, do the [[Clean-up Procedure]], and wait for the beam to be back to normal before restarting the DAQ.
 
-If the beam is in stable conditions and the triggers are being sent, then the problem might be that the Trigger board got stuck. The procedure to reset it is:
+If the beam is in stable conditions and the triggers are being sent, then the problem might be that the Trigger board got stuck. To restart it you must
 * stop the DAQ
-* ask for access
+* reset the NIM crate following the procedure described in the [[Reset NIM crate]] page
+* execute the [[Clean up Procedure]]
+* restart the DAQ
+
+If this does not work, then you may try to reset the crate manually following this procedure:
+* stop the DAQ
+* ask DAPHNE operators for access
 * go to the experimental area
 * locate the NIM crate in the rack on the right (close to the entrance door)
 * turn the crate OFF with the switch on the bottom right of the front panel
 * wait a few seconds
 * turn the crate ON with the same switch
+* close the experimental area
+* ask DAPHNE operators for beam
+* execute the [[Clean up Procedure]]
+* restart the DAQ
 
-After completing this procedure: close the experimental area, go back to the control room, do the [[Clean-up Procedure]], ask for the beam to be restarted, and when the beam is back to normal restart the DAQ.
-
-Before restarting normal DAQ , remember that if you have reset manually (or from remote) the NIM crate
-the Veto HV HAS to be reset to nominal values , because it's been turned OFF !!
-For the procedure to be followed see  [[Setup vetos]]
+**PLEASE NOTE** that after resetting the NIM crate, either via network or manually, you MUST re-enable the Veto controller boards following the procedure described in [[Setup Vetos]] page.
