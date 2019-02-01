@@ -40,14 +40,12 @@ At this point issuing the `ps -fu daq` command should not show any PadmeDAQ or n
 Logon **l0padme1** as **daq**
 ```
 [daq@l0padme1 ~]$ cd DAQ
-[daq@l0padme1 DAQ]$ ps -fu daq | grep PadmeTrig
-daq       95949  86608  0 16:36 pts/1    00:00:00 ssh -i /home/daq/.ssh/id_rsa_daq 192.168.60.2 ( /home/daq/DAQ/padme-fw/PadmeTrig/PadmeTrig.exe -c /home/daq/DAQ/runs/run_0000000_20181002_143526/cfg/run_0000000_20181002_143526_trigger.cfg )
-daq       95995  95986  0 16:36 ?        00:00:00 bash -c ( /home/daq/DAQ/padme-fw/PadmeTrig/PadmeTrig.exe -c /home/daq/DAQ/runs/run_0000000_20181002_143526/cfg/run_0000000_20181002_143526_trigger.cfg )
-daq       96072  95995  1 16:36 ?        00:00:10 /home/daq/DAQ/padme-fw/PadmeTrig/PadmeTrig.exe -c /home/daq/DAQ/runs/run_0000000_20181002_143526/cfg/run_0000000_20181002_143526_trigger.cfg
-[daq@l0padme1 DAQ]$ kill 96072
-[daq@l0padme4 DAQ]$ tools/kill_nc.sh 
+[daq@l0padme1 DAQ]$ tools/kill_trig.sh
+kill -9 24723
+[daq@l0padme1 DAQ]$ kill -9 24723
+[daq@l0padme1 DAQ]$ tools/kill_nc.sh 
 kill 23567 23656 23658 23747
-[daq@l0padme4 DAQ]$ kill 23567 23656 23658 23747
+[daq@l0padme1 DAQ]$ kill 23567 23656 23658 23747
 [daq@l0padme1 DAQ]$ cd local/run
 [daq@l0padme1 run]$ rm *
 ```
