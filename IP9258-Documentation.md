@@ -17,9 +17,9 @@ From within the INFN LNF LAN, point your browser to [http://192.168.62.205:8](ht
 ### Script access
 Scripts can interact with the IP9258 using the `wget` tool and a set of control URLs.
 
-Within the URLs, the 4 power lines are identified as `p61,p62,p63,p64`.
+Within the URLs, the 4 power lines are identified as `p61`,`p62`,`p63`,`p64`.
 
-Here is a list of examples with some of the available commands. For a full list please refer to the [User Manual](http://www.aviosys.com/downloads/manuals/power/9258S-T-SP-TP_manual-correct-default-IP.pdf).
+Here is a list of examples showing how to use some of the available commands. For a full list of commands please refer to the [User Manual](http://www.aviosys.com/downloads/manuals/power/9258S-T-SP-TP_manual-correct-default-IP.pdf).
 
 **Turn on power port 1**
 ```
@@ -47,7 +47,7 @@ Here is a list of examples with some of the available commands. For a full list 
 <html>p61=0,SetTime</html>
 ```
 ### Telnet access
-The IP9258 can also be accessed via the `telnet` protocol. The [User Manual](http://www.aviosys.com/downloads/manuals/power/9258S-T-SP-TP_manual-correct-default-IP.pdf) contains the full documentation for this protocol. Here we report a sample session:
+The IP9258 can also be accessed via the `telnet` protocol. The [User Manual](http://www.aviosys.com/downloads/manuals/power/9258S-T-SP-TP_manual-correct-default-IP.pdf) contains the full documentation for this protocol. Here we show a sample session:
 ```
 > telnet 192.168.62.205
 Trying 192.168.62.205...
