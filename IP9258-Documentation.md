@@ -12,7 +12,7 @@ Username: admin
 Password: <password> (please ask DAQ/DCS experts)
 ```
 ### Web browser access
-From within the INFN LNF LAN, point your browser to [http://192.168.62.205:8](http://192.168.62.205:8) and then follow the instructions contained in the User Manual.
+From within the INFN LNF LAN, point your browser to [http://192.168.62.205:80](http://192.168.62.205:80) and then follow the instructions contained in the User Manual.
 
 ### Script access
 Scripts can interact with the IP9258 using the `wget` tool and a set of control URLs.
