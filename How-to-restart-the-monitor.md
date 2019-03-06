@@ -9,7 +9,7 @@ version is down.
 
 Check first that no file exist like nohup.out or padmemonitor.log and in case delete them.
 Then delete the data.rec file.
-Next restart the monitor process with **nohup node padmenonitor.js &**
+Next restart the monitor process with **nohup node padmemonitor.js &**
 
 Check if it has started well by  looking at the nohup.out file for a few time and ...
  Good monitoring
