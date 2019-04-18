@@ -29,16 +29,34 @@ void       SetEventAbsTime(TTimeStamp t) { fEventAbsTime = t;    }
 ```
 
 ### EventRunTime
-Number of 80MHz clock ticks since the first event of the run. Obtained from Trigger board internal clock.
+Number of 80MHz clock ticks since the first event of the run. Computed from Trigger board internal clock counter status when trigger signal was produced.
 
 N.B. event 0 has EventRunTime=0 by definition
 ```
 ULong64_t fEventRunTime;
-ULong64_t GetEventRunTime() { return fEventRunTime; }
-void SetEventRunTime(ULong64_t t) { fEventRunTime = t; }
+ULong64_t GetEventRunTime()       { return fEventRunTime; }
+void SetEventRunTime(ULong64_t t) { fEventRunTime = t;    }
 ```
 
-`UInt_t fEventTrigMask;`
+### EventTrigMask
+Event trigger mask. Only lower 8 bits are currently used. Obtained from Trigger board.
+```
+bit 0: BTF trigger
+bit 1: cosmics trigger
+bit 2: unused
+bit 3: local trigger (from dual-timer module)
+bit 4: unused
+bit 5: reserved
+bit 6: random trigger
+bit 7: delayed trigger
+
+UInt_t fEventTrigMask;
+UInt_t GetEventTrigMask()       { return fEventTrigMask; }
+void SetEventTrigMask(UInt_t t) { fEventTrigMask = t;    }
+```
+
+### EventStatus
+
 `UInt_t fEventStatus;`
 `UInt_t fMissingADCBoards;`
 
