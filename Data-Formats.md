@@ -3,6 +3,7 @@ All PADME data formats are based on the ROOT framework and need the PadmeRoot li
 ***
 
 ## TRawEvent
+Top data structure for events coming from the PADME DAQ system.
 
 ### RunNumber
 Run number (0 for dummy runs)
@@ -96,4 +97,33 @@ TClonesArray* fADCBoards;
 UChar_t GetNADCBoards()       Return number of ADC boards contained in the array
 TADCBoard* AddADCBoard();     Add an ADC board to the array and return pointer to its data structure
 TADCBoard* ADCBoard(Int_t);   Return pointer to ADC board <b> data structure (0 <= b < fNADCBoards)
+```
+
+***
+
+## TTriggerInfo
+Information acquired from the Trigger board
+
+### TriggerCounter
+8-bit counter. Counts number of triggers produced by the Trigger board.
+```
+UInt_t fTriggerCounter;
+UInt_t GetTriggerCounter()          Return value of TriggerCounter for this event
+void   SetTriggerCounter(UInt_t v)  Set value of TriggerCounter for this event
+```
+
+### TriggerTime
+40-bit counter of 80 MHz clock ticks produced by the Trigger board internal clock.
+```
+ULong64_t fTriggerTime;
+ULong64_t GetTriggerTime()            Return value of TriggerTime for this event
+void      SetTriggerTime(ULong64_t v) Set value of TriggerTime for this event
+```
+
+### TriggerPattern
+8-bit trigger pattern showing which trigger signal(s) produced this trigger. See EventTrigMask for details.
+```
+UInt_t fTriggerPattern;
+UInt_t GetTriggerPattern()         Return value of TriggerPattern for this event
+void   SetTriggerPattern(UInt_t v) Set value of TriggerPattern for this event
 ```
