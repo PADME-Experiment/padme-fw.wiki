@@ -59,7 +59,11 @@ Bool_t EventTrigMaskGetBit(UChar_t b)   Return status (1=true, 0=false) of bit <
 ```
 
 ### EventStatus
+Event status mask. Only lower 2 bits are currently used. Defined by Merger.
 ```
+bit 0: event is complete (1=all boards are present, 0=one or more boards are missing)
+bit 1: autopass (0=autopass disabled, 1=autopass enabled)
+
 UInt_t fEventStatus;                Return current value of event status mask
 void SetEventStatus(UInt_t s)       Set event status mask to given value
 void EventStatusSetBit(UChar_t b)   Set bit <b> (b=0-7) of event status mask to 1
@@ -67,9 +71,29 @@ void EventStatusUnsetBit(UChar_t b) Set bit <b> (b=0-7) of event status mask to 
 Bool_t EventStatusGetBit(UChar_t b) Return status (1=true, 0=false) of bit <b> (b=0-7) of event status mask
 ```
 
-`UInt_t fMissingADCBoards;`
+### MissingADCBoards
+Bit mask of missing ADC boards. Bits 0-28 (we have 29 boards) are set to 1 if corresponding board is missing in this event. Created by Merger.
+```
+UInt_t fMissingADCBoards;
+UInt_t GetMissingADCBoards()               Return map of missing boards
+void SetMissingADCBoards(UInt_t m)         Set map of missing boards
+void MissingADCBoardsSetBit(UChar_t b)     Tag board <b> as missing
+void MissingADCBoardsUnsetBit(UChar_t b)   Tag board <b> as present
+Bool_t MissingADCBoardsGetBit(UChar_t b)   Check if board <b> is missing (1=missing, 0=not missing)
+```
+### TriggerInfo
+Pointer to TTriggerInfo data structure (see below) for this event.
+```
+TTriggerInfo* fTriggerInfo;
+TTriggerInfo* TriggerInfo()    Return pointer to Trigger data structure
+```
 
-`TTriggerInfo* fTriggerInfo;`
-
-`UChar_t fNADCBoards;`
-`TClonesArray* fADCBoards;`
+### ADCBoards
+TClonesArray of pointers to TADCBoard data structures (see below) contained in this event.
+```
+UChar_t fNADCBoards;
+TClonesArray* fADCBoards;
+UChar_t GetNADCBoards()       Return number of ADC boards contained in the array
+TADCBoard* AddADCBoard();     Add an ADC board to the array and return pointer to its data structure
+TADCBoard* ADCBoard(Int_t);   Return pointer to ADC board <b> data structure (0 <= b < fNADCBoards)
+```
