@@ -1,4 +1,10 @@
 # The PADME CDR System
+
+## WARNING
+The PADME CDR software has been moved to an [independent package](https://github.com/PADME-Experiment/padme-cdr): all software and documentation included in the padme-fw package is obsolete and will be removed
+
+***
+
 This section explains how the PADME Central Data Recording (CDR) system works and how to set it up on a new account.
 - [[The CDR Data Servers]]
 - [[The CDR Central Server]]
