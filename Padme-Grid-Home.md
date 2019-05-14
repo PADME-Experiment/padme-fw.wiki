@@ -2,3 +2,4 @@
 - [[The PADME VO|Padme VO]]
 - [[Certificate installation|Certificate installation]]
 - [[Grid Certificates for INFN|INFN Grid Certificates]] (in Italian)
+- [[How to access PADME data]]
