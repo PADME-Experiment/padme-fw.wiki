@@ -12,7 +12,7 @@ The local path to the files is identical at CNAF and at LNF, so to get a list of
 gfal-ls -l srm://atlasse.lnf.infn.it:8446/srm/managerv2?SFN=/dpm/lnf.infn.it/home/vo.padme.org/daq/2019/rawdata
 ```
 
-Files can also be copied to a local disk area using the ggfal-copy command. The copy can start either from the central repository at CNAF or, if available, from the LNF Tier1. Note that at CNAF files are usually stored on tape and require some time to be replicated to a local disk area before the actual copy of the file can start.
+Files can also be copied to a local disk area using the gfal-copy command. The copy can start either from the central repository at CNAF or, if available, from the LNF Tier1. Note that at CNAF files are usually stored on tape and require some time to be replicated to a local disk area before the actual copy of the file can start.
 
 The command to copy a single file to a local disk area (/tmp in the example) is:
 ```
