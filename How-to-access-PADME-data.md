@@ -5,7 +5,7 @@ To, e.g., get a list of all runs acquired in 2019 the command to use is:
 gfal-ls -l srm://storm-fe-archive.cr.cnaf.infn.it:8444/srm/managerv2?SFN=/padmeTape/daq/2019/rawdata
 ```
 
-Sizeable portions of the data are also copied to the PADME Tier1 site at INFN-LNF and can be accessed at the URI `srm://atlasse.lnf.infn.it:8446/srm/managerv2?SFN=/dpm/lnf.infn.it/home/vo.padme.org`
+Sizeable portions of the data are also replicated to the PADME Tier1 site at INFN-LNF and can be accessed at the URI `srm://atlasse.lnf.infn.it:8446/srm/managerv2?SFN=/dpm/lnf.infn.it/home/vo.padme.org`
 
 The local path to the files is identical at CNAF and at LNF, so to get a list of all runs acquired in 2019 which are currently available at LNF the command to use is:
 ```
@@ -20,3 +20,10 @@ gfal-copy srm://storm-fe-archive.cr.cnaf.infn.it:8444/srm/managerv2?SFN=/padmeTa
 ```
 
 To transfer a full run, one can use the [`TransferRun.sh`](https://github.com/PADME-Experiment/padme-cdr/wiki/CDR-Tools#transferrun) script available from the [padme-cdr package](https://github.com/PADME-Experiment/padme-cdr).
+
+If files are available at the LNF Tier1 site, they can also be directly accessed from PadmeReco and PadmeAnalysis using the xrootd protocol with URI `root://atlasse.lnf.infn.it:1094//vo.padme.org` and the usual local path.
+
+As an example, the syntax to run PadmeReco on a single rawdata file is
+```
+./PadmeReco -i root://atlasse.lnf.infn.it:1094//vo.padme.org/daq/2018/rawdata/run_0000000_20181219_194140/run_0000000_20181219_194140_lvl1_00_000.root
+```
