@@ -32,7 +32,7 @@ cd padme-fw
 git checkout develop
 ```
 
-As stated in the [HowTo Guide](https://na62-sw.web.cern.ch/sites/na62-sw.web.cern.ch/files/doxygen/githowto.html), before makeing any change to the code, make sure to create a new branch based on `develop` and switch to it. As an example:
+As stated in the [HowTo Guide](https://na62-sw.web.cern.ch/sites/na62-sw.web.cern.ch/files/doxygen/githowto.html), before doing any modification to the code, make sure to create a new branch based on `develop` and switch to it. As an example:
 ```
 git checkout develop
 git branch feature/mynewbranch
