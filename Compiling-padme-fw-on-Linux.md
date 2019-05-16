@@ -31,7 +31,7 @@ make
 This will create the file `libPadmeRoot.so` inside `padme-fw/PadmeRoot/lib`. The PADMEROOT environment variable, set by the configuration script, will allow all other packages to refer to this library and to the corresponding include files.
 
 ### Compiling PadmeMC
-PadmeMC is the program which simulates the PADME experiment with the MonteCarlo method. It is based on the [GEANT4 toolkit](https://geant4.web.cern.ch/) and is highky configurable with the use of datacards.
+PadmeMC is the program which simulates the PADME experiment with the MonteCarlo method. It is based on the [GEANT4 toolkit](https://geant4.web.cern.ch/) and is highly configurable with the use of datacards.
 
 After compiling PadmeRoot (see above), just `cd` to the PadmeMC directory and issue the `make` command.
 
