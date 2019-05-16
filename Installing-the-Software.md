@@ -24,12 +24,17 @@ git clone ssh://git@github.com/PADME-Experiment/padme-fw.git <localdir>
 
 A lot of useful information about git can be found in the [NA62 Git HowTo Guide](https://na62-sw.web.cern.ch/sites/na62-sw.web.cern.ch/files/doxygen/githowto.html), which explains most standard use cases and procedures also adopted by the PADME collaboration.
 
-As stated in the HowTo guide, please make sure to create a new branch based on `develop` and switch to it before making any change to the code. As an example:
+In general, you will want to use the `develop` branch which contains all up-to-date software. The `master` branch is used for production specific tasks and is usually quite old, while otherr branches are used for incomplete development tasks and should not be used unless you know what you are doing.
+
+To use the develop branch do
+```
+cd padme-fw
+git checkout develop
+```
+
+As stated in the [HowTo Guide](https://na62-sw.web.cern.ch/sites/na62-sw.web.cern.ch/files/doxygen/githowto.html), before makeing any change to the code, make sure to create a new branch based on `develop` and switch to it. As an example:
 ```
 git checkout develop
 git branch feature/mynewbranch
 git checkout feature/mynewbranch
 ```
-
-
-N.B. In order to run the PadmeDAQ software you need a [CAEN A3818 optical controller](http://www.caen.it/csite/CaenProd.jsp?parent=51&idmod=627) and the [CAENDigitizer](http://www.caen.it/csite/CaenProd.jsp?parent=38&idmod=717) and [CAENComm](http://www.caen.it/csite/CaenProd.jsp?parent=38&idmod=684) libraries installed on your computer.
