@@ -1,4 +1,5 @@
 - [[Software Requirements|Software Requirements]]
 - [[Installing the Software|Installing the Software]]
 - [[Data Formats|Data Formats]]
+- [[Compiling padme fw on Linux]]
 - [[Compiling padme fw on MacOS]]
