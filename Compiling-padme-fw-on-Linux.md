@@ -33,4 +33,9 @@ This will create the file `libPadmeRoot.so` inside `padme-fw/PadmeRoot/lib`. The
 ### Compiling PadmeMC
 PadmeMC is the program which simulates the PADME experiment with the MonteCarlo method. It is based on the [GEANT4 toolkit](https://geant4.web.cern.ch/) and is highky configurable with the use of datacards.
 
-After compiling PadmeRoot (see above), just cd to the PadmeMC directory and issue the make command.
+After compiling PadmeRoot (see above), just `cd` to the PadmeMC directory and issue the `make` command.
+
+### Compiling PadmeReco
+PadmeReco is the program which reconstructs physics event starting either from rawdata events coming from the PADME DAQ or from mcdata events produced by PadmeMC.
+
+After compiling PadmeRoot (see above), just `cd` to the PadmeReco directory and issue the `make` command.
