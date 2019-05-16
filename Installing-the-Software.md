@@ -17,7 +17,7 @@ ssh-keygen -t rsa -b 4096 -C "your_email@your_site"
 ```
 Inside the `.ssh` directory in your home directory you will find two files: `id_rsa` (private key) and `id_rsa.pub` (public key). To register this key into GitHub you have to copy the content of the public key file `id_rsa.pub` to the GitHub key registration page. This page is reachable from your GitHub home page with Your account (top right icon) -> Settings -> SSH and GPG keys -> New SSH key (choose any title you like).
 
-After the registration is completed, you can get a copy of the PADME software with the command:
+After the registration is completed, you can get a local copy of the PADME software framework with the command:
 ```
 git clone ssh://git@github.com/PADME-Experiment/padme-fw.git <localdir>
 ```
@@ -26,7 +26,7 @@ A lot of useful information about git can be found in the [NA62 Git HowTo Guide]
 
 In general, you will want to use the `develop` branch of the framework, which contains a somewhat verified and up-to-date version of the software. The `master` branch is used for production specific tasks and is usually quite old, while other branches are used for incomplete development tasks and should not be used unless you know what you are doing.
 
-To use the develop branch do
+To use the `develop` branch do
 ```
 cd padme-fw
 git checkout develop
