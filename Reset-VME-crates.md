@@ -1,6 +1,6 @@
 This procedure must be followed if one or more of the ADC boards are not initialized during the `new_run` procedure or if the `end_run` procedure fails with problems with the ADC boards.
 
-Please note that board **28** must be **MANUALLY** restarted with the procedure described in **Restarting board 28** below.
+Please note that board **28** must be restarted with the procedure described in **Restarting board 28** below.
 
 ## Restarting boards 0 to 27
 
@@ -20,8 +20,13 @@ Repeat the steps 1 to 5 for both IP addresses: all boards from 0 to 27 have now 
 
 ## Restarting board 28
 
-Board 28 is the ADC board collecting data from the diamond target. It is located in a small red VME crate vertically positioned beside the target/mimosa cross. Unfortunately, this crate is not accessible via the network and must be reset manually.
+Board 28 is the ADC board collecting data from the diamond target. It is located in a small red VME crate vertically positioned beside the target/mimosa cross. Since July 2019 this crate is connected to a remotely controlled power supply so that it can be reset without accessing the experimental area.
 
-For this the shifter must request access to BTF Experimental Hall 1 specifying to the operators that the **magnets must be switched off**.
-
-**Together with a BTF expert**, the shifter must then reach the instrumented area beside the diamond target, locate the red VME crate (photo will be added) and switch it off and on again using the green switch on the crate itself.
+To reset the board the shifter must be logged on **l0padme1** as **daq** (usual password). From the **DAQ** directory the procedure to reset the VME crate is:
+```
+[daq@l0padme1 DAQ]$ tools/board28 reset
+Resetting Board 28 - Please wait...
+Board 28 is now OFF
+.........
+Board 28 is back ON
+```
