@@ -7,7 +7,7 @@ Here you can find information about all the software packages used by the [PADME
 - [[Instructions for the Shifter|Shifter Instructions]]
 - [[The PADME Software framework|Padme Software Home]]
 - [[The PADME DAQ system|Padme DAQ Home]]
-- [[The Padme CDR system|Padme CDR]]
+- [The Padme CDR system](https://github.com/PADME-Experiment/padme-cdr/wiki)
 - [[PADME and the Grid|Padme Grid Home]]
 - [[MonteCarlo Production|MonteCarlo Production]]
 - [Useful Git HowTo guide from the NA62 Collaboration](https://na62-sw.web.cern.ch/sites/na62-sw.web.cern.ch/files/doxygen/githowto.html)
