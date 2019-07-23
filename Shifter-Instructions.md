@@ -16,7 +16,7 @@
 - [[Restart Reco online, RecoMonitor and trends]]
 - [[Run list]]
 - [[DCS alarm on shifter console]]
-- [[HV automatically set for all the ECAL channels]]
+
 - [[Set up to its standard value  one single HV channel]]
 - [[Data acquisition of Timepix3]]
 - [[Timepix hard reset]]
@@ -30,3 +30,4 @@
 - [[Reset NIM crate (old)]]
 - [[Check ECAL/SAC HV (old)]]
 - [[Fixing tripped channel on ECAL (old)]]
+- [[HV automatically set for all the ECAL channels (old)]]
