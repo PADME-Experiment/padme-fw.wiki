@@ -6,11 +6,11 @@ Please note that board **28** must be restarted with the procedure described in 
 
 The following instructions must be executed  while being logged on **l0padme1** as **daq** (usual password).
 
-1. cd DAQ/tools
-2. ./off_vme_right  to switch OFF the VME crate on the right in BTF1 (seen from the back)  [trigger+pveto+hepveto]
-3. ./off_vme_left   to switch OFF the VME crate on the left in BTF1 (seen from the back) [eveto]
-4. ./on_vme_right   to switch ON  the VME crate on the right in BTF1 (seen from the back)  [trigger+pveto+hepveto]
-5. ./off_vme_left   to switch OFF the VME crate on the left in BTF1 (seen from the back) [eveto]
+1. **cd DAQ/tools**
+2. **./off_vme_right**  to switch OFF the VME crate on the right in BTF1 (seen from the back)  [trigger+pveto+hepveto]
+3. **./off_vme_left**   to switch OFF the VME crate on the left in BTF1 (seen from the back) [eveto]
+4. **./on_vme_right**   to switch ON  the VME crate on the right in BTF1 (seen from the back)  [trigger+pveto+hepveto]
+5. **./off_vme_left**   to switch OFF the VME crate on the left in BTF1 (seen from the back) [eveto]
 
 All boards from 0 to 27 should have now been restarted.
 
