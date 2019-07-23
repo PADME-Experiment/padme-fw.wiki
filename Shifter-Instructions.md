@@ -16,7 +16,6 @@
 - [[Restart Reco online, RecoMonitor and trends]]
 - [[Run list]]
 - [[DCS alarm on shifter console]]
-
 - [[Set up to its standard value  one single HV channel]]
 - [[Data acquisition of Timepix3]]
 - [[Timepix hard reset]]
