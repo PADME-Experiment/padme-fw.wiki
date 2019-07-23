@@ -6,7 +6,7 @@ of the ECAL temperature sensors :
 1. **cd DAQ/tools**
 2. **./scan_ecal_temp.exe**
 
-When the shifter in charge knows that there will be no beam for an extended (>5 minutes) period of time **AND**
+When the shifter in charge knows that there will be no beam for an extended (>10 minutes) period of time **AND**
 the DAQ has been stopped accordingly you can do a serial reading (1 reading each 2 minutes) of the ECAL temperature sensors :
 1. **cd DAQ/tools**
 2. **./scan_ecal_temp.exe**
