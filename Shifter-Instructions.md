@@ -26,4 +26,4 @@
 
 ---------------------------------------
 - [[Reset VME crates (old)]]
-- [[Reset NIM crate (old)]]
+- [[Reset NIM crate(old)]]
