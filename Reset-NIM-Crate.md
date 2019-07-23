@@ -3,8 +3,8 @@ This crate houses the Trigger Board AND the Veto HV and amplified readout from S
 In case you follow the reset procedure **YOU HAVE TO RESET THE VETOS MANUALLY** as described in the 
 [[Setup Vetos]] shifter page.
 
-To set DOWN the NIM crate without entering BTF you have to log in as **dcs@l0padme1** and issue the
-command : **off_nim_right**
+To set DOWN the NIM crate without entering BTF you have to log in as **daq@l0padme1** and issue the
+command : **./DAQ/tools/off_nim_right**
 
-To reset UP the NIM crate without entering BTF you have to log in as **dcs@l0padme1** and issue the
-command : **on_nim_right**
+To reset UP the NIM crate without entering BTF you have to log in as **daq@l0padme1** and issue the
+command : **./DAQ/tools/on_nim_right**
