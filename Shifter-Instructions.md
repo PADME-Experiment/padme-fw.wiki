@@ -7,7 +7,7 @@
 - [[SAC map]]
 - [[TARGET map]]
 - [[Check ECAL/SAC HV]]
-- [[Switch ON/OFF ECAL]]-
+- [[Switch ON/OFF ECAL]]
 - [[Switch ON/OFF SAC]]
 - [[Diamond Target GUIDE]]
 - [[Diamond and Mimosa step motors - how to]]
