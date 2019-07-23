@@ -1,6 +1,8 @@
 # Never run the ECAL temperature readout with DAQ going on !!!!! # 
 
-Before the DAQ run starts **OR** after the DAQ run has ended you can log on dcs@l0padme1 and do a single readout
+***
+
+Before the DAQ run starts **OR** after the DAQ run has ended you can log on **dcs@l0padme1** and do a single readout
 of the ECAL temperature sensors :
 
 1. **cd padme-dcs**
