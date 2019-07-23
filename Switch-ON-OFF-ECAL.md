@@ -6,7 +6,7 @@ To set **OFF** **all** ECAL channels log to daq@l0padme1.then :
  1. **cd DAQ/tools**
  2. **./offvolt_ecal_all.exe**
 
-To set a single channel to its standard voltage :
+To set a **single channel** to its standard voltage :
 1. **cd DAQ/tools**
  2. **./setvolt_ecal_single.exe**
 
