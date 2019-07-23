@@ -13,6 +13,7 @@ The following instructions must be executed  while being logged on **l0padme1** 
 5. ./off_vme_left   to switch OFF the VME crate on the left in BTF1 (seen from the back) [eveto]
 
 All boards from 0 to 27 should have now been restarted.
+
 --> Please note that, if the vetos are running you have to set them up again 
 
 ## Restarting board 28
