@@ -23,3 +23,7 @@
 - [[How to restart the monitor]]
 - [[ECAL Temperature readout]]
 - [[Guide for remote shifters]]
+
+---------------------------------------
+- [[Reset VME crates (old)]]
+- [[Reset NIM crate (old)]]
