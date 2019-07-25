@@ -8,12 +8,12 @@ Please, log into dcs to make the operation.
 
 **********************
 
-To set DOWN the NIM crate without entering BTF you have to log in as **daq@l0padme1** and issue the
+To set DOWN the NIM crate without entering BTF you have to log in as **dcs@l0padme1** and issue the
 
 1. cd **bin**
 2. **./off_nim_right**
 
-To reset UP the NIM crate without entering BTF you have to log in as **daq@l0padme1** and issue the following
+To reset UP the NIM crate without entering BTF you have to log in as **dcs@l0padme1** and issue the following
 commands : 
 
 1. cd **bin**
