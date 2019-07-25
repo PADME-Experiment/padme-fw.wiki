@@ -22,7 +22,7 @@ The following instructions must be executed  while being logged on **l0padme1** 
 5. **./on_vme_left**    to switch ON  the VME crate on the left in BTF1 (seen from the back) [eveto]
 
 **********************
-TO CONFIGURE BETTER
+TO BETTER CONFIGURE 
 **********************
 
 The following instructions must be executed  while being logged on **l0padme1** as **daq** (usual password).
