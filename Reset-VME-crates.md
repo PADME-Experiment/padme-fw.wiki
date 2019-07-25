@@ -4,6 +4,25 @@ Please note that board **28** must be restarted with the procedure described in 
 
 ## Restarting boards 0 to 27
 
+**********************
+Warning! Right now the script in daq@l0padme1 doesn't work. 
+
+Please, log into dcs to make the operation.
+
+**********************
+
+The following instructions must be executed  while being logged on **l0padme1** as **dcs** (usual password).
+
+1. **cd bin**
+2. **./off_vme_right**  to switch OFF the VME crate on the right in BTF1 (seen from the back)  [trigger+pveto+hepveto]
+3. **./off_vme_left**   to switch OFF the VME crate on the left in BTF1 (seen from the back) [eveto]
+4. **./on_vme_right**   to switch ON  the VME crate on the right in BTF1 (seen from the back)  [trigger+pveto+hepveto]
+5. **./on_vme_left**    to switch ON  the VME crate on the left in BTF1 (seen from the back) [eveto]
+
+**********************
+TO CONFIGURE BETTER
+**********************
+
 The following instructions must be executed  while being logged on **l0padme1** as **daq** (usual password).
 
 1. **cd DAQ/tools**
