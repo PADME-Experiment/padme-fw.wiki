@@ -19,7 +19,7 @@ To set a **single channel** to its standard voltage :
  2. **./setvolt_ecal_single.exe**
 
 **************************
-TO CONFIGURE BETTER:
+TO BETTER CONFIGURE
 **************************
 
 To set **ON** **all** ECAL channels to the currently used standard voltage setup (at the moment the 15 pC/Mev) log to daq@l0padme1.then :
