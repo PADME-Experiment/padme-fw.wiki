@@ -1,4 +1,6 @@
-Warning! Right now the script in daq@l0padme1 doesn't work. 
+**Warning!**
+
+ Right now the script in daq@l0padme1 doesn't work. 
 
 Please, log into dcs to make the operation.
 
