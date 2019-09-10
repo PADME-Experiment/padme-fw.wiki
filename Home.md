@@ -9,5 +9,6 @@ Here you can find information about all the software packages used by the [PADME
 - [[The PADME DAQ system|Padme DAQ Home]]
 - [The Padme CDR system](https://github.com/PADME-Experiment/padme-cdr/wiki)
 - [[PADME and the Grid|Padme Grid Home]]
-- [[MonteCarlo Production|MonteCarlo Production]]
+- [The Padme off-line production system](https://github.com/PADME-Experiment/padme-prod/wiki)
+- [[MonteCarlo Production|MonteCarlo Production]] (obsolete)
 - [Useful Git HowTo guide from the NA62 Collaboration](https://na62-sw.web.cern.ch/sites/na62-sw.web.cern.ch/files/doxygen/githowto.html)
