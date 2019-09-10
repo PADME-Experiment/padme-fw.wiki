@@ -2,7 +2,7 @@
 
 Welcome to the Padme software wiki!
 
-Here you can find information about all the software packages used by the [PADME collaboration](http://www.lnf.infn.it/acceleratori/padme/)
+Here you can find information about all the software packages used by the [PADME collaboration](http://padme.lnf.infn.it/)
 
 - [[Instructions for the Shifter|Shifter Instructions]]
 - [[The PADME Software framework|Padme Software Home]]
