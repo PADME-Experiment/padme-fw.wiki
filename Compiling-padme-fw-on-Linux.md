@@ -35,10 +35,10 @@ PadmeMC is the program which simulates the PADME experiment with the MonteCarlo 
 
 After compiling PadmeRoot (see above), just `cd` to the PadmeMC directory and issue the `make` command: this will create the PadmeMC executable inside `bin/Linux-g++` directory. Finally, to run PadmeMC interactively and with the graphical interface, you must copy the example `vis.mac.example` file into `vis.mac`:
 ```
-cd padme-fw/PamdeMC
+cd padme-fw/PadmeMC
 make
 cp vis.mac.example vis.mac
-bin/Linux-g++/PadmeMC
+bin/Linux-g++/PADMEMC
 ```
 
 ### Compiling PadmeReco
