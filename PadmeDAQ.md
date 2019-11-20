@@ -2,7 +2,8 @@ PadmeDAQ is the program in charge of:
 - reading data from a single CAEN V1742 ADC board
 - applying the CAEN corrections (if required)
 - applying the zero-suppression algorithm (if required)
-- writing the data to an output file in DAQ Event Format
+- sending the data to the Merger process
+- (optional) writing the data to an output file in DAQ Event Format
 
 It is usually started by the Run Control but can be run in standalone mode with the command
 
