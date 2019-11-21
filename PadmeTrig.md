@@ -19,34 +19,21 @@ quit_file | run/quit | "Quit" tag file: when found PadmeTrig will tell the Trigg
 initok_file | run/initok_trigger | "Init OK" tag file: PadmeTrig will create this file when the initializtion phase is successfully completed
 initfail_file | run/initfail_trigger | "Init Fail" tag file: PadmeTrig will cretae this file if there are problems in the initialization phase
 lock_file | run/lock_trigger | Lock file: PadmeTrig will create this file when it starts and write to it its process id
-trigger_mask | 0x01  | 8bit pattern to enable(1)/disable(0) individual triggers. Bits 0-5 are assigned to external signals 1 to 6 (Lemo connectors on the board front panel), bit 6 pilots the uncorrelated (random) trigger, bit 7 pilots the correlated trigger which is sent at a fixed delay after BTF trigger. Current assignments are: t1=BTF, t2=Cosmics, t3=ECAL Calibration, t4=Dual-timer, t5,t6=Unassigned
+trigger_mask | 0x01  | 8bit pattern to enable(1)/disable(0) individual triggers. Bits 0-5 are assigned to external signals (Lemo connectors numbered 1 to 6 (1:b0,2:b1,etc.) on the board front panel), bit 6 pilots the uncorrelated (random) trigger, bit 7 pilots the correlated trigger which is sent at a fixed delay after the BTF trigger. Current assignments are: b0=BTF, b1=Cosmics, b2=ECAL Calibration, b3=Dual-timer, b4,b5=Unassigned
 busy_mask | 0x10 | 5bit pattern to enable/disable busy signals handling. Assignments are: b4=CPU busy, b2=TimePix busy
 timepix_shutter_delay | 0x02 | Delay (in units of 12.5ns) between the arrival of the BTF trigger and the generation of the TimePix shutter signal. Do not set this parameter to 0 as it will set the delay to 25us!
 timepix_shutter_width | 0x64 | Width (in units of 100ns) of the shutter signal. Default value corresponds to 10us.
 trigger0_delay | 0x7E | Delay (in units of 12.5ns) between the arrival of the BTF trigger and the generation of the trigger signal sent to the ADC boards. Default value corresponds to 1.575us.
 correlated_trigger_delay | 0x01F4 | Delay (in units of 1us) between the arrival of the BTF trigger and the generation of the correlated trigger sent to the ADC boards. Default value corresponds to 500us.
-trig1_scale_global | 1 | 
-trig2_scale_global | 1 | 
-trig3_scale_global | 1 | 
-trig4_scale_global | 1 | 
-trig5_scale_global | 1 | 
-trig6_scale_global | 1 | 
-trig7_scale_global | 1 | 
-trig0_scale_autopass | 0 | 
-trig1_scale_autopass | 0 | 
-trig2_scale_autopass | 0 | 
-trig3_scale_autopass | 0 | 
-trig4_scale_autopass | 0 | 
-trig5_scale_autopass | 0 | 
-trig6_scale_autopass | 1 | 
-trig7_scale_autopass | 1 | 
-output_mode | STREAM | 
-output_stream | no default | 
-data_dir | data/ | 
-data_file | trig | 
-total_daq_time | 0 | 
-daq_loop_delay | 10000 | 
-file_max_duration | 3600 | 
-file_max_size | 1073741824 | 
-file_max_events | 1000000 | 
+trig\<n\>_scale_global | 1 | Scale factor of trigger \<n\> (\<n\>=1-7) with respect to trigger 0 (BTF trigger) 
+trig\<n\>_scale_autopass | 0(n=0-5),1(n=6-7) | Define autopass scaling factor for trigger \<n\>. E.g. scale=10: 1 event every 10 will have autopass enabled. scale=0 disables autopass. Autopass events are characterized by a longer trigger gate than standard (non-autopass) events (200ns vs 100ns).
+output_mode | STREAM | Define if data collected by PadmeTrig will be sent to a Unix pipe to be connected to the Merger process (STREAM) or to a local file (FILE)
+output_stream | no default | Full path of the Unix pipe used when output is in STREAM mode.
+data_dir | data/ | Directory where output files will be stored when output is in FILE mode.
+data_file | trig | Template filename to use when output is in FILE mode. The final filename will be in the form trig_2019_07_21_13_23_08.
+total_daq_time | 0 | Total time in seconds to run the PadmeTrg process. 0: stop only when the quit file is found.
+daq_loop_delay | 10000 | Delay (in units of 1us) between iterations.
+file_max_duration | 3600 | Maximum time (in seconds) after which the output file will be closed and a new file will be opened. Only used in FILE mode.
+file_max_size | 1073741824 | Maximum file size above which the output file will be closed and a new file will be opened. Only used in FILE mode.
+file_max_events | 1000000 | Maximum number of events written to file after which the output file will be closed and a new file will be opened. Only used in FILE mode.
 debug_scale | 10 | 
