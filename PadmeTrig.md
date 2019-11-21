@@ -8,7 +8,7 @@ It is usually started by the Run Control but can be run in standalone mode with 
 ```
 PadmeTrig -c <config file>
 ```
-where \<config file\> contains a list of configuration parameters in the form "parameter value".
+where \<config file\> contains a list of configuration parameters in the form `parameter value`.
 
 Available parameters are:
 
