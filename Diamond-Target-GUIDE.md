@@ -17,7 +17,7 @@ Login to target@l0padme3 (pw: YouShouldKnowYourself) and go to "/home/target/DCS
   
 ______________________
 
-[[http://www.le.infn.it/padme/forWEB/USERDiamondGUI.png]]
+[[http://www.le.infn.it/padme/forWEB/UserTargetGUI_GitHub.png]]
 
 The GUI is divided in two parts:
 
