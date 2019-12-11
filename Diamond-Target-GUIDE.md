@@ -51,6 +51,8 @@ Even if there are some low levels safety control in the GUI, please don't hesita
 
 Example July 2019 Run:
 
+HV voltage, HV current, LV voltage, LV current
+
 -2.500000E+02  -2.325660E-06    4.987330   0.203217  
 
 
