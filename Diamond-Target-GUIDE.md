@@ -47,7 +47,7 @@ Even if there are some low levels safety control in the GUI, please don't hesita
 
 **HV**( voltage, current ) -250 V, -2umA
 
-**LV**( voltage, current ) <5V V, < 0.2 A
+**LV**( voltage, current ) < 5 V, < 0.2 A
 
 Example July 2019 Run:
 
