@@ -40,7 +40,17 @@ Please, Be Careful!
 
 For any necessity, press the "Help" button.  
 
-Even if there are some low levels safety control in the GUI, please don't hesitate to stop the GUI if there are any problems - such as written values are not the ones that we expected (REMEMBER: HV -250 V if ON, few um for the current; LV 5 V, limit current 0.25 A).
+Even if there are some low levels safety control in the GUI, please don't hesitate to stop the GUI if there are any problems - such as written values are not the ones that we expected (REMEMBER: HV -250 V if ON, few umA for the current; LV 5 V, limit current 0.25 A).
+
+
+**Default values**
+
+**HV**( voltage, current ) -250 V, -2umA
+**LV**( voltage, current ) <5V V, < 0.2 A
+
+Example July 2019 Run:
+-2.500000E+02  -2.325660E-06    4.987330   0.203217  
+
 
 b)  **USER FEEDBACK MOTORS**
 
