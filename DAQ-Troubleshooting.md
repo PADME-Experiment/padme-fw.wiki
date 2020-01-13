@@ -79,3 +79,14 @@ If this does not work, then you may try to reset the crate manually following th
 * restart the DAQ
 
 **PLEASE NOTE** that after resetting the NIM crate, either via network or manually, you MUST re-enable the Veto controller boards following the procedure described in the [[Setup Vetos]] page.
+
+### RunControl crashes during initialization
+
+When using RunControl from a remote location, there is a small possibility that the network link has a glitch while messages are being sent from the server to the client. The effect of this is that the RunControl server crashes without completing the initialization.
+
+If this happens the shifter should:
+
+* verify that the RunControl server is not running on the l0padme1 node
+* execute the [[Clean up Procedure]]
+* restart the DAQ
+* execute the **new_run** procedure again
