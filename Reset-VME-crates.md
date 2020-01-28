@@ -1,4 +1,4 @@
-his procedure must be followed if one or more of the ADC boards are not initialized during the new_run procedure or if the end_run procedure fails with problems with the ADC boards.
+This procedure must be followed if one or more of the ADC boards are not initialized during the new_run procedure or if the end_run procedure fails with problems with the ADC boards.
 
 Please note that board 28 must be restarted with the procedure described in Restarting board 28 below.
 
