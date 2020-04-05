@@ -4,11 +4,15 @@ UInt_t GetTriggerCounter()
 ```
 Trigger board internal event counter (8 bit, i.e. 0 to 255)
 
+***
+
 **_Trigger time_**
 ```
 ULong64_t GetTriggerTime()
 ```
 40 bit Trigger board clock counter (80MHz). Reset at start of run.
+
+***
 
 **_Trigger status pattern_**
 ```
