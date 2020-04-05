@@ -7,6 +7,8 @@ Run and Event number of this event.
 
 Event Number is assigned by PadmeMerger when the event is assembled.
 
+***
+
 **_Event Time_**
 ```
 TTimeStamp GetEventAbsTime()
@@ -15,6 +17,8 @@ ULong64_t  GetEventRunTime()
 EventAbsTime is the wall clock time (UTC) when the event was assembled by PadmeMerger.
 
 EventRunTime is the low level time of the event expressed in number of 80MHz clock ticks since the start of the run, as counted by the Trigger board.
+
+***
 
 **_Trigger mask_**
 ```
@@ -30,6 +34,8 @@ Trigger mask contains the trigger bit pattern of the event (8 bits), i.e. which 
 * Bit 6: Delayed (off-beam) software trigger
 * Bit 7: Random software trigger
 
+***
+
 **_Event Status_**
 ```
 UInt_t GetEventStatus()
@@ -40,6 +46,8 @@ Bool_t EventStatusGetBit(UChar_t)
 * Bit 1: Auto-pass is active
 * Bit 2-15: Reserved
 
+***
+
 **_Missing ADC Boards Map_**
 ```
 UInt_t GetMissingADCBoards()
@@ -47,11 +55,15 @@ Bool_t MissingADCBoardsGetBit(UChar_t)
 ```
 If event is incomplete (Event Status bit 0 set to 0), store the map of missing boards. Boards 0 to 28 correspond to bits 0 to 28. Bit is set if corresponding board (a) was included in the DAQ and (b) was not found in the final event.
 
+***
+
 **_Trigger information_**
 ```
 TTriggerInfo* TriggerInfo()
 ```
 Get handle to Trigger information structure for this event (see [[TTriggerInfo]] documentation).
+
+***
 
 **_ADC Boards information_**
 ```
