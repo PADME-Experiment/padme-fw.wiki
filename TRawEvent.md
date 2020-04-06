@@ -42,8 +42,8 @@ UInt_t GetEventStatus()
 Bool_t EventStatusGetBit(UChar_t)
 ```
 16 bit pattern encoding the status of the event.
-* Bit 0: Event is complete (all ADC boards were acquired)
-* Bit 1: Auto-pass is active
+* Bit 0: Event completeness [0: incomplete (one or more ADC boards are missing), 1: complete (all ADC boards were acquired)]
+* Bit 1: Auto-pass [0: inactive, 1: active]
 * Bit 2-15: Reserved
 
 ***
