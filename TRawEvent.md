@@ -53,7 +53,7 @@ Bool_t EventStatusGetBit(UChar_t)
 UInt_t GetMissingADCBoards()
 Bool_t MissingADCBoardsGetBit(UChar_t)
 ```
-If event is incomplete (Event Status bit 0 set to 0), store the map of missing boards. Boards 0 to 28 correspond to bits 0 to 28. Bit is set if corresponding board (a) was included in the DAQ and (b) was not found in the final event.
+If event is incomplete (Event Status bit 0 set to 0), store the map of missing boards. Boards 0 to 28 correspond to bits 0 to 28. Bit is set if corresponding board (a) was activated in the DAQ setup and (b) was not found in the final event.
 
 ***
 
