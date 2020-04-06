@@ -87,7 +87,7 @@ UInt_t GetEventTimeTag()
 ```
 Event Time Tag: time of event since last reset (counter incremented at each sampling clock hit).
 
-WARNING: this time is related to the digitizing process of the event and is not precise. Use Trigger Time Tag instead (see Trigger Time Tag in TADCTrigger below).
+WARNING: this time is related to the digitizing process of the event and is not precise. Use Trigger Time Tag instead (see Trigger Time Tag in [[TADCTrigger]]).
 
 ***
 
