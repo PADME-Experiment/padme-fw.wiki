@@ -52,4 +52,4 @@ If Trigger Signal Readout is enabled, number of samples is  1024, 0 otherwise.
 
 User can retrieve either the value of a single sample (GetSample), or an array with all the 1024 sample values (GetSamplesArray).
 
-Sample values can exceed the 12 bit (0-4095) range due to CAEN V1742 correction algorithm. They are therefore encoded into a signed 
+Sample values can exceed the 12 bit (0-4095) range due to CAEN V1742 correction algorithm. They are therefore encoded into a signed 16 bit variable (Short_t).
