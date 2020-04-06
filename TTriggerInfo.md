@@ -19,7 +19,7 @@ ULong64_t GetTriggerTime()
 UInt_t GetTriggerPattern()
 ```
 32 bit Trigger board status bit pattern for this event.
-* Bit 0-8:	Event Trigger mask (see TRawEvent for detailed documentation)
+* Bit 0-8:	Event Trigger mask (see [[TRawEvent]] for detailed documentation)
 * Bit 9-15:	Reserved 
 * Bit 16:	Trigger FIFO status (not relevant for DAQ)
 * Bit 17:	Trigger AUTO bit (**WARNING** 0: auto-pass **ON**; 1: auto-pass **OFF**)
