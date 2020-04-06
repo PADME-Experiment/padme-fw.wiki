@@ -2,7 +2,7 @@
 ```
 UInt_t GetTriggerCounter()
 ```
-Trigger board internal event counter (8 bit, i.e. 0 to 255)
+Trigger board internal event counter (8 bit, i.e. 0 to 255).
 
 ***
 
