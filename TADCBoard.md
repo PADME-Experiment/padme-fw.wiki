@@ -96,8 +96,8 @@ WARNING: this time is related to the digitizing process of the event and is not 
 UChar_t Get0SuppAlgrtm()
 ```
 4 bit (0-15) code of algorithm used for zero suppression.
-* 0:	no 0-suppression algorithm applied
-* 1:	event is accepted a group of consecutive samples above a given threshold is found
+* 0:	no zero suppression algorithm applied
+* 1:	event is accepted if a group of consecutive samples above a given threshold is found
 * 2:	event is accepted if RMS of the samples is above a given threshold
 * 3-15:	reserved
 
