@@ -43,6 +43,7 @@ Board status 10 bit pattern.
 * Bit 3:	Board fail (BF) flag
 * Bit 4:	Event auto-pass flag [0=auto-pass OFF, 1= auto-pass ON]
 * Bit 5-9:	Reserved
+
 When autopass is ON, zero suppression is forced to flagging mode (Bit 2 = 1).
  
 ***
