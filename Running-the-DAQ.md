@@ -29,11 +29,11 @@ All output from the RunControl server process is written to the `log/RunControlS
 
 The RunControl client is used to issue commands to the RunControl server (start a new run, stop the run, ...). To start the client:
 ```
-[daq@l0padme1 DAQ]$ ./RunControl --no-gui
+[daq@l0padme1 DAQ]$ ./RunControl
 Connecting to RunControl server on host localhost port 10000
 SEND (q or Q to Quit):
 ```
-This will start the RunControl client in text mode (a GUI is foreseen but is not available yet). All commands will be given from this terminal. The `help` command can be used to get a list of available commands at any point of the RunControl procedure.
+This will start the RunControl client in text mode. All commands will be given from this terminal. The `help` command can be used to get a list of available commands at any point of the RunControl procedure.
 ```
 SEND (q or Q to Quit): help
 Sending help
