@@ -84,17 +84,11 @@ full201809
 ```
 SEND (q or Q to Quit): new_run
 Sending new_run
-Run number (next or dummy): next
-Sending next
-new_run - new run will have number 20389
-```
-Using the `next` option will assign to the run the next available number. The `dummy` option will start a run with run number 0 and no information logged to the database: it should only be used by experts.
-```
 Run type: DAQ
 Sending DAQ
 new_run - new run will have type DAQ
 ```
-Note: supported run types are TEST, DAQ, CALIBRATION, COSMICS, RANDOM. Uppercase is mandatory.
+Note: supported run types are  TEST, DAQ, CALIBRATION, COSMICS, RANDOM, OTHER. The system also supports the FAKE TESTBEAM run types but these are only to be used by experts. N.B. Uppercase is mandatory.
 ```
 Shift crew: Emanuele
 Sending Emanuele
