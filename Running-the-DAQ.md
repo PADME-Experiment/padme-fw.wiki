@@ -83,7 +83,8 @@ full201809
 ## Initializing a new run
 ```
 SEND (q or Q to Quit): new_run
-Sending new_run
+setup full2020_05_notarget_nozsup
+run_types CALIBRATION,COSMICS,DAQ,FAKE,OTHER,RANDOM,TEST,TESTBEAM
 Run type: DAQ
 Sending DAQ
 new_run - new run will have type DAQ
