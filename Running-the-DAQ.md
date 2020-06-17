@@ -164,7 +164,7 @@ Only a single RunControl client can connect to the RunControl server at any give
 
 Please note that the client **MUST NOT** be stopped while the `new_run` procedure is in progress: this would leave the RunControl server in an indefinite state and will require stopping and restarting it.
 
-If you are leaving after your shift and no one is coming after you, please close the client window: in this way, everyone who is not in control room will be able to take over and manage the RunControl.
+If you are leaving after your shift and no one is coming after you, please close the client window: in this way, anybody will be able to take over and manage the RunControl even if they are not physically at the laboratory.
 
 ## Exiting from the system
 Use this procedure only if you want to **stop the main RunControl server**. This should be done only if the initialization or stop_run procedures fail and/or the system gets in a pathological state (no response to the client).
@@ -175,7 +175,7 @@ exiting
 Server's gone. I'll take my leave as well...
 Closing socket
 ```
-If the server is stuck and does not respond to user commands (this can happen in rare cases during the procedure to connect to the database), it can be killed with the Unix `kill` (or `kill -9` if needed) command:
+If the server is stuck and does not respond to user commands (this can happen in rare cases, e.g. during the procedure to connect to the database), it can be killed with the Unix `kill` (or possibly `kill -9`) command:
 ```
 [daq@l0padme1 DAQ]$ ps -fu daq | grep RunControl
 UID         PID   PPID  C STIME TTY          TIME CMD
@@ -219,7 +219,6 @@ Board 20 has id 27 and SN 182
   Event     300 size   43825 time 1592055140.345031194s clock 1858490107 status 0001 trigger mask 02 fifo 00 auto 01 missing boards 00000000
 ... Number of written events keeps growing steadily ...
 ```
-When the event merger is not synchronized with the event trigger, please check the setup: for example, if we are taking data at 50 Hz with the complete set of detectors, "full202007" is the setup to choose. Another setup at this rate could cause a de-synchronization.
 
 Any problem in the DAQ will immediately show up in the **event merger log file**. In this case the run should be stopped and the clean-up procedure should be applied before starting a new run.
 
