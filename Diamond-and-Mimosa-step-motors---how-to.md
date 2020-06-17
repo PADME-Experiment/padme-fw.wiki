@@ -28,9 +28,8 @@ From Configuration&NMT select Initialize CAN
 
 Please check the NodeId from the Node Information, as shown in the following pictures:
 
-[[http://www.le.infn.it/padme/forWEB/Motors_screenshot/NodeId1.jpeg]]
-[[http://www.le.infn.it/padme/forWEB/Motors_screenshot/NodeId2.jpeg]]
-
+![](http://www.le.infn.it/padme/forWEB/Motors_screenshot/NodeId1.jpeg)
+![](http://www.le.infn.it/padme/forWEB/Motors_screenshot/NodeId2.jpeg)
 
 Different nodeId corresponds to a different driver:
 
