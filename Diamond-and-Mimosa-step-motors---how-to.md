@@ -38,6 +38,7 @@ INITIALIZATION
 * From Configuration&NMT in “Node Information” select the node ID corresponding to the motor you want to move:
 
 **Motor Target**   : Node ID 1
+
 **Motor Mimosa**: Node ID 2
 
 * In “Can Open Configuration” push the botton "Initialize CAN” and a “Select Bus Controller” window will pop up where you have to select the USB-controller, as shown in the following pictures:
