@@ -35,6 +35,19 @@ The sequence of steps to follows is:
 
 INITIALIZATION
 
+*From Configuration&NMT in “Node Information” select the node ID corresponding to the motor you want to move:
+
+**Motor Target**   : Node ID 1
+**Motor Mimosa**: Node ID 2
+
+*In “Can Open Configuration” push the botton "Initialize CAN”
+and a “Select Bus Controller” window will pop up where you have to select the USB-controller.
+as shown in the following pictures:
+
+After these operations, please make sure that the motor driver is connected, checking if the Can Adapter and the Can Device flags are green, as follows:
+
+if they are not push again the botton "Initialize CAN” and select the other USB-controller. Now the  Can Adapter and the Can Device flags should turn green.
+
 From Configuration&NMT select Initialize CAN
 
 Please check the NodeId from the Node Information, as shown in the following pictures:
