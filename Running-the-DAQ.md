@@ -1,5 +1,5 @@
 ## Logging in
-To run the PADME DAQ system the shifter must log on **l0padme1** as **daq**. The **password** is written on the board in the Control Room (or ask anybody from the collaboration). After logging on, cd to directory **DAQ**.
+To run the PADME DAQ system the shifter must log on **l0padme1** as **daq**. The **password** can be obtained from the Run Coordinator (or from most members of the collaboration). After logging on, cd to directory **DAQ**.
 ```
 [padme@padmecr4 ~]$ ssh -Y daq@l0padme1
 daq@l0padme1's password: 
