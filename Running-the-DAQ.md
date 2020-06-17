@@ -7,7 +7,7 @@ Last login: Mon Oct  8 09:39:46 2018 from padmecr4.lnf.infn.it
 [daq@l0padme1 ~]$ cd DAQ
 [daq@l0padme1 DAQ]$ 
 ```
-N.B. if you are doing a remote shift (i.e. from outside the laboratory), you must first connect to the INFN-LNF VPN following the procedure described here.
+N.B. if you are doing a remote shift (i.e. from outside the laboratory), you must first connect to the INFN-LNF VPN following the procedure described in the [[Guide for Remote Shifters]].
 
 ## Starting the RunControl server
 All DAQ procedures are handled through the RunControl server. This is a daemon process running on l0padme1.
