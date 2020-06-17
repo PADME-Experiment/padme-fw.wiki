@@ -1,4 +1,4 @@
-A Remote Shifter manual is in preparation.
+A complete Remote Shifter manual is in preparation.
 
 As a pre-requisite, remote shifts require the shifter to access the INFN-LNF network via a VPN.
 
