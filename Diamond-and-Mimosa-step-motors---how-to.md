@@ -3,8 +3,12 @@ Operating Voltage of the motor drivers:  28 to 48 V DC (to be checked on the LV 
 ## Instructions to operate the step motors ##
 The software to control the motors **NanoCan** is installed on a laptop running Windows (located in the BTF - Target area), connected to the drivers through two USB to CAN cables.
   
-If you need to operate remotely, the new connection can be done via Microsoft Remote Desktop. A preliminary connection to the LNF VPN is required.
+If you need to operate remotely, the new connection can be done via Microsoft Remote Desktop. 
+
+A preliminary connection to the LNF VPN is required.
+
 The IP address of the PC is : 192.168.62.206
+
 Please, ask for the credentials (User Name & Password).
 
 If you need to operate remotely, connect to the Windows laptop through Team Viewer  (**old**)
