@@ -24,14 +24,23 @@ The sequence of steps to follows is:
 
 INITIALIZATION
 
-[[http://www.le.infn.it/padme/forWEB/Motors_screenshot/figure1motors.png]]
-
 From Configuration&NMT select Initialize CAN
 
-Select USB CAN Adapter
+Please check the NodeId from the Node Information, as shown in the following pictures:
 
-IO device C3: TARGET  
-IO device D4: MIMOSA   
+[[http://www.le.infn.it/padme/forWEB/Motors_screenshot/NodeId1.jpeg]]
+
+[[http://www.le.infn.it/padme/forWEB/Motors_screenshot/NodeId2.jpeg]]
+
+
+Different nodeId corresponds to a different driver:
+
+Target NodeId 1
+Mimosa NodeId 2
+
+After these operations, please make sure that the Can adapters are connected, checking if the Can Adapter and the Can Device bars are green, as follows:
+
+[[http://www.le.infn.it/padme/forWEB/Motors_screenshot/OKAdapterOKcontroller.jpeg]]
 
 The software will load the parameters from the driver
 
