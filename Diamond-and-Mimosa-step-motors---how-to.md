@@ -32,9 +32,9 @@ Please check the NodeId from the Node Information, as shown in the following pic
 
 Different nodeId corresponds to a different driver:
 
-**Target** NodeId 1
+**Target**:  NodeId 1
 
-**Mimosa** NodeId 2
+**Mimosa**:  NodeId 2
 
 After these operations, please make sure that the Can adapters are connected, checking if the Can Adapter and the Can Device bars are green, as follows:
 
