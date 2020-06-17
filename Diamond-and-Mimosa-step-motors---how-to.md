@@ -37,7 +37,7 @@ Mimosa NodeId 2
 
 After these operations, please make sure that the Can adapters are connected, checking if the Can Adapter and the Can Device bars are green, as follows:
 
-[[http://www.le.infn.it/padme/forWEB/Motors_screenshot/OKAdapterOKcontroller.jpeg]]
+![](http://www.le.infn.it/padme/forWEB/Motors_screenshot/OKAdapterOKcontroller.jpeg)
 
 The software will load the parameters from the driver
 
