@@ -41,7 +41,7 @@ INITIALIZATION
 
 **Motor Mimosa**: Node ID 2
 
-* In “Can Open Configuration” push the botton "Initialize CAN” and a “Select Bus Controller” window will pop up where you have to select the USB-controller, as shown in the following pictures:
+*in “Can Open Configuration” select check box "Select Can adapter" and than push the button "Initialize CAN” and a “Select Bus Controller” window will pop up where you have to select the USB-controller, as shown in the following pictures:
 
 ![](http://www.le.infn.it/padme/forWEB/Motors_screenshot/nodeID.png)
 
