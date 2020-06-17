@@ -48,31 +48,9 @@ After these operations, please make sure that the motor driver is connected, che
 
 ![](http://www.le.infn.it/padme/forWEB/Motors_screenshot/OKAdapterOKcontroller.jpeg)
 
-If they are not, please push again the botton "Initialize CAN” and select the other USB-controller. 
+If they are **not**, please push again the botton "Initialize CAN” and select the other USB-controller. 
 
 Now the  Can Adapter and the Can Device flags should turn green.
-
-From Configuration&NMT select Initialize CAN
-
-Please check the NodeId from the Node Information, as shown in the following pictures:
-
-![](http://www.le.infn.it/padme/forWEB/Motors_screenshot/nodeID.png)
-
-A different Node ID corresponds to a different driver:
-
-**Target**:  Node ID 1
-
-**Mimosa**:  Node ID 2
-
-After these operations, please make sure that the Can adapters are connected, checking if the Can Adapter and the Can Device bars are green, as follows:
-
-![](http://www.le.infn.it/padme/forWEB/Motors_screenshot/OKAdapterOKcontroller.jpeg)
-
-The software will load the parameters from the driver
-
-These names are not stable.
-If the system restarts, it may happen that the labels of the USB CAN adapter change. 
-Please contact Federica (federica.oliva@le.infn.it) if this happen. A stable association will be sorted out as soon as possible. 
 
 ------------------------------
 
