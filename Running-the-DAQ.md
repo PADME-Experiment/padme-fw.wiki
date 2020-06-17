@@ -7,6 +7,8 @@ Last login: Mon Oct  8 09:39:46 2018 from padmecr4.lnf.infn.it
 [daq@l0padme1 ~]$ cd DAQ
 [daq@l0padme1 DAQ]$ 
 ```
+N.B. if you are doing a remote shift (i.e. from outside the laboratory), you must first connect to the INFN-LNF VPN following the procedure described here.
+
 ## Starting the RunControl server
 All DAQ procedures are handled through the RunControl server. This is a daemon process running on l0padme1.
 
@@ -55,41 +57,45 @@ SEND (q or Q to Quit):
 
 ## Verifying and changing the setup
 
-Before starting a new run it is wise to verify which setup is currently loaded and change it if needed. For the time being, unless told otherwise by the Run Coordinator, the correct setup is **`full201809`** which will enable all ADC boards and acquire data from all PADME detectors. Before starting any run, please make sure that the setup is correct:
+Before starting a new run it is wise to verify which setup is currently loaded and change it if needed. For the time being, unless told otherwise by the Run Coordinator, the correct setup is **`full202007`** which will enable all ADC boards and acquire data from all PADME detectors. Before starting any run, please make sure that the setup is correct:
 ```
 SEND (q or Q to Quit): get_setup
 Sending get_setup
-full201809
+full202007
 ```
-If asked by the Run Coordinator, you can change the setup:
+If asked by the Run Coordinator, you can change the setup, e.g.
 ```
 SEND (q or Q to Quit): get_setup_list
 Sending get_setup_list
-['full201809', 'sac201807', 'single201810', 'target201809', 'test201806', 'test201809', 'veto201809']
-SEND (q or Q to Quit): change_setup target201809
-Sending change_setup target201809
-target201809
+['full202007', 'ecal_sac_cosmics', 'ecal_sac_cosmics_nozsup', 'target_sac_201907', 'test201907', 'test2020_nozsup']
+SEND (q or Q to Quit): change_setup ecal_sac_cosmics
+Sending change_setup ecal_sac_cosmics
+ecal_sac_cosmics
 ```
 The `change_setup` command is also used to reload a setup if any of its files did change (WARNING: only the Run Coordinator is allowed to edit the setup files):
 ```
 SEND (q or Q to Quit): get_setup
 Sending get_setup
-full201809
-SEND (q or Q to Quit): change_setup full201809
-Sending change_setup full201809
-full201809
+full202007
+SEND (q or Q to Quit): change_setup full202007
+Sending change_setup full202007
+full202007
 ```
 
 ## Initializing a new run
 ```
 SEND (q or Q to Quit): new_run
-setup full2020_05_notarget_nozsup
-run_types CALIBRATION,COSMICS,DAQ,FAKE,OTHER,RANDOM,TEST,TESTBEAM
+Sending new_run
+Current setup is full202007
+Available run types: CALIBRATION,COSMICS,DAQ,FAKE,OTHER,RANDOM,TEST,TESTBEAM
 Run type: DAQ
 Sending DAQ
-new_run - new run will have type DAQ
+New run will be of type DAQ
+New run will have run number 30046
 ```
-Note: supported run types are  TEST, DAQ, CALIBRATION, COSMICS, RANDOM, OTHER. The system also supports the FAKE TESTBEAM run types but these are only to be used by experts. N.B. Uppercase is mandatory.
+Note: supported run types are  TEST, DAQ, CALIBRATION, COSMICS, RANDOM, OTHER. The system also supports the FAKE and TESTBEAM run types but these are only to be used by experts.
+
+N.B. Uppercase is mandatory.
 ```
 Shift crew: Emanuele
 Sending Emanuele
@@ -100,6 +106,7 @@ Both "Shift crew" and "Start of run comment" accept free format text of (almost)
 
 Now the run initialization procedure can start. Expect a delay of several seconds before the first message is shown.
 ```
+New run initialization start
 level1 0 ready
 level1 1 ready
 ...
@@ -118,6 +125,7 @@ adc 0 ready
 adc 1 ready
 ...
 adc 28 ready
+adc all ready
 New run initialization completed correctly
 init_ready
 ```
@@ -156,7 +164,7 @@ Only a single RunControl client can connect to the RunControl server at any give
 
 Please note that the client **MUST NOT** be stopped while the `new_run` procedure is in progress: this would leave the RunControl server in an indefinite state and will require stopping and restarting it.
 
-If you are leaving after your shift and none is coming after you, please close the client window: in this way, everyone who is not in control room can manage runs.
+If you are leaving after your shift and no one is coming after you, please close the client window: in this way, everyone who is not in control room will be able to take over and manage the RunControl.
 
 ## Exiting from the system
 Use this procedure only if you want to **stop the main RunControl server**. This should be done only if the initialization or stop_run procedures fail and/or the system gets in a pathological state (no response to the client).
@@ -167,7 +175,7 @@ exiting
 Server's gone. I'll take my leave as well...
 Closing socket
 ```
-If the server is stuck and does not respond to user commands, it can be killed with the Unix `kill` (or `kill -9` if needed) command:
+If the server is stuck and does not respond to user commands (this can happen in rare cases during the procedure to connect to the database), it can be killed with the Unix `kill` (or `kill -9` if needed) command:
 ```
 [daq@l0padme1 DAQ]$ ps -fu daq | grep RunControl
 UID         PID   PPID  C STIME TTY          TIME CMD
@@ -183,26 +191,35 @@ To check if the **trigger board is correctly receiving the trigger from the BTF*
 ```
 [daq@l0padme1 log]$ tail -f run_0000000_20181005_094240_trigger.log 
 ... Some setup messages ...
-2018/10/05 09:44:54 - Starting trigger generation
-- Opening output stream '/home/daq/DAQ/local/streams/run_0000000_20181005_094240/run_0000000_20181005_094240_trigger'
-Current masks: trig 0x01 busy 0x00 dummy 0x00 0x00
-- Trigger 0 0x3a418cf3f0c8fb  605388065019 0x1  233
-- Trigger 100 0x53418d0bc69413  605787952147 0x1  333 4998.588867ms 5s
-- Trigger 200 0x6c418d239c546c  606187836524 0x1  433 4998.554688ms 5s
+2020/06/13 13:31:56 - Starting trigger generation
+- Setting process status to RUNNING (5)
+DBINFO - 2020/06/13 13:31:56 - process_set_status 5
+DBINFO - 2020/06/13 13:31:56 - process_set_time_start 2020/06/13 13:31:56
+- Enabling requested triggers.
+trig_set_register cmd = 0x010203841002
+Current trigger mask: 0x02
+- Trigger         0 0x0201020420130645   17717986885 0x02    1 0 1
+- Trigger       100 0x0265020445186afd   18339097341 0x02  101 0 1    7763.881ms    7732.298ms
+- Trigger       200 0x02c902046d7c5f3d   19016736573 0x02  201 0 1    8470.490ms    8472.359ms
+- Trigger       300 0x022d02048ee5cc35   19577293877 0x02   45 0 1    7006.966ms    7004.991ms
+- Trigger       400 0x02910204b0f5c39f   20148765599 0x02  145 0 1    7143.396ms    7147.362ms
 ... Trigger number keeps growing steadly ...
 ```
 To check if the **event merger is receiving data from all boards with the correct synchronization**:
 ```
 [daq@l0padme1 log]$ tail -f run_0000000_20181005_094240_merger.log 
 ... Some setup messages ...
-Board 26 has id 7 and SN 203
-Board 27 has id 8 and SN 187
-Board 28 has id 9 and SN 188
+Board 19 has id 23 and SN 223
+Board 20 has id 27 and SN 182
 - Written 100 events
+  Event     100 size   43825 time 1592055124.879055715s clock  620781087 status 0001 trigger mask 02 fifo 00 auto 01 missing boards 00000000
 - Written 200 events
+  Event     200 size   43825 time 1592055133.315418273s clock 1296144461 status 0001 trigger mask 02 fifo 00 auto 01 missing boards 00000000
+- Written 300 events
+  Event     300 size   43825 time 1592055140.345031194s clock 1858490107 status 0001 trigger mask 02 fifo 00 auto 01 missing boards 00000000
 ... Number of written events keeps growing steadily ...
 ```
-When the event merger is not synchronized with the event trigger, please check the setup: for example, if we are taking data at 50 Hz with the complete set of detectors, "full201809" is the setup to choose. Another setup at this rate could cause a de-synchronization.
+When the event merger is not synchronized with the event trigger, please check the setup: for example, if we are taking data at 50 Hz with the complete set of detectors, "full202007" is the setup to choose. Another setup at this rate could cause a de-synchronization.
 
 Any problem in the DAQ will immediately show up in the **event merger log file**. In this case the run should be stopped and the clean-up procedure should be applied before starting a new run.
 
@@ -216,3 +233,4 @@ An example of problems linked to the **trigger board loosing packets** looks lik
 *** Board  0 - Board time 357878168337 less than Trigger time 394468561288: skip event and try to recover
 ... problem messages keep repeating over and over ...
 ```
+N.B. in some occasions, a single trigger event is not reported to the DAQ system by the Trigger Board. In this case the system will report the standard error messages but will be able to automatically recover from the problem: only stop the run if you see the error messages repeating over and over.
