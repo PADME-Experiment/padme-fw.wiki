@@ -30,11 +30,11 @@ Please check the NodeId from the Node Information, as shown in the following pic
 
 ![](http://www.le.infn.it/padme/forWEB/Motors_screenshot/nodeID.png)
 
-Different nodeId corresponds to a different driver:
+A different Node ID corresponds to a different driver:
 
-**Target**:  NodeId 1
+**Target**:  Node ID 1
 
-**Mimosa**:  NodeId 2
+**Mimosa**:  Node ID 2
 
 After these operations, please make sure that the Can adapters are connected, checking if the Can Adapter and the Can Device bars are green, as follows:
 
