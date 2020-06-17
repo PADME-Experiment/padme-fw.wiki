@@ -11,8 +11,11 @@ The IP address of the PC is : 192.168.62.206
 
 Please, ask for the credentials (User Name & Password).
 
-If you need to operate remotely, connect to the Windows laptop through Team Viewer  (**old**)
+(**old**)
+If you need to operate remotely, connect to the Windows laptop through Team Viewer  
+
 ID:      YYYY (see padme-elog entry of Oct 18th 2018)   
+
 Pass:    XXXX (see padme-elog entry of Oct 18th 2018)  
 
 For a preliminary check of the communication between laptop and motors, open MiniMon (on the desktop) and check if the connection with the CAN is established.
