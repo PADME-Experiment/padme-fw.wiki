@@ -1,10 +1,10 @@
 ## Active TARGET Operation and Readback Position Target/Mimosa ##
 ____________
 
-If the instrumentation connected to the target is completely OFF, please do these preliminary steps for the first turning on:
+If the instrumentation connected to the target is completely OFF, please do this preliminary step for the first turning on:
 
-* Turn ON the Low Voltage from the button ON/OFF, then push twice RECALL;
-* Turn ON the High Voltage and Set SOURCE V limit to kV
+* Turn ON the Low Voltage from the button ON/OFF, then push twice RECALL
+
 
 (Please, ask to the target experts before doing this operation!)
 
