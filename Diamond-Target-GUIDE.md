@@ -1,6 +1,13 @@
 ## Active TARGET Operation and Readback Position Target/Mimosa ##
 ____________
 
+If the instrumentation connected to the target is completely OFF, please do these preliminary steps for the first turning on:
+
+* Turn ON the Low Voltage from the button ON/OFF, then push twice RECALL;
+* Turn ON the High Voltage and Set SOURCE V limit to kV
+
+(Please, ask to the target experts before doing this operation!)
+
 On the Target PC in the CR the USER Target GUI is always open;  everyone should be able to use it.
   
 If it's not already open (check to be sure, don't open another GUI if it's already open!), follow the instructions.
