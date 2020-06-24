@@ -11,4 +11,4 @@ Here you can find information about all the software packages used by the [PADME
 - [[PADME and the Grid|Padme Grid Home]]
 - [The Padme off-line production system](https://github.com/PADME-Experiment/padme-prod/wiki)
 - [[MonteCarlo Production|MonteCarlo Production]] (obsolete)
-- [Useful Git HowTo guide from the NA62 Collaboration](https://na62-sw.web.cern.ch/sites/na62-sw.web.cern.ch/files/doxygen/githowto.html)
+- [Useful Git HowTo guide from the NA62 Collaboration](https://na62-sw.web.cern.ch/sites/na62-sw.web.cern.ch/files/doxygen/d8/ddc/ge_githowto.html)
