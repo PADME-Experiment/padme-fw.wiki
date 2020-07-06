@@ -7,7 +7,7 @@ If you need to operate remotely, the new connection can be done via Microsoft Re
 
 A preliminary connection to the LNF VPN is required.
 
-The IP address of the PC is : 192.168.62.206
+The IP address of the PC is : 193.206.86.38
 
 Please, ask for the credentials (User Name & Password).
 
