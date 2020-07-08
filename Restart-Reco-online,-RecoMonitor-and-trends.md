@@ -21,8 +21,16 @@ cd RecoMonitor
 This script converts the output from the previous script into text files used by the PadmeMonitor system.
 
  - login as monitor@l0padme3
- - go to the monitor/RecoMonitor directory (`cd monitor/RecoMonitor`)
- - start the monitor plot updater with reco monitor with `./RunRecoMonitor_2020.sh`
+ - check if the monitor plot updater script RunRecoMonitor_2020.sh is running
+```
+[monitor@l0padme3 ~]$ ps -fu monitor | grep RunRecoMonitor_2020 | grep -v grep
+monitor   41311 150118  0 Jul07 pts/7    00:01:01 /bin/bash ./RunRecoMonitor_2020.sh
+```
+ - if it is not running, restart it:
+```
+cd monitor/RecoMonitor
+./RunRecoMonitor_2020.sh
+```
 
  Control that PadmeReco and RecoMonitor are taking the last run data file from the windows
  Be sure that the monitoring windows refresh the plots regularly and that they are consistent
