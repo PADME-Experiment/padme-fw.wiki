@@ -5,12 +5,16 @@ For the PADME monitoring system to be constantly updated, three server scripts m
 This script automatically detects the files written by the on-going run and launches PadmeReco with the appropriate path for the input and output files.
 
  - login as daq@l0padme3
- - check if the script is running
+ - check if the event reconstruction script RecoMonitor.sh is running
 ```
-ps -fu daq | grep RecoMonitor
+[daq@l0padme3 ~]$ ps -fu daq | grep RecoMonitor | grep -v grep
+daq      131317 172842  0 14:19 pts/3    00:00:00 /bin/bash ./RecoMonitor.sh
 ```
- - go the the RecoMonitor directory (`cd RecoMonitor`)
- - start the event reconstruction script with `./RecoMonitor.sh`
+ - if it is not running, restart it:
+```
+cd RecoMonitor
+./RecoMonitor.sh
+```
 
 **Monitor plot updater**
 
