@@ -51,4 +51,4 @@ cd DigiDaq/Trends
 ./run_t_2020.sh
 ```
 
-The three scripts should run in three different windows so that the shifter can verify which files are being processed: the file names should correspond to the name of the on-going run.
+**N.B. The three scripts should run in three different windows so that the shifter can verify which files are being processed: the file names should correspond to the name of the on-going run.**
