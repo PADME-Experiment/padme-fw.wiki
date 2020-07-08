@@ -40,5 +40,15 @@ cd monitor/RecoMonitor
 This script updates the time-based trend plots shown by the PadmeMonitor system
 
  - login as monitor@l0padme3
- - go to the DigiDaq/Trends directory (`cd DigiDaq/Trends`)
- - start the trend plots updater script with `./run_t_2020.sh`
+ - check if the trend plot updater script RunRecoMonitor_2020.sh is running
+```
+[monitor@l0padme3 ~]$ ps -fu monitor | grep run_t_2020 | grep -v grep
+monitor  190547  99003  0 14:38 pts/1    00:00:00 /bin/bash ./run_t_2020.sh
+```
+ - if it is not running, restart it:
+```
+cd DigiDaq/Trends
+./run_t_2020.sh
+```
+
+The three scripts should run in three different windows so that the shifter can verify which files are being processed: the file names should correspond to the name of the on-going run.
