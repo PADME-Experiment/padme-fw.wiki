@@ -1,4 +1,4 @@
-PADME logbook can be found at http://padmesrv2:8080/ (from the labs).
+PADME logbook can be found at http://padmesrv2.lnf.infn.it:8080/ .
 
 The shifters must fill the ELOG:
 1.  at the start of a run
