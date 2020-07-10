@@ -43,7 +43,7 @@ The rules for the run stop are quite similar with respect to the ones for the ru
 
 ![An example of a stop run entry](http://www.le.infn.it/~taruggi/allow_listing/Problem.png)
 
-This is probably one of the most important entry to fill: you must be very clear and specific when writing about a problem, in order to help people having trace of any issue. Most of the times, you will experience problems regarding the LINAC. In any other cases, please remember to select the correct subsystem, specifying the run where the issue occurred.
+This is probably one of the most important entry to fill: you must be very clear and specific when writing about a problem, in order to help people keeping track of any issue. Most of the times, you will experience problems regarding the LINAC. In any other cases, please remember to select the correct subsystem, specifying the run where the issue occurred.
 
 ## Setup changes
 
