@@ -46,6 +46,8 @@ This is probably one of the most important entry to fill: you must be very clear
 
 ## Setup changes
 
+Whenever something is changed in the setup (magnet currents, voltages, detector mechanics,...), we must keep track of the changes: for this reason, *please* update the ELOG everytime something changes, using the "Setup" category.
+
 # What if I wrote something wrong in an entry?
 
 The ELOG allows the editing of the entries up to half an hour after the entry is saved. If more than half an hour has passed, you can select the entry you want to edit and use the "Reply" command to fill an entry connected to the one you want to change. In this was, the reply will appear as in figure.
