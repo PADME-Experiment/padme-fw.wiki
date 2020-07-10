@@ -4,7 +4,8 @@ The shifters must fill the ELOG:
 1.  at the start of a run
 2.  at the end of a run
 3.  every time a problem occurs
-4.  every time something changes in the setup.
+4.  every time something changes in the setup
+5.  at the end of a shift.
 
 The first column in the ELOG main page is called "Logbook": click on "Run" to see the list of information related to the runs.
 
@@ -46,7 +47,13 @@ This is probably one of the most important entry to fill: you must be very clear
 
 ## Setup changes
 
-Whenever something is changed in the setup (magnet currents, voltages, detector mechanics,...), we must keep track of the changes: for this reason, *please* update the ELOG everytime something changes, using the "Setup" category.
+Whenever something is changed in the setup (magnet currents, voltages, detector mechanics,...), we must keep track of the changes: for this reason, **please** update the ELOG everytime something changes, using the "Setup" category. It may happen that, during a run, we decide not to stop the acquisition before changing setup. In this case, an entry similar to the one in the picture must be filled, in order to keep track of the changes in the setup. It is crucial to write the approximate number of the event where the changes take place.
+
+![An example of a stop run entry](http://www.le.infn.it/~taruggi/allow_listing/Diary.png)
+
+## End of a shift
+
+At the end of a shift, the shifter must briefly summarize what she/he did, and give instructions to the shifter after her/him. In this case, the subsystem "Run target" and the category "Summary" must be used.
 
 # What if I wrote something wrong in an entry?
 
