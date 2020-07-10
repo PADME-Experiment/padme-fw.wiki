@@ -1,4 +1,5 @@
 - [[Running the DAQ]]
+- [[How to fill the ELOG]]
 - [[Numbers to be called]]
 - [[Clean-up Procedure]]
 - [[DAQ Troubleshooting]]
