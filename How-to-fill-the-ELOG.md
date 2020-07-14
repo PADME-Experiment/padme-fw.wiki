@@ -31,7 +31,7 @@ _Category:_ General
 
 _Subject:_ start run_xxxxyyyyzzzz
 
-The _Start of run comment_, _Setup_ and _Type_ are information coming from the inizialization of the run (as described in [Running the DAQ](https://github.com/PADME-Experiment/padme-fw/wiki/Running-the-DAQ)), that you must copy and paste. Any useful extra information can be written at the end of this kind of entry.
+The _Start of run comment_, _Setup_ and _Type_ are information coming from the inizialization of the run (as described in [Running the DAQ](https://github.com/PADME-Experiment/padme-fw/wiki/Running-the-DAQ)), that you must copy and paste. Any useful extra information can be written at the end of this kind of entry. Please note: the _Setup_ in the start run entry is the setup used in the DAQ, while the "Setup" category in the ELOG is commonly used to take note of changes in the experimental setup.
 
 ## Run stop
 
