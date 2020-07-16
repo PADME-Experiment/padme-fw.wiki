@@ -3,9 +3,9 @@ Since these info are of primary importance for the shifters (specially if remote
 
 To get **ALL** the informations needed the script **HAS to run** from _daq@l0padme3_
 
-You can restart it by going to Padme/PadmeReco   and doing the following :
+You can restart it by going to Padme_20200529/PadmeReco   and doing the following :
 
-               nohup ./control_merger_2019.sh > /dev/null
+               nohup ./control_merger_2020.sh > /dev/null
 
 to avoid cluttering the terminal and/or a log file with a lot of info
 
@@ -14,10 +14,12 @@ The general summary page of the dcs in the monitoring updates every ~30' showing
 - merger node
 - free disk space on l1padme1  (orange if occupied space > 60% - red if  occupied space > 80%)
 - free disk space on l1padme2  (orange if occupied space > 60% - red if  occupied space > 80%)
+- free DAQ disk space
 - last daq file
 - last reco file
 - if the recorun online is running and its process id on l0padme3
 - if the recomonitor is running and its process id on l0padme3
+- if the trend job is running and its process id on l0padme3
 - the last taken trigger event
 - the last taken merger event
 
