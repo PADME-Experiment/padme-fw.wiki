@@ -4,8 +4,8 @@ Login to dcs@l0padme1 (dcs password, on the board in Control Room).
 2. To put on all vetos online: **on_sipmcomm**
 3. To put off all vetos online: **off_sipmcomm**
 
-After turning on/off vetos check their status : if some channels are not yet up or down , please repeat the
-instruction to put them on or off.
+After turning on/off vetos check their status : **if some channels are not yet up or down , please repeat the**
+**instruction to put them on or off.**
 
 At the moment the NIM controllers at address 192.168.62.61  and 192.168.62.57 are OFF these scripts and have to be put ON/OFF from its web interface by calling http://192.168.62.61 and going to the HV control page.
 
