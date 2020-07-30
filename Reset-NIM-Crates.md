@@ -1,11 +1,11 @@
 This procedure must be followed if the vetos are not answering to commands or the trigger board gives
 problems in the initialization.
 
-# Easy procedure
+## Easy procedure
 
 Connect to dcs@l0padme1 and use the command "off_nim_left" to turn off the crate NIM on the left of the calorimeter and "off_nim_right" to do the same thing on the right crate. Turn them back on using "on_nim_left" and "on_nim_right".
 
-# Less-easy procedure
+## Less-easy procedure
 
 There are 2 NIM crate on the right side of ECal when seen from the back in BTF (IP=192.168.62.20) and the other on the left side close to the wall (IP=192.168.62.21).
 The first crate house the Trigger Board AND the PVeto/HEPVeto HV and amplified readout from SiPMs.
