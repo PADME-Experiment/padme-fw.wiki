@@ -1,5 +1,11 @@
 ## Restarting board 0 to 27 
 
+### Easy procedure
+
+Connect to dcs@l0padme1 and use the command "off_vme_left" to turn off the crate VME on the left of the calorimeter and "off_vme_right" to do the same thing on the right crate. Turn them back on using "on_vme_left" and "on_vme_right". **For board 28, please scroll for the instructions.**
+
+### Less-easy procedure
+
 This procedure must be followed if one or more of the ADC boards are not initialized during the new_run procedure or if the end_run procedure fails with problems with the ADC boards.
 
 Please note that board 28 **MUST** be restarted with the procedure described in Restarting board 28 below.
