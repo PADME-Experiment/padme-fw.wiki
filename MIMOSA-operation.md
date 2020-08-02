@@ -37,8 +37,6 @@ daqSoC_v4 -triggerSW yes -NumEventsToRead 0 -JtagInit default
 (The Power Supply current should rise to about 1250mA)
 
 
-**How to  set the Thrs:**
-
 **To check the current used thrs:**
 
 jtagProgrammingSoC_v3 -action ShowRegister -Register BIAS_GEN -DRbitStreamFile JtagBitsStreamFile_ch3_work.dat
@@ -85,7 +83,8 @@ With external trigger, actually provided by the BTF signal in time with the part
 (Using the PADME trigger we could, in principle, acquire synchronized with the general PADME daq)
 
 
-Info:
+**Info:**
+
 In case of no beam the values should be equal to 18.
 
 In case of 23 maybe one or more pixels are always producing hits
@@ -123,6 +122,7 @@ Before starting a new acquisition, please rename the folder, to not overwrite Da
 
 
 In general, Be careful to capital letters.
+
  To show the list of the syntax, send the command:
 
 daqSoC_v4  –help
