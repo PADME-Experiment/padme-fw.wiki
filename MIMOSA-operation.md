@@ -68,6 +68,7 @@ The command (1) sets the maximum thrs everywhere (like -JtagInit default)
 If something goes wrong, like misalignment effects due to noise repeat the two commands:
 
 source RESET_pulse_script  (chip reset, current read gives a lower absorption in current, about 850mA)
+
 source PhaseAdjust_script
 
 
@@ -91,13 +92,14 @@ In case of 23 maybe one or more pixels are always producing hits
 In particular for the acquisition command:
 
 
-**- triggerSW (yes/no) ** (stands for trigger software)
+**-triggerSW (yes/no)** (stands for trigger software)
 
 if the trigger is software, the argument should be yes
+
 in case of the BTF trigger, put no
 
 
-**-NumEventsToRead ** number of events to acquire
+**-NumEventsToRead** number of events to acquire
 
 
 **-JtagInit**  can have several arguments:
