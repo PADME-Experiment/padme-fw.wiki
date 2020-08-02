@@ -126,3 +126,5 @@ In general, Be careful to capital letters.
  To show the list of the syntax, send the command:
 
 daqSoC_v4  –help
+
+![](http://www.le.infn.it/padme/forWEB/MIMOSA3.png)
