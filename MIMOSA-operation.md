@@ -14,7 +14,7 @@ The Mimosacold_line should be below zero degree.
 **DON’T LEAVE ON MIMOSA SENSOR IF YOU DO NOT USE IT. IF FOR ANY REASON THE COOLING SYSTEMS STOPS WE RISK TO BLOW THE SENSOR!**
 
 
-**Connect to MIMOSA readout CPU for the acquisition:  ** 
+**Connect to MIMOSA readout CPU for the acquisition: ** 
 
 ssh root@192.168.62.133
 
@@ -34,7 +34,7 @@ source START_pulse_script
 
 daqSoC_v4 -triggerSW yes -NumEventsToRead 0 -JtagInit default
 
-( The Power Supply current should rise to about 1250mA)
+(The Power Supply current should rise to about 1250mA)
 
 
 **How to  set the Thrs:**
@@ -76,9 +76,10 @@ source PhaseAdjust_script
 
 With internal trigger:
 
-daqSoC_v4 -triggerSW yes -NumEventsToRead 1000 -JtagInit work -DataSaveLocal yes
+**daqSoC_v4 -triggerSW yes -NumEventsToRead 1000 -JtagInit work -DataSaveLocal yes**
 
 With external trigger, actually provided by the BTF signal in time with the particles in the apparatus:
+
 **daqSoC_v4 -triggerSW no -NumEventsToRead 1000 -JtagInit work -DataSaveLocal yes**
 
 (Using the PADME trigger we could, in principle, acquire synchronized with the general PADME daq)
@@ -86,6 +87,7 @@ With external trigger, actually provided by the BTF signal in time with the part
 
 Info:
 In case of no beam the values should be equal to 18.
+
 In case of 23 maybe one or more pixels are always producing hits
 
 
