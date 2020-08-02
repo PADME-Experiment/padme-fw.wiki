@@ -1,3 +1,5 @@
+Please, be sure that the MIMOSA is in beam before turn it on (see https://github.com/PADME-Experiment/padme-fw/wiki/Target-and-Mimosa-Position----Target-Monitoring).
+
 Before switching on the Mimosa Power Supply:
 ( ON/OFF button bottom left of large knob )
 
