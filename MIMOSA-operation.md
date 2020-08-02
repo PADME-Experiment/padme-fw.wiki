@@ -23,10 +23,15 @@ Pass: ask to MIMOSA staff or see it from the CR board
 To initialize follow the steps:
 
 source init_script  
+
 source PhaseAdjust_script
+
 source RESET_pulse_script  (chip reset, current read gives a lower absorption in current, about 850mA)
+
 daqSoC_v4 -triggerSW yes -NumEventsToRead 0 -JtagInit default
+
 source START_pulse_script
+
 daqSoC_v4 -triggerSW yes -NumEventsToRead 0 -JtagInit default
 
 ( The Power Supply current should rise to about 1250mA)
