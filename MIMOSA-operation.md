@@ -14,13 +14,13 @@ The Mimosacold_line should be below zero degree.
 **DON’T LEAVE ON MIMOSA SENSOR IF YOU DO NOT USE IT. IF FOR ANY REASON THE COOLING SYSTEMS STOPS WE RISK TO BLOW THE SENSOR!**
 
 
-Connect to MIMOSA readout CPU for the acquisition:   
+**Connect to MIMOSA readout CPU for the acquisition:  ** 
 
 ssh root@192.168.62.133
 
 Pass: ask to MIMOSA staff or see it from the CR board
 
-To initialize follow the steps:
+**To initialize follow the steps:**
 
 source init_script  
 
@@ -39,11 +39,19 @@ daqSoC_v4 -triggerSW yes -NumEventsToRead 0 -JtagInit default
 
 **How to  set the Thrs:**
 
-To check the current used thrs:
+**To check the current used thrs:**
 
 jtagProgrammingSoC_v3 -action ShowRegister -Register BIAS_GEN -DRbitStreamFile JtagBitsStreamFile_ch3_work.dat
 
-Actual values:
+**Actual values:**
+
+13 -    v_disc_ref1A - 10010101 - 95 -  149 
+
+12 -    v_disc_ref1B - 10111001 - b9 -  185
+
+ 11 -    v_disc_ref1C - 10000010 - 82 -  130 
+
+10 -    v_disc_ref1D - 10001100 - 8c -  140
 
 
 To modify the thresholds values:
