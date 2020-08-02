@@ -52,7 +52,7 @@ jtagProgrammingSoC_v3 -action ShowRegister -Register BIAS_GEN -DRbitStreamFile J
 10 -    v_disc_ref1D - 10001100 - 8c -  140
 
 
-To modify the thresholds values:
+**To modify the thresholds values:**
 
 source set_threshold_script  3  255 255 255 255  (1)
 
