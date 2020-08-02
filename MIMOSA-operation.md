@@ -16,7 +16,7 @@ The Mimosacold_line should be below zero degree.
 **DON’T LEAVE ON MIMOSA SENSOR IF YOU DO NOT USE IT. IF FOR ANY REASON THE COOLING SYSTEMS STOPS WE RISK TO BLOW THE SENSOR!**
 
 
-**Connect to MIMOSA readout CPU for the acquisition: ** 
+**Connect to MIMOSA readout CPU for the acquisition:** 
 
 ssh root@192.168.62.133
 
