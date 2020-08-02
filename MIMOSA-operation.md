@@ -14,3 +14,96 @@ The Mimosacold_line should be below zero degree.
 **DON’T LEAVE ON MIMOSA SENSOR IF YOU DO NOT USE IT. IF FOR ANY REASON THE COOLING SYSTEMS STOPS WE RISK TO BLOW THE SENSOR!**
 
 
+Connect to MIMOSA readout CPU for the acquisition:   
+
+ssh root@192.168.62.133
+
+Pass: ask to MIMOSA staff or see it from the CR board
+
+To initialize follow the steps:
+
+source init_script  
+source PhaseAdjust_script
+source RESET_pulse_script  (chip reset, current read gives a lower absorption in current, about 850mA)
+daqSoC_v4 -triggerSW yes -NumEventsToRead 0 -JtagInit default
+source START_pulse_script
+daqSoC_v4 -triggerSW yes -NumEventsToRead 0 -JtagInit default
+
+( The Power Supply current should rise to about 1250mA)
+
+
+**How to  set the Thrs:**
+
+To check the current used thrs:
+
+jtagProgrammingSoC_v3 -action ShowRegister -Register BIAS_GEN -DRbitStreamFile JtagBitsStreamFile_ch3_work.dat
+
+Actual values:
+
+
+To modify the thresholds values:
+source set_threshold_script  3  255 255 255 255  (1)
+
+The first parameter is the channel number
+
+The other numbers are the four thresholds needed for one sensor (from 0 to 255).
+
+The command (1) sets the maximum thrs everywhere (like -JtagInit default)
+
+
+If something goes wrong, like misalignment effects due to noise repeat the two commands:
+
+source RESET_pulse_script  (chip reset, current read gives a lower absorption in current, about 850mA)
+source PhaseAdjust_script
+
+
+**How to start the acquisition:**
+
+With internal trigger:
+daqSoC_v4 -triggerSW yes -NumEventsToRead 1000 -JtagInit work -DataSaveLocal yes
+
+With external trigger, actually provided by the BTF signal in time with the particles in the apparatus:
+**daqSoC_v4 -triggerSW no -NumEventsToRead 1000 -JtagInit work -DataSaveLocal yes**
+
+(Using the PADME trigger we could, in principle, acquire synchronized with the general PADME daq)
+
+
+Info:
+In case of no beam the values should be equal to 18.
+In case of 23 maybe one or more pixels are always producing hits
+
+
+In particular for the acquisition command:
+
+
+**- triggerSW (yes/no) ** (stands for trigger software)
+
+if the trigger is software, the argument should be yes
+in case of the BTF trigger, put no
+
+
+**-NumEventsToRead ** number of events to acquire
+
+
+**-JtagInit**  can have several arguments:
+
+
+**default** maximum thresholds (all 4 channels to 255)
+
+**work** to acquire, once the thrs are set
+
+**no**  no initialization, thrs set to the default values (programmed before)
+
+
+**IMPORTANT:**
+
+Be sure to put -DataSaveLocal yes to save the data. 
+
+The Data will be saved in the folder DataOut. 
+Before starting a new acquisition, please rename the folder, to not overwrite Data
+
+
+In general, Be careful to capital letters.
+ To show the list of the syntax, send the command:
+
+daqSoC_v4  –help
