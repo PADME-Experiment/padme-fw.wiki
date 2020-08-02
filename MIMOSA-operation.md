@@ -55,6 +55,7 @@ jtagProgrammingSoC_v3 -action ShowRegister -Register BIAS_GEN -DRbitStreamFile J
 
 
 To modify the thresholds values:
+
 source set_threshold_script  3  255 255 255 255  (1)
 
 The first parameter is the channel number
@@ -73,6 +74,7 @@ source PhaseAdjust_script
 **How to start the acquisition:**
 
 With internal trigger:
+
 daqSoC_v4 -triggerSW yes -NumEventsToRead 1000 -JtagInit work -DataSaveLocal yes
 
 With external trigger, actually provided by the BTF signal in time with the particles in the apparatus:
