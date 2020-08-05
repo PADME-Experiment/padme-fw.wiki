@@ -33,7 +33,7 @@ timepix3@timepix3-vb:~/controlscripts$ ./main.py
 
 As an alternative you can log on the Master PC controlling the detector
 ```
-[daq@l0padme3 timepix3]$ ssh -Y advacam@192.168.60.97
+[daq@l0padme3 timepix3]$ ssh -Y advacam@192.168.60.98
 ```
 Move in the proper directory where is the control python script 
 ```
