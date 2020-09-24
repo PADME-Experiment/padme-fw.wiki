@@ -127,6 +127,10 @@ In general, Be careful to capital letters.
 
  To show the list of the syntax, send the command:
 
-daqSoC_v4  –help
+daqSoC_v3  –help
 
 ![](http://www.le.infn.it/padme/forWEB/MIMOSA3.png)
+
+** To convert .ZS file in ascii use ZSfile_conversion 
+
+ZSfile_conversion -help
