@@ -30,11 +30,11 @@ source PhaseAdjust_script
 
 source RESET_pulse_script  (chip reset, current read gives a lower absorption in current, about 850mA)
 
-daqSoC_v4 -triggerSW yes -NumEventsToRead 0 -JtagInit default
+daqSoC_v3 -triggerSW yes -NumEventsToRead 0 -JtagInit default
 
 source START_pulse_script
 
-daqSoC_v4 -triggerSW yes -NumEventsToRead 0 -JtagInit default
+daqSoC_v3 -triggerSW yes -NumEventsToRead 0 -JtagInit default
 
 (The Power Supply current should rise to about 1250mA)
 
@@ -76,18 +76,18 @@ source PhaseAdjust_script
 
 With internal trigger:
 
-**daqSoC_v4 -triggerSW yes -NumEventsToRead 1000 -JtagInit work -DataSaveLocal yes**
+**daqSoC_v3 -triggerSW yes -NumEventsToRead 1000 -JtagInit work -DataSaveLocal yes**
 
 With external trigger, actually provided by the BTF signal in time with the particles in the apparatus:
 
-**daqSoC_v4 -triggerSW no -NumEventsToRead 1000 -JtagInit work -DataSaveLocal yes**
+**daqSoC_v3 -triggerSW no -NumEventsToRead 1000 -JtagInit work -DataSaveLocal yes**
 
 (Using the PADME trigger we could, in principle, acquire synchronized with the general PADME daq)
 
 
 **Info:**
 
-In case of no beam the values should be equal to 18.
+In case of no beam the values should be equal to 23.
 
 In case of 23 maybe one or more pixels are always producing hits
 
