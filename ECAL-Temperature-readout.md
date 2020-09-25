@@ -1,6 +1,3 @@
-# Never run the ECAL temperature readout with DAQ going on !!!!! # 
-
-***
 
 You can log on **dcs@l0padme1** and do a single readout
 of the ECAL temperature sensors (1 sensor per each connected readout card - so it does **NOT** crash  the DAQ):
@@ -12,7 +9,11 @@ If you want the DCS live timeplot to run :
 1. **cd history**
 2. **nohup ./timeplot_ecal_1.sh > /dev/null &**
 
-When the shifter in charge knows that there will be no beam for an extended (>10 minutes) period of time **AND**
+*******************
+
+# Never run the TOTAL ECAL temperature readout with DAQ going on !!!!! # 
+
+When the shifter in charge knows that there will be no beam for an extended (>20 minutes) period of time **AND**
 the DAQ has been stopped accordingly you can do a serial reading (1 reading each 2 minutes) of **ALL** the ECAL temperature sensors :
 1. **cd padme-dcs**
 2. **nohup ./mon_ecal_temp.sh > /dev/null &**
