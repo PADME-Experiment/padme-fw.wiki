@@ -5,6 +5,7 @@
 - [[Numbers to be called]]
 - [[Clean-up Procedure]]
 - [[DAQ Troubleshooting]]
+- [[New DCS monitor]]
 - [[Reset VME crates]]
 - [[Reset NIM crates]]
 - [[ECAL map]]
