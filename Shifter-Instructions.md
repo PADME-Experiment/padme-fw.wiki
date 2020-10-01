@@ -20,7 +20,6 @@
 - [[Setup vetos]]
 - [[Restart Reco online, RecoMonitor and trends]]
 - [[Run list]]
-- [[DCS alarm on shifter console]]
 - [[Set up to its standard value  one single HV channel]]
 - [[Data acquisition of Timepix3]]
 - [[Timepix hard reset]]
@@ -30,8 +29,10 @@
 - [[Guide for remote shifters]]
 
 ---------------------------------------
+## OLD Items - not anymore in use
 - [[Reset VME crates (old)]]
 - [[Reset NIM crate (old)]]
 - [[Check ECAL/SAC HV (old)]]
 - [[Fixing tripped channel on ECAL (old)]]
 - [[HV automatically set for all the ECAL channels (old)]]
+- [[DCS alarm on shifter console]]
