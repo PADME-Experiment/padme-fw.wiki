@@ -1,3 +1,11 @@
+# NEW procedure from October 2020
+
+Please refer to the wiki page "Reset NIM Crates". To set ON/OFF vetos you must now act on the relative NIM crate.
+
+
+
+# OLD procedure - now discouraged
+
 Login to dcs@l0padme1 (dcs password, on the board in Control Room).
 
 1. To read the status of all vetos online: **status_sipmcomm**
