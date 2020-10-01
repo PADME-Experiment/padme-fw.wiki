@@ -53,7 +53,7 @@ if you have pressed the **start** button to pull up the crate you should next se
 Please control on the new DCS monitor page http://l0padme1:18888/#menu_experiments_submenu_padme_hv;theme=slate if the procedure has actually done what you expected (wait : the monitor line points udate 
 ONLY each 30 secs, so probably you have to wait to see the operation executed).
 
-Now you can return to the **welcome, <user>** page (top page, green) and logoff from there.
+Now you can return to the **welcome _user (your username)_** page (top page, green) and logoff from there.
 
 Good luck !!!!
 
