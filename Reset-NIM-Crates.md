@@ -50,7 +50,7 @@ If you have pressed the **stop** button to pull down the crate the operation lin
 
 if you have pressed the **start** button to pull up the crate you should next see the line with ONLY the **stop** button.
 
-Please control on the new DCS monitor page if the procedure has actually done what you expected (wait : the monitor line points udate 
+Please control on the new DCS monitor page http://l0padme1:18888/#menu_experiments_submenu_padme_hv;theme=slate if the procedure has actually done what you expected (wait : the monitor line points udate 
 ONLY each 30 secs, so probably you have to wait to see the operation executed).
 
 Now you can return to the **welcome, <user>** page (top page, green) and logoff from there.
