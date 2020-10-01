@@ -2,7 +2,7 @@
 
 all Numbers are LNF numbers : from outside LNF : +3906 9403 xxxx 
 
-* 6 to 19 July : Runn Coordinator [Mauro Raggi] 8067 
+**till 5/10/2020: Run Coordinator [Paolo Valente] 8047**
 * Dafne Control Room : 2400
 * PADME Control Room : 2417
 * BTF Exp hall : 2388 
