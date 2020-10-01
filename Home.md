@@ -7,6 +7,7 @@ Here you can find information about all the software packages used by the [PADME
 - [[Instructions for the Shifter|Shifter Instructions]]
 - [[The PADME Software framework|Padme Software Home]]
 - [[The PADME DAQ system|Padme DAQ Home]]
+- [[The PADME DCS system|Padme DCS Home]]
 - [The Padme CDR system](https://github.com/PADME-Experiment/padme-cdr/wiki)
 - [[PADME and the Grid|Padme Grid Home]]
 - [The Padme off-line production system](https://github.com/PADME-Experiment/padme-prod/wiki)
