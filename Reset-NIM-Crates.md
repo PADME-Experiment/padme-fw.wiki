@@ -4,6 +4,7 @@ problems in the initialization.
 ## New procedure since October 2020
 
 IN case of doubts and/or if you do not have yet an authorized userid, you are free to call "expert" people doing the operation.
+(and ask Venelin to provide you with an autorized userid o the DCS control)
 
 Provisory list of authorized experts till now :
 1.  Venelin Kozhukarov
