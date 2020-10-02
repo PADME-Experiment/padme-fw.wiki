@@ -8,6 +8,7 @@
 - [[New DCS monitor]]
 - [[Reset VME crates]]
 - [[Reset NIM crates]]
+- [[Trigger distribution problems]]
 - [[ECAL map]]
 - [[SAC map]]
 - [[TARGET map]]
