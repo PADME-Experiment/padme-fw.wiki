@@ -15,6 +15,8 @@ The new DCS control page (Damage Control System) is instead hosted at https://l0
 "Reset NIM crates" instructions.
 
 ------------------------------------
+## New DCS monitor page
+
 Once you are in the new DCS monitor page on its right panel you will see a menu **experiments** and, below it, a list of monitored items :
 click on each voice shown and you will be brought at the beginning of  the monitored quantities.
 
