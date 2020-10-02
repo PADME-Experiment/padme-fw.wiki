@@ -114,6 +114,8 @@ ADCBoard::NextEvent - WARNING - Current event was not used by previous trigger: 
 ```
 To verify the correct functioning of the TDBs, the most expedite solution is to stop the run, execute the clean up procedure and check the Trigger Distribution system in standalone mode, i.e. without a full DAQ run.
 
+**Please ask the Run Coordinator before using this procedure**
+
 Procedure to start trigger generation in standalone mode:
 
 * On one terminal login as daq@l0padme1
@@ -142,14 +144,20 @@ Current trigger mask: 0x01
 ```
 The trigger generation can be stopped at any time by issuing the `./stop_trig.sh` command on the second terminal.
 
-While the standalone triggers generation is active, ask for access to BTF and use the oscilloscope there to verify if both TDBs are distributing the triggers. To this end you can use a LEMO cable to connect the oscilloscope to any of the 32+32 channels of the two TDBs (2 channels of the left TDB and 4 channels of the right TDB are free) and check that a NIM-level (0V/-0.8V) signal is being generated. If you suspect that only a few channels are not generated, feel free to disconnect any of the connected LEMO cables, check the channel with the oscilloscope, and put the LEMO cable back (DO NOT FORGET THIS PART!).
+While the standalone triggers generation is active, ask for access to BTF and use the oscilloscope there to verify if both TDBs are distributing the triggers. For this you can use a LEMO cable to connect the oscilloscope to any of the 32+32 channels of the two TDBs (2 channels of the left TDB and 4 channels of the right TDB are free) and check that a NIM-level (0V/-0.8V) trigger signal is being generated. If you suspect that only a few channels are not generated, feel free to disconnect any of the connected LEMO cables, check the channel with the oscilloscope, and put the LEMO cable back (make sure that the LEMO connector is well inserted!).
 
 If you see that a TDB has problems, i.e. the board is not sending triggers to one or more channels, you can try the following:
 * Switch the NIM crate hosting the board off
-* Try and push the TDB back in its slot (sometimes the electric contacts can be a bit shaky, especially in the left crate)
+* Try and push the TDB back in its slot: sometimes the electric contacts can be a bit shaky, especially in the left crate.
 * Switch the NIM crate back on
-* Check if the tirggers are back
+* Check if the triggers are back
 
 If you are certain that the problem is with the TDB, you can replace it with a spare one:
 * Switch the NIM crate off
-* Remove all lemo cables from the faulty board (keep them together in a single bunch)
+* Remove all LEMO cables from the faulty board (keep them together in a single bunch)
+* Replace the faulty board with the spare
+* Reconnect all LEMO cables to the new board. N.B. the order with which the cables are connected to the board is not relevant.
+* Switch the NIM crate back on
+* Check if the triggers are back
+
+If triggers are still missing, this could be a problem either with the connection cables or with the Trigger Server Board: please wait for an expert to intervene.
