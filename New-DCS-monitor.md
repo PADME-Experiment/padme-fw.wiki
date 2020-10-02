@@ -8,10 +8,11 @@ the ECAL and SAC temperatures,  Beam info and Mimosa timeplots (and some other l
 I advise to open for each shift  to control ALL informations :
 1. the experiment monitor page  http://l0padme3:90090/monitor
 2. the OLD DCS monitor page     http://l0padme3:90090/dcs
-3. the new dcs monitor page    http://l0padme1:18888/#menu_experiments_submenu_padme_hv;theme=slate.
+3. the new DCS  monitor page    http://l0padme1:18888/#menu_experiments_submenu_padme_hv;theme=slate.
 
 
-The new DCS control page is instead hosted at https://l0padme1:8888/
+The new DCS control page (Damage Control System) is instead hosted at https://l0padme1:8888/. For operating instructions look also at the 
+"Reset NIM crates" instructions.
 
 ------------------------------------
 Once you are in the new DCS monitor page on its right panel you will see a menu **experiments** and, below it, a list of monitored items :
