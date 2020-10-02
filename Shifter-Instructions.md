@@ -7,7 +7,7 @@
 - [[DAQ Troubleshooting]]
 - [[New DCS monitor]]
 - [[Reset VME crates]]
-- [[Reset NIM crates]]
+- [[Reset NIM crates and Vetos]]
 - [[Trigger distribution problems]]
 - [[ECAL map]]
 - [[SAC map]]
