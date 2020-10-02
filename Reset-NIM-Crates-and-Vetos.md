@@ -13,7 +13,7 @@ Provisory list of authorized experts till now :
 4. Gabriele Piperno
 
 
-You have to enter in the new Damage Control System webpage on https://l0padme1:8888/ and enter with **YOUR** username/password.
+You have to enter in the new Damage Control System webpage on https://l0padme1:8888/ and enter with **YOUR** username/password : all operations are logged and we want to know **WHO** did an operation and **WHEN**.
 
 ### note: the new NIM crate switch ON/OFF procedure now involves ALL its dependencies, i.e. it will switch ON/OFF accordingly to the operation you will perform the Veto System connected to that crate [remind: left nim crate : eveto - right nim crate : pveto and hepveto] and handles correctly eveto 4 and pveto 6
 
