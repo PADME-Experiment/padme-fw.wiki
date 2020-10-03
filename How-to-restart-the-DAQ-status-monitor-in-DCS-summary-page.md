@@ -1,15 +1,19 @@
-If the DAQ status info in the DCS summary page does not update anymore (see the timestamp)  it means that the script collecting these information has crashed.
-Since these info are of primary importance for the shifters (specially if remote ...) these are updated every ~ 30 secs in the summary page and should always be updated
+If the DAQ status info in the DCS summary page does not update anymore (see the timestamp) it means that the script collecting these information has crashed. Since these info are of primary importance for the shifters (specially if remote ...) these are updated every ~30 secs in the summary page and should always be updated.
 
-To get **ALL** the informations needed the script **HAS to run** from _daq@l0padme3_
+To check if the DAQ status script is running, login to l0padme3 as daq and then execute the command:
+```
+[daq@l0padme3 ~]$ ps -fu daq | grep DAQStatusServer | grep -v grep
+daq      164860      1  0 12:21 ?        00:00:01 /usr/bin/python -u ./DAQStatusServer
+```
+If no process is shown, this means that the server is not running and you should restart it. Always logged on l0padme3 as daq, execute the commands:
+```
+[daq@l0padme3 ~]$ cd RecoMonitor
+[daq@l0padme3 RecoMonitor]$ ./DAQStatusServer
+Starting DAQStatusServer in background
+```
+Then check again if the server is running and verify that the DAQ information in the DCS summary page is updated (can take up to 1 minute).
 
-You can restart it by going to the  RecoMonitor folder and doing the following :
-
-               nohup ./control_merger_2020.sh > /dev/null
-
-to avoid cluttering the terminal and/or a log file with a lot of info
-
-The general summary page of the dcs in the monitoring updates every ~30' showing :
+The general summary page of the dcs in the monitoring updates every ~30 secs showing :
 - timestamp in the header (check if it's the updated local time !)
 - current run
 - merger node
