@@ -14,24 +14,24 @@ Starting DAQStatusServer in background
 Then check again if the server is running and verify that the DAQ information in the DCS summary page is updated (can take up to 1 minute).
 
 The general summary page of the dcs in the monitoring updates every ~30 secs showing :
-- timestamp in the header (check if it's the updated local time !)
+- UTC timestamp in the header (check if it is up to date!)
 - current run
 - merger node
 - setup used
 - run type
-- free disk space on l1padme1  (orange if occupied space > 60% - red if  occupied space > 80%)
-- free disk space on l1padme2  (orange if occupied space > 60% - red if  occupied space > 80%)
-- free DAQ disk space     (orange if occupied space > 60% - red if  occupied space > 80%)
-- last daq file
-- last reco file
+- disk space on l1padme1  (orange if occupied space > 60% - red if  occupied space > 80%)
+- disk space on l1padme2  (orange if occupied space > 60% - red if  occupied space > 80%)
+- disk space on DAQ disk  (orange if occupied space > 60% - red if  occupied space > 80%)
+- last rawdata file written
+- last reco file written
 - if the recorun online is running and its process id on l0padme3
 - if the recomonitor is running and its process id on l0padme3
 - if the trend job is running and its process id on l0padme3
-- the last taken trigger event
-- the last taken merger event
-
-  ==> of course these 2 last info will be invalid and show strange things at run start and run end
-- the toal size in GB of the last run data files and the total number of files written by ALL streams
+- last trigger event (or trigger summary when run is over)
+- last merger event (or merger summary when run is over)
+- last level1 event for each level1 stream
+- the total size of data written during the run in GB and the total number of files written by ALL streams
 
 -------------------------------------------------------------------
-The previously shown info on beam collimators-slits and trigger timimg are now available under the  dcs/beam/BTF_beam page
+
+The previously shown info on beam collimators-slits and trigger timing are now available under the dcs/beam/BTF_beam page
