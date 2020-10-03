@@ -1,17 +1,23 @@
-If the DAQ status info in the DCS summary page does not update anymore (see the timestamp) it means that the script collecting these information has crashed. Since these info are of primary importance for the shifters (specially if remote ...) these are updated every ~30 secs in the summary page and should always be updated.
+The DAQ status info is shown in the "PADME DAQ Status" window on the DCS/GENERAL/DCS_Summary/Summary monitor page.
+
+These info are of primary importance for the shifters (specially if remote...) and are updated every ~30 secs.
+
+If the "PADME DAQ Status" info in the DCS summary page stops being updated (you can look at the UTC timestamp) it means that the script collecting these information has crashed and must be restarted.
 
 To check if the DAQ status script is running, login to l0padme3 as daq and then execute the command:
 ```
 [daq@l0padme3 ~]$ ps -fu daq | grep DAQStatusServer | grep -v grep
 daq      164860      1  0 12:21 ?        00:00:01 /usr/bin/python -u ./DAQStatusServer
 ```
-If no process is shown, this means that the server is not running and you should restart it. Always logged on l0padme3 as daq, execute the commands:
+If no process is shown, this means that the server is not running and you should restart it.
+
+Always logged on l0padme3 as daq, execute the commands:
 ```
 [daq@l0padme3 ~]$ cd RecoMonitor
 [daq@l0padme3 RecoMonitor]$ ./DAQStatusServer
 Starting DAQStatusServer in background
 ```
-Then check again if the server is running and verify that the DAQ information in the DCS summary page is updated (can take up to 1 minute).
+Then check again if the server is running and verify that the DAQ information in the DCS summary page is updated (can take up to 1 minute before this happens).
 
 The general summary page of the dcs in the monitoring updates every ~30 secs showing :
 - UTC timestamp in the header (check if it is up to date!)
