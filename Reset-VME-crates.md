@@ -16,7 +16,8 @@ Provisory list of authorized experts till now :
 * Gabriele Piperno
 
 
-Once you are in the Damage Control System page you have to go to the Configuration menu (top of page, green) Once there you will see DCS System with a round circle near it on the right. Click on the circle and it will start display its dependencies : First PADME/Padme Experiment
+Once you are in the Damage Control System page you have to go to the Configuration menu (top of page, green) Once there you will see DCS System with a round circle near it on the right. Click on the circle and it will start display its dependencies : 
+* PADME/Padme Experiment
 
 Here again click on the circle on the left
 
