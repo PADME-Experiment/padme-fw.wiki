@@ -1,7 +1,12 @@
-This procedure must be followed if the vetos are not answering to commands or the trigger board gives
+This procedure must be followed if the vetos are not showing up in the monitor page or answering to commands or the trigger board gives
 problems in the initialization.
 
-## New procedure since October 2020
+### note: the new NIM crate switch ON/OFF procedure now involves ALL its dependencies, i.e. it will switch ON/OFF accordingly to the operation you will perform the Veto System connected to that crate [remind: left nim crate : eveto - right nim crate : pveto and hepveto] and handles correctly eveto 4 and pveto 6
+
+
+# New procedure since October 2020
+
+You have to enter in the new Damage Control System webpage on https://l0padme1:8888/ and enter with **YOUR** username/password : all operations are logged and we want to know **WHO** did an operation and **WHEN**.
 
 IN case of doubts and/or if you do not have yet an authorized userid, you are free to call "expert" people doing the operation.
 (and ask Venelin to provide you with an autorized userid on the DCS control)
@@ -13,12 +18,7 @@ Provisory list of authorized experts till now :
 4. Gabriele Piperno
 
 
-You have to enter in the new Damage Control System webpage on https://l0padme1:8888/ and enter with **YOUR** username/password : all operations are logged and we want to know **WHO** did an operation and **WHEN**.
-
-### note: the new NIM crate switch ON/OFF procedure now involves ALL its dependencies, i.e. it will switch ON/OFF accordingly to the operation you will perform the Veto System connected to that crate [remind: left nim crate : eveto - right nim crate : pveto and hepveto] and handles correctly eveto 4 and pveto 6
-
-
-Then you have to go to the Configuration menu (top of page, green)
+Once you are inside the Damage Control System page  you have to go to the Configuration menu (top of page, green)
 Once there you will see **DCS System**   with a  round circle near it on the right.
 Click on  the circle and it will start display its dependencies : First **PADME/Padme Experiment**
 
