@@ -1,4 +1,4 @@
-**till 5/10/2020: Run Coordinator [Paolo Valente] +390694038047**
+**till 11/10/2020: Run Coordinator [Danilo Domenici] +390694038759**
 
 - [[Running the DAQ]]
 - [[How to fill the ELOG]]
