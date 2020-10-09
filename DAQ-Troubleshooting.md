@@ -61,7 +61,7 @@ The first thing to do is to check with the DAFNE shifter if the beam is ON and t
 
 If the beam is in stable conditions and the triggers are being sent, then the problem might be that the Trigger board got stuck. To restart it you must
 * stop the DAQ
-* reset the NIM crate following the procedure described in the [[Reset NIM crates]] page
+* reset the NIM crate following the procedure described in the [[Reset NIM crates and vetos]] page
 * execute the [[Clean up Procedure]]
 * restart the DAQ
 
