@@ -1,6 +1,6 @@
 # NEW procedure from October 2020
 
-Please refer to the wiki page "Reset NIM Crates". To set ON/OFF vetos you must now act on the relative NIM crate.
+Please refer to the wiki page [[Reset NIM Crates and vetos]]. To set ON/OFF vetos you must now act on the relative NIM crate.
 
 
 
