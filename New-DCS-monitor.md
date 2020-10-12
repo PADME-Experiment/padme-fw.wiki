@@ -14,18 +14,29 @@ I advise to open for each shift  the following pages to control ALL informations
 The new DCS control page (Damage Control System) is instead hosted at https://l0padme1:8888/. For operating instructions look also at the 
 "Reset NIM crates" instructions.
 
+For remote shifters we have also a webcam pointed in Padme Control Room on a scope showing in reaal time the 2 trigger signals coming
+from both the right and left trigger distribution boxes hosted in the respective crates.
+You can view the output of this webcam refreshed every 20 seconds at http://padmecr1/padme/
+
 ------------------------------------
 ## New DCS monitor page
 
 Once you are in the new DCS monitor page on its right panel you will see a menu **experiments** and, below it, a list of monitored items :
-click on each voice shown and you will be brought at the beginning of  the monitored quantities.
+* btf amb 
+* dbupdates
+* padme eveto 
+........
 
-Following each header you will see a lot of timeline plots with ALL the relevant and monitored informations which are transferred also
-to the PadmeDCS  database continuously.
+click on each voice shown and you will be brought at the beginning of  the plots for the monitored quantities.
 
-You can check there for all the hardware parts monitored ALl relevant informations : just be patientand scroll until you have arrived at the information you need (voltage output, currents, temperatures ....).
+Following each header you will see a lot of timeline plots with **on top** the specification of WHICH item and WHICH quantity is plotted.
+
+All the relevant and monitored informations are transferred also to the PadmeDCS  database continuously.
+
+You can check there for all the hardware parts monitored ALl relevant informations : just be patient and scroll until you have arrived at the information you need (voltage output, currents, temperatures ....).
+
+For the majority of them (vetos, crates, HV) the MOST relevant information is the **voltage output** item.
+
+Please be patient and scroll through the web page until you find it..  :)
 
  
-
-
-# ... page still in preparation
