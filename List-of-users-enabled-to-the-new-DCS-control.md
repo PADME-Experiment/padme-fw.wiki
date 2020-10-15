@@ -1,3 +1,5 @@
+# A tutorial on the usage of the new DCS control procedure may be found as video at  https://agenda.infn.it/event/24057/ #
+
 ## DCS USERID     -  Actual user	-			 Initial Password (to be changed) ##
 
 ***
