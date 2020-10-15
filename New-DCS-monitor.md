@@ -17,7 +17,7 @@ The new DCS control page (Damage Control System) is instead hosted at https://l0
 For remote shifters we have also a webcam pointed in Padme Control Room on a scope showing in reaal time the 2 trigger signals coming
 from both the right and left trigger distribution boxes hosted in the respective crates.
 You can view the output of this webcam refreshed every 20 seconds at http://padmecr1/padme/ and has a timestamp to verify if it's really
-being updated or if it has hanged.
+being updated or if it has hanged. You can also check if it's really active by looking in the bottom right corner at the scope RTC which should have a time ~ 1:20 h BEFORE the timestamp (it is NOT synchronized, but it's active).
 
 ------------------------------------
 ## New DCS monitor page
