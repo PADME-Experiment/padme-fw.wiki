@@ -1,4 +1,8 @@
-**from 15/10/2020: Run Coordinator [Paolo Valente] +39069403-8047**
+# from 15/10/2020: Run Coordinator [Paolo Valente] +39069403-8047 #
+
+## Anybody who has to do shifts please look at the [[List of users enabled to the new DCS control]] (updated to 12/10/2020) and check his/her userid/password to enter the new DCS control system please 
+
+## if you are not on the list, plase ask Venelin to add him ##
 
 - [[Running the DAQ]]
 - [[List of users enabled to the new DCS control]]
