@@ -1,4 +1,4 @@
-DCS USERID     -  Utente	-				Password iniziale
+## DCS USERID     -  Actual user	-			 Initial Password (to be changed) ##
 
 ***
 
