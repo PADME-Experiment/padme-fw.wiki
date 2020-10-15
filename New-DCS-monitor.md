@@ -12,7 +12,7 @@ I advise to open for each shift  the following pages to control ALL informations
 
 
 The new DCS control page (Damage Control System) is instead hosted at https://l0padme1:8888/. For operating instructions look also at the 
-"Reset NIM crates" instructions.
+"Reset NIM crates" instructions and/or at the tutorial by Venelin at https://agenda.infn.it/event/24057/
 
 For remote shifters we have also a webcam pointed in Padme Control Room on a scope showing in reaal time the 2 trigger signals coming
 from both the right and left trigger distribution boxes hosted in the respective crates.
