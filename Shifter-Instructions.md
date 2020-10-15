@@ -1,6 +1,7 @@
 **from 15/10/2020: Run Coordinator [Paolo Valente] +39069403-8047**
 
 - [[Running the DAQ]]
+- [[List of users enabled to the new DCS control]]
 - [[How to fill the ELOG]]
 - [[Numbers to be called]]
 - [[Clean-up Procedure]]
