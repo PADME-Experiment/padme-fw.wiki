@@ -2,7 +2,7 @@
 
 all Numbers are LNF numbers : from outside LNF : (+39)06 9403 xxxx 
 
-**from 15/10/2020: Run Coordinator [Paolo Valente] 8047**
+**from 22/10/2020: Run Coordinator [Federica Oliva & Isabella Oceano]  **
 
 * Dafne Control Room : 2400
 * PADME Control Room : 2417
@@ -10,6 +10,6 @@ all Numbers are LNF numbers : from outside LNF : (+39)06 9403 xxxx
 
 *  In case of problems with vetos power or ECAL/SAC HV trips please call one of the following new DCS operators : 
   - Venelin Kozhuharov  - via skype or telegram
-  - Fabio Ferrarotto 3334846660
-  - Gabriele Piperno 3338175727
+  - Fabio Ferrarotto - via Padme whatsapp
+  - Gabriele Piperno - via Padme whatsapp
 
