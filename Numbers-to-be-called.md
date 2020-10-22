@@ -2,7 +2,7 @@
 
 all Numbers are LNF numbers : from outside LNF : (+39)06 9403 xxxx 
 
-**from 22/10/2020: Run Coordinator [Federica Oliva & Isabella Oceano]**
+**from 22/10/2020: Run Coordinator [Federica Oliva & Isabella Oceano] -  call via whatsapp or Telegram**
 
 * Dafne Control Room : 2400
 * PADME Control Room : 2417
