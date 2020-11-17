@@ -220,7 +220,7 @@ Board 20 has id 27 and SN 182
 ... Number of written events keeps growing steadily ...
 ```
 
-Any problem in the DAQ will immediately show up in the **event merger log file**. As most of the times problems with the merger process are related to problems with the ADC boards, the fastest recovery procedure is to reset all VME and NIM crates and do the clean-up procedure.
+Any problem in the DAQ will immediately show up in the **event merger log file**. As most of the times problems with the merger process are related to problems with the ADC boards, the fastest recovery procedure is to reset all VME and NIM crates (see procedures to [[Reset VME crates]] and to [[Reset NIM Crates and Vetos]]) and do the [[Clean-up Procedure]].
 
 An example of problems linked to the **trigger board loosing packets** looks like this:
 ```
