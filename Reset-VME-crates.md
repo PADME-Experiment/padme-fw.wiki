@@ -5,16 +5,7 @@
 
 You have to enter in the new Damage Control System webpage on https://l0padme1:8888/ and enter with YOUR username/password : all operations are logged and we want to know WHO did an operation and WHEN.
 
-
-In case of doubts and/or if you do not have yet an authorized userid, you are free to call "expert" people doing the operation. (and ask Venelin to provide you with an autorized userid on the DCS control)
-
-Provisory list of authorized experts till now :
-
-* Venelin Kozhukarov
-* Fabio Ferrarotto
-* Clara Taruggi
-* Gabriele Piperno
-
+All the shifters should be authorized to access the new DCS. In case of doubts and/or if you do not have yet an authorized userid, you are free to call "expert" people doing the operation (and ask Venelin to provide you with an autorized userid on the DCS control).
 
 Once you are in the Damage Control System page you have to go to the Configuration menu (top of page, green) Once there you will see DCS System with a round circle near it on the right. Click on the circle and it will start display its dependencies : 
 * PADME/Padme Experiment
