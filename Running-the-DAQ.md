@@ -198,11 +198,11 @@ DBINFO - 2020/06/13 13:31:56 - process_set_time_start 2020/06/13 13:31:56
 - Enabling requested triggers.
 trig_set_register cmd = 0x010203841002
 Current trigger mask: 0x02
-- Trigger         0 0x0201020420130645   17717986885 0x02    1 0 1
-- Trigger       100 0x0265020445186afd   18339097341 0x02  101 0 1    7763.881ms    7732.298ms
-- Trigger       200 0x02c902046d7c5f3d   19016736573 0x02  201 0 1    8470.490ms    8472.359ms
-- Trigger       300 0x022d02048ee5cc35   19577293877 0x02   45 0 1    7006.966ms    7004.991ms
-- Trigger       400 0x02910204b0f5c39f   20148765599 0x02  145 0 1    7143.396ms    7147.362ms
+- Trigger         0 0x028e01061ebf9fcc   26285678540 0x01  142 0 1
+- Trigger       100 0x02f2010627b72903   26436118787 0x01  242 0 1    1880.503ms    1671.407ms 53.18Hz
+- TrigMsk 1605591101 0(93,92,48.92Hz) 1(4,4,2.13Hz) 3(2,2,1.06Hz) 7(2,2,1.06Hz)
+- Trigger       200 0x0256010630964964   26584959332 0x01   86 0 1    1860.507ms    1850.141ms 53.75Hz
+- TrigMsk 1605591102 0(184,91,48.91Hz) 1(10,6,3.22Hz) 3(4,2,1.07Hz) 7(3,1,0.54Hz)
 ... Trigger number keeps growing steadly ...
 ```
 To check if the **event merger is receiving data from all boards with the correct synchronization**:
@@ -220,7 +220,7 @@ Board 20 has id 27 and SN 182
 ... Number of written events keeps growing steadily ...
 ```
 
-Any problem in the DAQ will immediately show up in the **event merger log file**. In this case the run should be stopped and the clean-up procedure should be applied before starting a new run.
+Any problem in the DAQ will immediately show up in the **event merger log file**. As most of the times problems with the merger process are related to problems with the ADC boards, the fastest recovery procedure is to reset all VME and NIM crates and do the clean-up procedure.
 
 An example of problems linked to the **trigger board loosing packets** looks like this:
 ```
