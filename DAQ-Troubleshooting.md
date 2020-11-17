@@ -15,6 +15,9 @@ Relevant files:
 <run>_b<n>_zsup.log    ADC board <n> zero suppression process. n=00-28
 ```
 
+### Problems with the Merger
+Any problem in the DAQ will immediately show up in the **event merger log file**. As most of the times problems with the merger process are related to problems with the ADC boards, the fastest recovery procedure is to stop the run and then [[reset all VME crates|Reset VME crates]], [[reset all NIM crates|Reset NIM Crates and Vetos]], and do the [[Clean-up Procedure]].
+
 ### RunControl stuck when changing setup
 In rare occasions (under investigation), the RunControl server gets stuck when executing the `change_setup` procedure. In this case the shifter must exit from the RunControl client with `CTRL-C`, identify the process associated to the RunControl server with the `ps` command, `kill -9` this process, and finally restart the RunControl server.
 
