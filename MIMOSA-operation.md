@@ -34,7 +34,7 @@ daqSoC_v3 -triggerSW yes -NumEventsToRead 0 -JtagInit default   (do it two times
 
 source START_pulse_script   (MIMOSA machinery start)
 
-daqSoC_v3 -triggerSW no -NumEventsToRead 1000 -JtagInit work -IPnumberUDPdaq 192.168.62.2   (NumEventsToRead is the number of events you want, IPnumberUDPdaq server address were data are sent)
+daqSoC_v3 -triggerSW no -NumEventsToRead 1000 -JtagInit work -IPnumberUDPmon 192.168.62.2   (NumEventsToRead is the number of events you want, IPnumberUDPdaq server address were data are sent)
 
 (The Power Supply current should rise to about 1250mA)
 
