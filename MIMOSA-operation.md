@@ -26,15 +26,15 @@ Pass: ask to MIMOSA staff or see it from the CR board
 
 source init_script  
 
-source PhaseAdjust_script
+source PhaseAdjust_script  (adjust the phase relation between clock and the port)
 
 source RESET_pulse_script  (chip reset, current read gives a lower absorption in current, about 850mA)
 
-daqSoC_v3 -triggerSW yes -NumEventsToRead 0 -JtagInit default
+daqSoC_v3 -triggerSW yes -NumEventsToRead 0 -JtagInit default   (do it two times)
 
-source START_pulse_script
+source START_pulse_script   (MIMOSA machinery start)
 
-daqSoC_v3 -triggerSW yes -NumEventsToRead 0 -JtagInit default
+daqSoC_v3 -triggerSW no -NumEventsToRead 1000 -JtagInit work -IPnumberUDPdaq 192.168.62.2   (NumEventsToRead is the number of events you want, IPnumberUDPdaq server address were data are sent)
 
 (The Power Supply current should rise to about 1250mA)
 
