@@ -2,7 +2,7 @@
 
 all Numbers are LNF numbers : from outside LNF : (+39)06 9403 xxxx 
 
-**from 5/11/2020: Run Coordinator [Gabriele Piperno] -  call via whatsapp or Telegram**
+**from 27/11/2020: Run Coordinator [Danilo Dominici] -  call via whatsapp **
 
 * Dafne Control Room : 2400
 * PADME Control Room : 2417
