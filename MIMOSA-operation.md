@@ -86,6 +86,18 @@ To send acquired data to the l0padme1 server:
 
 `daqSoC_v3 -triggerSW no -NumEventsToRead 1000000 -JtagInit work -IPnumberUDPmon 192.168.62.2`
 
+In this case, log on l0padme1 as daq and execute:
+
+```
+cd DAQ/mimosa/DAQ
+ls -l data                   (to check used run numbers)
+mkdir data/mrun_0000012      (use next free run number, please use 7 digits)
+nohup ./MimosaReceiver -r 12 -d data/mrun_0000012 -n 1000 -p 8005 >> MimosaReceiver.log 2>&1
+```
+This will start the MIMOSA DAQ writing files of 1000 events each.
+
+To stop MIMOSA DAQ:
+
 **Info:**
 
 In case of no beam the values should be equal to 23.
