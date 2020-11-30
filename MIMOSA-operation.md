@@ -74,16 +74,17 @@ source PhaseAdjust_script
 
 **How to start the acquisition:**
 
-With internal trigger:
+To test the MIMOSA with internal trigger:
 
-**daqSoC_v3 -triggerSW yes -NumEventsToRead 1000 -JtagInit work -DataSaveLocal yes**
+`daqSoC_v3 -triggerSW yes -NumEventsToRead 1000 -JtagInit work -DataSaveLocal yes`
 
-With external trigger, actually provided by the BTF signal in time with the particles in the apparatus:
+To use the BTF trigger writing data to the local DataOut folder:
 
-**daqSoC_v3 -triggerSW no -NumEventsToRead 1000 -JtagInit work -DataSaveLocal yes**
+`daqSoC_v3 -triggerSW no -NumEventsToRead 1000 -JtagInit work -DataSaveLocal yes`
 
-(Using the PADME trigger we could, in principle, acquire synchronized with the general PADME daq)
+To send acquired data to the l0padme1 server:
 
+`daqSoC_v3 -triggerSW no -NumEventsToRead 1000000 -JtagInit work -IPnumberUDPmon 192.168.62.2`
 
 **Info:**
 
