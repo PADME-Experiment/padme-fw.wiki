@@ -89,7 +89,7 @@ To send acquired data to the l0padme1 server:
 In this case, log on l0padme1 as daq and execute:
 
 ```
-cd DAQ/mimosa/DAQ
+> cd DAQ/mimosa/DAQ
 > ls -l data                   (to check used run numbers, assume last dir is mrun_0000011)
 > mkdir data/mrun_0000012      (use next free run number, please use 7 digits)
 > nohup ./MimosaReceiver -r 12 -d data/mrun_0000012 -n 1000 -p 8005 >> MimosaReceiver.log 2>&1 < /dev/zero &
@@ -98,7 +98,7 @@ This will start the MIMOSA DAQ writing files of 1000 events each in the newly cr
 
 To stop MIMOSA DAQ:
 ```
-> ps -fu daq | grep MimosaReceiver
+> ps -fu daq | grep MimosaReceiver | grep -v grep
 daq      157535 111404  0 Nov27 pts/1    00:04:07 ./MimosaReceiver -r 12 -d data/mrun_0000012 -n 1000 -p 8005
 > kill 157535
 ```
