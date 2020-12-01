@@ -13,7 +13,7 @@ daq      131317 172842  0 14:19 pts/3    00:00:00 /bin/bash ./RecoMonitor.sh
  - if it is not running, restart it:
 ```
 cd RecoMonitor
-./RecoMonitor.sh
+nohup ./RecoMonitor.sh >> RecoMonitor.log 2>&1 </dev/zero &
 ```
 
 **Monitor plot updater**
