@@ -21,15 +21,15 @@ nohup ./RecoMonitor.sh >> RecoMonitor.log 2>&1 </dev/zero &
 This script converts the output from the previous script into text files used by the PadmeMonitor system.
 
  - login as monitor@l0padme3
- - check if the monitor plot updater script RunRecoMonitor_2020.sh is running
+ - check if the monitor plot updater script RunRecoMonitor_2021.sh is running
 ```
-[monitor@l0padme3 ~]$ ps -fu monitor | grep RunRecoMonitor_2020 | grep -v grep
-monitor   41311 150118  0 Jul07 pts/7    00:01:01 /bin/bash ./RunRecoMonitor_2020.sh
+[monitor@l0padme3 ~]$ ps -fu monitor | grep RunRecoMonitor_2021 | grep -v grep
+monitor   41311 150118  0 Jul07 pts/7    00:01:01 /bin/bash ./RunRecoMonitor_2021.sh
 ```
  - if it is not running, restart it:
 ```
 cd monitor/RecoMonitor
-./RunRecoMonitor_2020.sh
+./RunRecoMonitor_2021.sh
 ```
 
  Control that PadmeReco and RecoMonitor are taking the last run data file from the windows
@@ -40,15 +40,15 @@ cd monitor/RecoMonitor
 This script updates the time-based trend plots shown by the PadmeMonitor system
 
  - login as monitor@l0padme3
- - check if the trend plot updater script RunRecoMonitor_2020.sh is running
+ - check if the trend plot updater script run_t_2021.sh is running
 ```
-[monitor@l0padme3 ~]$ ps -fu monitor | grep run_t_2020 | grep -v grep
-monitor  190547  99003  0 14:38 pts/1    00:00:00 /bin/bash ./run_t_2020.sh
+[monitor@l0padme3 ~]$ ps -fu monitor | grep run_t_2021 | grep -v grep
+monitor  190547  99003  0 14:38 pts/1    00:00:00 /bin/bash ./run_t_2021.sh
 ```
  - if it is not running, restart it:
 ```
 cd DigiDaq/Trends
-./run_t_2020.sh
+./run_t_2021.sh
 ```
 
 **N.B. The three scripts should run in three different windows so that the shifter can verify which files are being processed: the file names should correspond to the name of the on-going run.**
