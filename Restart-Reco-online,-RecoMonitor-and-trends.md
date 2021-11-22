@@ -32,8 +32,8 @@ cd monitor/RecoMonitor
 nohup ./RunRecoMonitor_2021.sh >> RunRecoMonitor_2021.log 2>&1 </dev/zero &
 ```
 
- Control that PadmeReco and RecoMonitor are taking the last run data file from the windows
- Be sure that the monitoring windows refresh the plots regularly and that they are consistent
+ Control that PadmeReco and RecoMonitor are taking the last run data file from the windows.
+ Make sure that the monitoring windows refresh the plots regularly and that they are consistent.
 
 **Trend plot updater**
 
