@@ -29,7 +29,7 @@ monitor   41311 150118  0 Jul07 pts/7    00:01:01 /bin/bash ./RunRecoMonitor_202
  - if it is not running, restart it:
 ```
 cd monitor/RecoMonitor
-./RunRecoMonitor_2021.sh
+nohup ./RunRecoMonitor_2021.sh >> RunRecoMonitor_2021.log 2>&1 </dev/zero &
 ```
 
  Control that PadmeReco and RecoMonitor are taking the last run data file from the windows
