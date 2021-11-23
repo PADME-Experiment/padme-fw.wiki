@@ -6,7 +6,7 @@ The software to control the motors **NanoCan** is installed on a desktop running
 If you need to operate remotely, the new connection can be done via Microsoft Remote Desktop (Windows) or Remmina (Linux).
 A preliminary connection to the LNF VPN is required.
 
-The IP address of the PC is : 193.206.62.206. Please, ask for the credentials (User Name & Password).
+The IP address of the PC is : 192.168.62.206 . Please, ask for the credentials (User Name & Password).
 
 Open **NanoCan** (on the PC Desktop).   
 The sequence of steps to follows is:   
