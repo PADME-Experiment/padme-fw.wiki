@@ -21,6 +21,7 @@
 - [[Diamond Target GUIDE]]
 - [[Diamond and Mimosa step motors - how to]]
 - [[Target and Mimosa Position -  Target Monitoring]]
+- [[NEW -  New Target HV/LV setup and monitor with old DCS]]
 - [[Setup vetos]]
 - [[Restart Reco online, RecoMonitor and trends]]
 - [[Run list]]
