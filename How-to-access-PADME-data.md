@@ -1,3 +1,12 @@
+To access the PADME data you must be logged on a GRID UI node (User Interface). At LNF these are, e.g., atlasui, atlaswn180, padmeui...
+
+To access the data you must first create a VO-enabled proxy certificate based on you private certificate. The command to do this is:
+```
+voms-proxy-init --voms vo.padme.org
+```
+
+The system will ask for you PEM passphrase and will create a proxy certificate which is valid for 12 hours and can be used to access all PADME data, both at CNAF and at LNF.
+
 As explained in [[PADME on the Grid|Padme Grid]], all PADME data are initially stored into the INFN-CNAF tape library where they can be accessed using the [GFAL commands](https://dmc.web.cern.ch/projects/gfal-2/documentation) at the URI `srm://storm-fe-archive.cr.cnaf.infn.it:8444/srm/managerv2?SFN=/padmeTape`
 
 To, e.g., get a list of all runs acquired in 2019 the command to use is:
