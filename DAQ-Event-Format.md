@@ -14,6 +14,12 @@ Version 2 is a simple modification of Version 1 where the "Board Id" event field
 
 ![DAQ Event Format v2](http://www.lnf.infn.it/~leonardi/padme/img/DAQEventStructureV2.png)
 
+### Version 3 ###
+Version 3 added the Board Id and S/N to the file header and modified the event header to include zero suppression and autopass information.
+This format is in use since January 2018. All data collected during PADME Run1 and Run2 were written using this format.
+
+![DAQ Event Format v2](http://www.lnf.infn.it/~leonardi/padme/img/DAQEventStructureV3.png)
+
 ### Format Legenda ###
 
 **File Header**
@@ -22,6 +28,8 @@ Version 2 is a simple modification of Version 1 where the "Board Id" event field
 - Format Version: progressive number which identifies the version of the data structure in the file
 - File Index: progressive index of the file within the run (start at 0, max 65535)
 - Run Number: progressive index of run (unsigned int)
+- Board Id: PADME board identifier (0:255)
+- Board S/N: serial number of ADC board
 - Start of File Time Tag: time in seconds from the epoch when the file was opened
 
 **File Tail**
@@ -38,8 +46,9 @@ Version 2 is a simple modification of Version 1 where the "Board Id" event field
 - Event Size: total size of current event data structure in words of 4 bytes each
 - Board Id: PADME board identifier (0:255)
 - LVDS Pattern: bit pattern latched on the V1742 LVDS I/O when trigger arrives
-- Status: event status (4 bits: b0:[Event has data 0:no|1:yes], b1:[DRS4corr 0:off|1:on], b2:[0Supp 0:off|1:on], b3:reserved)
+- 0Supp Algorithm: numeric code assigned to zero suppression algorithm used
 - Group Mask: 4 bit mask with map of active groups
+- Status: event status (10 bits: b0:[Event has data 0:no|1:yes], b1:[DRS4corr 0:off|1:on], b2:[0Supp 0:off|1:on], b3:reserved, b4:[Autopass 0:off|1:on], b5-9: reserved)
 - Event Counter: progressive number of event (number of triggers) within the run
 - Event Time Tag: time of event since last reset (counter incremented at each sampling clock hit)
 - Active Channel Mask: 32 bit mask with map of active channels
