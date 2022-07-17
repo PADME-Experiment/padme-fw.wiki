@@ -1,17 +1,17 @@
 A new DCS monitor is now active to watch with timelines the details of the behaviour of most of the detectors in PADME.
 
-The page actually is hosted on http://l0padme1:18888/#menu_experiments_submenu_padme_hv;theme=slate.
+The page actually is hosted on http://l0padme1.lnf.infn.it:18888/#menu_experiments_submenu_padme_hv;theme=slate.
 
-The old DCS main page http://l0padme3:90090/dcs is still active and displays the relevant beam and DAQ info in realtime, and may show you
+The old DCS main page http://l0padme3.lnf.infn.it:90090/dcs is still active and displays the relevant beam and DAQ info in realtime, and may show you
 the ECAL and SAC temperatures,  Beam info and Mimosa timeplots (and some other less frequently used plots and infos) which are NOT under the control of the new DCS system or have a better visual way to be shown.
 
 I advise to open for each shift  the following pages to control ALL informations  :
-1. the experiment monitor page  http://l0padme3:90090/monitor
-2. the OLD DCS monitor page     http://l0padme3:90090/dcs
-3. the new DCS  monitor page    http://l0padme1:18888/#menu_experiments_submenu_padme_hv;theme=slate.
+1. the experiment monitor page  http://l0padme3.lnf.infn.it:9090/monitor
+2. the OLD DCS monitor page     http://l0padme3.lnf.infn.it:90090/dcs
+3. the new DCS  monitor page    http://l0padme1.lnf.infn.it:18888/#menu_experiments_submenu_padme_hv;theme=slate.
 
 
-The new DCS control page (Damage Control System) is instead hosted at https://l0padme1:8888/. For operating instructions look also at the 
+The new DCS control page (Damage Control System) is instead hosted at https://l0padme1.lnf.infn.it:8888/. For operating instructions look also at the 
 "Reset NIM crates" instructions and/or at the tutorial by Venelin at https://agenda.infn.it/event/24057/
 
 For remote shifters we have also a webcam pointed in Padme Control Room on a scope showing in reaal time the 2 trigger signals coming
