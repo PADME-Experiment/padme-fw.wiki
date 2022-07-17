@@ -2,12 +2,12 @@ A new DCS monitor is now active to watch with timelines the details of the behav
 
 The page actually is hosted on http://l0padme1.lnf.infn.it:18888/#menu_experiments_submenu_padme_hv;theme=slate.
 
-The old DCS main page http://l0padme3.lnf.infn.it:90090/dcs is still active and displays the relevant beam and DAQ info in realtime, and may show you
+The old DCS main page [http://l0padme3.lnf.infn.it:9090/dcs](http://l0padme3.lnf.infn.it:9090/dcs) is still active and displays the relevant beam and DAQ info in realtime, and may show you
 the ECAL and SAC temperatures,  Beam info and Mimosa timeplots (and some other less frequently used plots and infos) which are NOT under the control of the new DCS system or have a better visual way to be shown.
 
 I advise to open for each shift  the following pages to control ALL informations  :
 1. the experiment monitor page  http://l0padme3.lnf.infn.it:9090/monitor
-2. the OLD DCS monitor page     http://l0padme3.lnf.infn.it:90090/dcs
+2. the OLD DCS monitor page     http://l0padme3.lnf.infn.it:9090/dcs
 3. the new DCS  monitor page    http://l0padme1.lnf.infn.it:18888/#menu_experiments_submenu_padme_hv;theme=slate.
 
 
