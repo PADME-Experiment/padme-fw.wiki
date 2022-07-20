@@ -23,13 +23,13 @@ This script converts the output from the previous script into text files used by
  - login as monitor@l0padme3
  - check if the monitor plot updater script RunRecoMonitor_2021.sh is running
 ```
-[monitor@l0padme3 ~]$ ps -fu monitor | grep RunRecoMonitor_2021 | grep -v grep
-monitor   41311 150118  0 Jul07 pts/7    00:01:01 /bin/bash ./RunRecoMonitor_2021.sh
+[monitor@l0padme3 ~]$ ps -fu monitor | grep RunRecoMonitor.sh | grep -v grep
+monitor   41311 150118  0 Jul07 pts/7    00:01:01 /bin/bash ./RunRecoMonitor.sh
 ```
  - if it is not running, restart it:
 ```
 cd monitor/RecoMonitor
-nohup ./RunRecoMonitor_2021.sh >> RunRecoMonitor_2021.log 2>&1 </dev/zero &
+nohup ./RunRecoMonitor.sh >> RunRecoMonitor.log 2>&1 </dev/zero &
 ```
 
  Control that PadmeReco and RecoMonitor are taking the last run data file from the windows.
