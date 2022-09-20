@@ -18,7 +18,7 @@
 - [[Check ECAL/SAC HV]]
 - [[Switch ON/OFF ECAL]]
 - [[Switch ON/OFF SAC]]
-- [[Diamond Target GUIDE]]
+- [[Diamond Target GUIDE]] (obsolete)
 - [[Diamond and Mimosa step motors - how to]]
 - [[Target and Mimosa Position -  Target Monitoring]]
 - [[NEW -  New Target HV/LV setup and monitor with old DCS]]
