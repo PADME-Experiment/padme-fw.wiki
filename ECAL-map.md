@@ -18,7 +18,7 @@ In sheet no. 2 there is the list of SUs, divided in left part and right part. Al
 
 You can find a two .txt maps in the links here listed. The first contains the information for HV equalized to 15 pC/MeV:
 
-https://1drv.ms/t/s!AgAlXtdcDGHzj-IQ4Zuo7pinAov8kg
+https://1drv.ms/t/s!AgAlXtdcDGHzkdheZwbqBTL8IRlPUA?e=etdeJT
 
 while in the second HVs are equalized to 20 pC/MeV:
 
