@@ -21,9 +21,9 @@
 - [[Diamond Target GUIDE]] (obsolete)
 - [[Diamond and Mimosa step motors - how to]]
 - [[Target and Mimosa Position -  Target Monitoring]]
-- [[NEW -  New Target HV/LV setup and monitor with old DCS]] 
-- [[NEW - New Lumi CALO setup and monitor with old DCS]]
-- [[NEW - New Sofia DCS start and stop infos]]
+- [[ **NEW** -  New Target HV/LV setup and monitor with old DCS]] 
+- [[ **NEW **- New Lumi CALO setup and monitor with old DCS]]
+- [[ **NEW** - New Sofia DCS start and stop infos]]
 - [[Setup vetos]]
 - [[Restart Reco online, RecoMonitor and trends]]
 - [[Run list]]
