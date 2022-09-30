@@ -13,6 +13,6 @@ offvolt_target_hv    -->  sets OFF the target HV
 
 onvolt_target_lv     --> sets ON at the standard LV set on the CAEN crate for the target
 
-The standard Current for 5 V operational voltage should be ~ 0.14/0.15  uA
+The standard Current for 5 V operational voltage should be ~ 0.14/0.15 A
 
 offvolt_target_lv    -->  sets OFF the target LV
