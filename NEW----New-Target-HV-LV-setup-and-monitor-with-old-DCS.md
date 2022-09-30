@@ -5,13 +5,13 @@ There is **NO NEED** to connect directly to the CAEN HV supply !
 
 To set ON/OFF the target you have to log onto dcs@l0padme1 and type the following (self-explanatory) commands :
  
-onvolt_target_hv     -->  sets ON at the standard HV set on the CAEN crate for the target 
+onvolt_target_hv     -->  sets ON at the standard HV set on the CAEN channel (slot 14/channel 4) for the target 
 
 The standard Current for 250 V operational voltage should be ~ 2.8/3.2 uA
 
 offvolt_target_hv    -->  sets OFF the target HV
 
-onvolt_target_lv     --> sets ON at the standard LV set on the CAEN crate for the target
+onvolt_target_lv     --> sets ON at the standard LV set on the CAEN channel (slot 15/channel 1) for the target
 
 The standard Current for 5 V operational voltage should be ~ 0.14/0.15 A
 
