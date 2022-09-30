@@ -15,4 +15,7 @@ onvolt_target_lv     --> sets ON at the standard LV set on the CAEN channel (slo
 
 The standard Current for 5 V operational voltage should be ~ 0.14/0.15 A
 
+You can read the actual target voltage situation in the summary page of the old DCS.
+The data for the target voltages and currents are logged on the Padme DB via the new DCS.
+
 offvolt_target_lv    -->  sets OFF the target LV
