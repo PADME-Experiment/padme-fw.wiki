@@ -7,8 +7,12 @@ To set ON/OFF the target you have to log onto dcs@l0padme1 and type the followin
  
 onvolt_target_hv     -->  sets ON at the standard HV set on the CAEN crate for the target 
 
+The standard Current for 250 V operational voltage should be ~ 2.8/3.2 uA
+
 offvolt_target_hv    -->  sets OFF the target HV
 
 onvolt_target_lv     --> sets ON at the standard LV set on the CAEN crate for the target
+
+The standard Current for 5 V operational voltage should be ~ 0.14/0.15  uA
 
 offvolt_target_lv    -->  sets OFF the target LV
