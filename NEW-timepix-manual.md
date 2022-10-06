@@ -14,7 +14,7 @@ computer; download the file in the email and change $HOME/.vnc/passwd to point t
 downloaded file
 
 
----  or use remmina ----
+---  or use remmina - machine:  padmetpix.lnf.infn.it:1 via VNC
 
 ### 2.2. log on the machine
 
