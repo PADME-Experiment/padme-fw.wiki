@@ -35,6 +35,7 @@
 - [[How to restart the monitor]]
 - [[ECAL Temperature readout]]
 - [[Guide for remote shifters]]
+- [[Timepix operation manual]]
 
 ---------------------------------------
 ## OLD Items - not anymore in use
