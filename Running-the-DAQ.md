@@ -57,17 +57,17 @@ SEND (q or Q to Quit):
 
 ## Verifying and changing the setup
 
-Before starting a new run it is wise to verify which setup is currently loaded and change it if needed. For the time being, unless told otherwise by the Run Coordinator, the correct setup is **`full202007`** which will enable all ADC boards and acquire data from all PADME detectors. Before starting any run, please make sure that the setup is correct:
+Before starting a new run it is wise to verify which setup is currently loaded and change it if needed. For the time being, unless told otherwise by the Run Coordinator, the correct setup is **`full2022`** which will enable all ADC boards and acquire data from all PADME detectors. Before starting any run, please make sure that the setup is correct:
 ```
 SEND (q or Q to Quit): get_setup
 Sending get_setup
-full202007
+full2022
 ```
 If asked by the Run Coordinator, you can change the setup, e.g.
 ```
 SEND (q or Q to Quit): get_setup_list
 Sending get_setup_list
-['full202007', 'ecal_sac_cosmics', 'ecal_sac_cosmics_nozsup', 'target_sac_201907', 'test201907', 'test2020_nozsup']
+['full2022', 'ecal_sac_cosmics', 'ecal_sac_cosmics_nozsup', 'target_sac_201907', 'test201907', 'test2020_nozsup']
 SEND (q or Q to Quit): change_setup ecal_sac_cosmics
 Sending change_setup ecal_sac_cosmics
 ecal_sac_cosmics
@@ -76,10 +76,10 @@ The `change_setup` command is also used to reload a setup if any of its files di
 ```
 SEND (q or Q to Quit): get_setup
 Sending get_setup
-full202007
-SEND (q or Q to Quit): change_setup full202007
-Sending change_setup full202007
-full202007
+full2022
+SEND (q or Q to Quit): change_setup full2022
+Sending change_setup full2022
+full2022
 ```
 
 ## Initializing a new run
@@ -96,6 +96,8 @@ New run will have run number 30046
 Note: supported run types are  TEST, DAQ, CALIBRATION, COSMICS, RANDOM, OTHER. The system also supports the FAKE and TESTBEAM run types but these are only to be used by experts.
 
 N.B. Uppercase is mandatory.
+
+WARNING: in some (hopefully rare) cases the new_run commands gets stuck, i.e. no response is shown. This is due to a glitch on the database connection. To restore the normal functioning of the RunControl just kill the RunControl server, as explained in the **Exiting from the system** section below, and restart it, as explained in the **Starting the RunControl server** above. At this point start a new RunControl client and try again to initialize the run (N.B. Clean-up Procedure is not needed here).
 ```
 Shift crew: Emanuele
 Sending Emanuele
