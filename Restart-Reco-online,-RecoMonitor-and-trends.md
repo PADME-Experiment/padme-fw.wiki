@@ -40,15 +40,15 @@ nohup ./RunRecoMonitor.sh >> RunRecoMonitor.log 2>&1 </dev/zero &
 This script updates the time-based trend plots shown by the PadmeMonitor system
 
  - login as monitor@l0padme3
- - check if the trend plot updater script run_t_2021.sh is running
+ - check if the trend plot updater script run_t_2022.sh is running
 ```
-[monitor@l0padme3 ~]$ ps -fu monitor | grep run_t_2021 | grep -v grep
-monitor  190547  99003  0 14:38 pts/1    00:00:00 /bin/bash ./run_t_2021.sh
+[monitor@l0padme3 ~]$ ps -fu monitor | grep run_t_2022 | grep -v grep
+monitor  190547  99003  0 14:38 pts/1    00:00:00 /bin/bash ./run_t_2022.sh
 ```
  - if it is not running, restart it:
 ```
 cd DigiDaq/Trends
-./run_t_2021.sh
+nohup ./run_t_2022.sh > /dev_null &
 ```
 
 **N.B. The three scripts should run in three different windows so that the shifter can verify which files are being processed: the file names should correspond to the name of the on-going run.**
