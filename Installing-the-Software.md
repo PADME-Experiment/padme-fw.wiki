@@ -19,7 +19,7 @@ Inside the `.ssh` directory in your home directory you will find two files: `id_
 
 After the registration is completed, you can get a local copy of the PADME software framework with the command:
 ```
-git clone ssh://git@github.com/PADME-Experiment/padme-fw.git <localdir>
+git clone ssh://git@github.com/PADME-Experiment/padme-fw <localdir>
 ```
 
 A lot of useful information about git can be found in the [NA62 Git HowTo Guide](https://na62-sw.web.cern.ch/sites/na62-sw.web.cern.ch/files/doxygen/githowto.html), which explains most standard use cases and procedures also adopted by the PADME collaboration.
