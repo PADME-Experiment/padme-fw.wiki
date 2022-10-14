@@ -22,8 +22,6 @@ After the registration is completed, you can get a local copy of the PADME softw
 git clone ssh://git@github.com/PADME-Experiment/padme-fw <localdir>
 ```
 
-A lot of useful information about git can be found in the [NA62 Git HowTo Guide](https://na62-sw.web.cern.ch/sites/na62-sw.web.cern.ch/files/doxygen/githowto.html), which explains most standard use cases and procedures also adopted by the PADME collaboration.
-
 In general, you will want to use the `develop` branch of the framework, which contains a somewhat verified and up-to-date version of the software. The `master` branch is used for production specific tasks and is usually quite old, while other branches are used for incomplete development tasks and should not be used unless you know what you are doing.
 
 To use the `develop` branch do
@@ -32,7 +30,7 @@ cd padme-fw
 git checkout develop
 ```
 
-As stated in the [HowTo Guide](https://na62-sw.web.cern.ch/sites/na62-sw.web.cern.ch/files/doxygen/githowto.html), before doing any modification to the code, make sure to create a new branch based on `develop` and switch to it. As an example:
+Before doing any modification to the code, make sure to create a new branch based on `develop` and switch to it. As an example:
 ```
 git checkout develop
 git branch feature/mynewbranch
