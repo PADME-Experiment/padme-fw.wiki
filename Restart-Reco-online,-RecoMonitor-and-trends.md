@@ -48,7 +48,7 @@ monitor  190547  99003  0 14:38 pts/1    00:00:00 /bin/bash ./run_t_2022.sh
  - if it is not running, restart it:
 ```
 cd DigiDaq/Trends
-nohup ./run_t_2022.sh > /dev/null &
+nohup ./run_t_2022.sh >> run_t_2022.log 2>&1 </dev/zero &
 ```
 
 **N.B. The three scripts should run in three different windows so that the shifter can verify which files are being processed: the file names should correspond to the name of the on-going run.**
