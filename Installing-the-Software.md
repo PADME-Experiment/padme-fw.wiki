@@ -1,4 +1,4 @@
-If you only want to download and use the PADME software, you can obtain the lastest release from the [main repository](https://github.com/PADME-Experiment/padme-fw) hosted on [GitHub](https://github.com/).
+If you only want to download and use (**but not commit updates to!**) the PADME software, you can obtain the lastest release from the [main repository](https://github.com/PADME-Experiment/padme-fw) hosted on [GitHub](https://github.com/).
 
 From any machine where git is installed give the following command:
 ```
