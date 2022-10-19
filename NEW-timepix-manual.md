@@ -37,9 +37,11 @@ cd advacam/atpx3/bin/
 
 ![image](https://user-images.githubusercontent.com/10233641/194356722-ad556a8e-8c5f-44cd-a65d-3b4325bb97ca.png)
 
+Leave this terminal open, and follow next instructions.
+
 ## 4. Start the application
 
-### 4.1. open terminal
+### 4.1. open a new terminal
 
 ### 4.2. change directory
 
