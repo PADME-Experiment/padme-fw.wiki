@@ -2,7 +2,7 @@
 
 A new certificate is usually stored in a **PKCS 12 (.p12)** file.
 
-If you obtained your certificate through a web-based procedure, it may be stored inside the browser you used for the operation and must be therefore be exported to a PKCS 12 (.p12) file. As an example, from Firefox you must do:
+If you obtained your certificate through a web-based procedure, it may be stored inside the browser you used for the operation and must be therefore be exported to a PKCS 12 (.p12) file. Please note that the easiest way to install the certificate is to download it from the browser inside the machine you plan to use it. As an example, from Firefox you must do:
 
 Preferences → Privacy & Security → View Certificates → Your Certificates → (Select your personal certificate) → Backup
 
