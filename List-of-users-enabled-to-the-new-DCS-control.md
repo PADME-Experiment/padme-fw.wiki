@@ -7,6 +7,7 @@
 * Andre		- Andre Sterenberg Frankenthal -		andre.123
 * barbara	- Barbara Sciascia -			barbara.123
 * danilo	- Danilo Domenici -				danilo.123
+* elisa         - Elisa Di Meco
 * federicag	- Federica Giacchino -			federicag.123
 * federico	- Federico Pinna -				federico.123
 * gabrielec	- Gabriele Chiodini	-		gabrielec.123
@@ -14,6 +15,7 @@
 * giuseppe	- Giuseppe Finocchiaro	-		giuseppe.123
 * isabella	- Isabella Oceano	-			isabella.123
 * ivano		- Ivano Sarra		-		ivano.123
+* marco         - Marco Mancini
 * mauro		- Mauro Raggi		-		mauro.123
 * paola		- Paola Gianotti	-			paola.123
 * paolo		- Paolo Valente		-		paolo.123
