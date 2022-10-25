@@ -6,6 +6,7 @@
 
 * Andre		- Andre Sterenberg Frankenthal -		andre.123
 * barbara	- Barbara Sciascia -			barbara.123
+* beth          - Beth Long
 * danilo	- Danilo Domenici -				danilo.123
 * elisa         - Elisa Di Meco
 * federicag	- Federica Giacchino -			federicag.123
