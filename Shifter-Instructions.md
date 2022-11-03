@@ -26,7 +26,6 @@
 - [[Run list]]
 - [[Set up to its standard value  one single HV channel]]
 - [[NEW Timepix manual]]
-- [[Timepix hard reset]]
 - [[MIMOSA operation]]
 - [[How to restart the DAQ status monitor in DCS summary page]]
 - [[How to restart the monitor]]
@@ -44,3 +43,5 @@
 - [[DCS alarm on shifter console]]
 - [[Diamond Target GUIDE]] (obsolete)
 - [[Data acquisition of Timepix3]]
+- [[Timepix hard reset]]
+
