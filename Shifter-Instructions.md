@@ -25,14 +25,14 @@
 - [[Restart Reco online, RecoMonitor and trends]]
 - [[Run list]]
 - [[Set up to its standard value  one single HV channel]]
-- [[Data acquisition of Timepix3]]
+- [[NEW Timepix manual]]
 - [[Timepix hard reset]]
 - [[MIMOSA operation]]
 - [[How to restart the DAQ status monitor in DCS summary page]]
 - [[How to restart the monitor]]
 - [[ECAL Temperature readout]]
 - [[Guide for remote shifters]]
-- [[NEW Timepix manual]]
+
 
 ---------------------------------------
 ## OLD Items - not anymore in use
@@ -43,3 +43,4 @@
 - [[HV automatically set for all the ECAL channels (old)]]
 - [[DCS alarm on shifter console]]
 - [[Diamond Target GUIDE]] (obsolete)
+- [[Data acquisition of Timepix3]]
