@@ -83,6 +83,7 @@ full2022
 ```
 
 ## Initializing a new run
+Before initializing a new run it is good practice to verify if the DAQ system is clean and the ADC boards are accessible. The procedure for this is described in the **Verifying DAQ and ADC boards status** section below.
 ```
 SEND (q or Q to Quit): new_run
 Sending new_run
@@ -97,7 +98,7 @@ Note: supported run types are  TEST, DAQ, CALIBRATION, COSMICS, RANDOM, OTHER. T
 
 N.B. Uppercase is mandatory.
 
-WARNING: in some (hopefully rare) cases the new_run commands gets stuck, i.e. no response is shown. This is due to a glitch on the database connection. To restore the normal functioning of the RunControl just kill the RunControl server, as explained in the **Exiting from the system** section below, and restart it, as explained in the **Starting the RunControl server** above. At this point start a new RunControl client and try again to initialize the run (N.B. Clean-up Procedure is not needed here).
+WARNING: in some (hopefully rare) cases the new_run commands gets stuck, i.e. no response is shown. This is due to a glitch on the database connection. To restore the normal functioning of the RunControl just kill the RunControl server, as explained in the **Exiting from the system** section below, and restart it, as explained in the **Starting the RunControl server** section above. At this point start a new RunControl client and try again to initialize the run (N.B. Clean-up Procedure is not needed here).
 ```
 Shift crew: Emanuele
 Sending Emanuele
@@ -235,3 +236,61 @@ An example of problems linked to the **trigger board loosing packets** looks lik
 ... problem messages keep repeating over and over ...
 ```
 N.B. in some occasions, a single trigger event is not reported to the DAQ system by the Trigger Board. In this case the system will report the standard error messages but will be able to automatically recover from the problem: only stop the run if you see the error messages repeating over and over.
+
+## Verifying DAQ and ADC boards status
+Before starting a new run, it is good practice to verify the overall status of the DAQ system and of the ADC boards. This is particularly important after a run was stopped because of a DAQ problem.
+
+The script to be used for this are:
+* **CleanupCheck** to check the status of the DAQ system
+* **ADCBoardCheck** to check if all ADC boards are correctly accessible and ready for DAQ
+
+Both script must be run on the **l0padme1** node as user **daq** from the **DAQ** directory (i.e. from the same place where you run the RunControl). The expected output when the system is in the correct state are:
+```
+[daq@l0padme1 DAQ]$ ./CleanupCheck
+
+=== Checking Merger/Level1 node l1padme3 ===
+Node l1padme3 cleanup status OK
+
+=== Checking Merger/Level1 node l1padme4 ===
+Node l1padme4 cleanup status OK
+
+=== Checking DAQ/ZSUP node l0padme4 ===
+Node l0padme4 cleanup status OK
+
+=== Checking DAQ/ZSUP node l0padme5 ===
+Node l0padme5 cleanup status OK
+
+=== Checking Trigger node l0padme1 ===
+Node l0padme1 cleanup status OK
+
+CleanupCheck OK - All DAQ nodes are in a clean state: you can restart the run
+
+[daq@l0padme1 DAQ]$ ./ADCBoardCheck
+Board 0 READY
+Board 1 READY
+Board 2 READY
+Board 3 READY
+Board 4 READY
+Board 5 READY
+Board 6 READY
+Board 7 READY
+Board 8 READY
+Board 9 READY
+Board 10 READY
+Board 11 READY
+Board 13 READY
+Board 14 READY
+Board 15 READY
+Board 16 READY
+Board 17 READY
+Board 18 READY
+Board 19 READY
+Board 20 READY
+Board 21 READY
+Board 22 READY
+Board 23 READY
+Board 24 READY
+Board 25 READY
+Board 28 READY
+```
+Should any problem be found, this is reported by the scripts together with the instructions to solve them. **N.B.** no corrective action is taken by the scripts themselves to avoid any possible interference with an ongoing run.
