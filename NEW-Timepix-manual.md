@@ -1,3 +1,6 @@
+A new "Timepix TV system" is now available at :
+http://padmetpix.lnf.infn.it:8080/
+
 There is a comprehensive presentation on the new mode of Timepix operation available online at :
 https://agenda.infn.it/event/32952/contributions/183689/attachments/98640/136575/pres_8.pdf
 
