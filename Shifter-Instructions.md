@@ -43,5 +43,5 @@
 - [[Diamond Target GUIDE]] (obsolete)
 - [[Data acquisition of Timepix3]]
 - [[Timepix hard reset]]
-- [[NEW Timepix manual]]
+- [[Timepix manual]]
 
