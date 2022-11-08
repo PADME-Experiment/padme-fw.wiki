@@ -25,7 +25,7 @@
 - [[Restart Reco online, RecoMonitor and trends]]
 - [[Run list]]
 - [[Set up to its standard value  one single HV channel]]
-- [[NEW Timepix manual]]
+
 - [[MIMOSA operation]]
 - [[How to restart the DAQ status monitor in DCS summary page]]
 - [[How to restart the monitor]]
@@ -44,4 +44,5 @@
 - [[Diamond Target GUIDE]] (obsolete)
 - [[Data acquisition of Timepix3]]
 - [[Timepix hard reset]]
+- [[NEW Timepix manual]]
 
