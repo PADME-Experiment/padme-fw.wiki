@@ -21,6 +21,7 @@
 - [[ NEW -  New Target HV/LV setup and monitor with old DCS ]] 
 - [[ NEW - New Lumi CALO setup and monitor with old DCS ]]
 - [[ NEW - New Sofia DCS start and stop infos ]]
+- [[NEW Timepix manual]]
 - [[Setup vetos]]
 - [[Restart Reco online, RecoMonitor and trends]]
 - [[Run list]]
