@@ -25,7 +25,6 @@
 - [[Restart Reco online, RecoMonitor and trends]]
 - [[Run list]]
 - [[Set up to its standard value  one single HV channel]]
-
 - [[MIMOSA operation]]
 - [[How to restart the DAQ status monitor in DCS summary page]]
 - [[How to restart the monitor]]
