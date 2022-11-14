@@ -3,12 +3,12 @@ The PadmeMonitor monitoring system is composed of several agents which must run 
 
 Below is the list of all required agents with the commands to check if they are correctly running and to restart it.
 
-## node.js
-**node.js** is the central server which receives the data from all the other agents and serves them as web pages.
+## PadmeMonitor
+**PadmeMonitor** is the central server which receives the data from all the other agents and serves them as web pages. It is based on the node.js package and the Plotly.js libraries.
 
-It is accessible at URL http://l0padme3:9090 from any node within the LNF LAN and VPN.
+The **PadmeMonitor** web service is accessible at URL http://l0padme3:9090 from any node within the LNF LAN/VPN.
 
-The service runs under the `monitor` account on `l0padme3`.
+The **PadmeMonitor** service runs under the `monitor` account on `l0padme3`.
 
 To check if the process is running:
 ```
@@ -20,7 +20,6 @@ To restart it:
 > cd /home/monitor/PadmeMonitor
 > nohup node padmemonitor.js >> padmemonitor.log 2>&1 </dev/zero &
 ```
-
 ## RecoMonitor
 **RecoMonitor** uses the standard PadmeReco program to create several data quality histograms.
 
@@ -36,4 +35,20 @@ To restart it:
 > cd /home/daq/RecoMonitor
 > nohup ./RecoMonitor.sh >> RecoMonitor.log 2>&1 </dev/zero &
 ```
+## Trends
+**Trends** uses the reconstructed files produced by RecoMonitor to create trend plots.
 
+The service runs under the `monitor` account on `l0padme3`.
+
+To check if the process is running:
+```
+> ps -fu monitor | grep run_t_2022 | grep -v grep
+monitor   13833   8045  0 10:26 pts/2    00:00:01 /bin/bash ./run_t_2022.sh
+```
+To restart it:
+```
+> cd /home/monitor/DigiDaq/Trends
+> nohup ./run_t_2022.sh >> run_t_2022.log 2>&1 </dev/zero &
+```
+## OnlineRecoMonitor
+**OnlineRecoMonitor** converts the root histogram files produced by RecoMonitor and Trends to the format used by PadmeMonitor
