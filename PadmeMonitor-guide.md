@@ -95,3 +95,19 @@ To restart it:
 > cd /home/monitor/DAQStatusServer
 > nohup ./DAQStatusServer_wd.sh >> DAQStatusServer_wd.log 2>&1 </dev/zero &
 ```
+## ServerMonitor
+**ServerMonitor** checks the temperature status of the on-line DAQ servers.
+
+The service runs under the `monitor` account on `l0padme3`.
+
+To check if the process is running:
+```
+> ps -fu monitor | grep ServerMonitor_wd.sh | grep -v grep
+monitor   11058   8045  0 10:14 pts/2    00:00:01 /bin/bash ./ServerMonitor_wd.sh
+```
+To restart it:
+```
+> cd /home/monitor/ ServerMonitor
+> nohup ./ServerMonitor_wd.sh >> ServerMonitor_wd.log 2>&1 </dev/zero &
+```
+
