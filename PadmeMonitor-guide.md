@@ -65,3 +65,18 @@ To restart it:
 > cd /home/monitor/OnlineMonitor
 > nohup ./OnlineRecoMonitor_wd.sh >>OnlineRecoMonitor_wd.log 2>&1 </dev/zero &
 ```
+## OnlineMonitor
+**OnlineMonitor** is the main producer of data quality plots. It runs in real time analyzing the rawdata files while they are written and writing its output directly in the format used by PadmeMonitor.
+
+The service runs under the `monitor` account on `l0padme3`.
+
+To check if the process is running:
+```
+[monitor@l0padme3 PadmeMonitor]$ ps -fu monitor | grep OnlineMonitor_wd.sh | grep -v grep
+monitor    8726   8045  0 10:01 pts/2    00:00:02 /bin/bash ./OnlineMonitor_wd.sh
+```
+To restart it:
+```
+> cd /home/monitor/OnlineMonitor
+> nohup ./OnlineMonitor_wd.sh >>OnlineMonitor_wd.log 2>&1 </dev/zero &
+```
