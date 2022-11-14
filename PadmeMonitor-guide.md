@@ -80,3 +80,18 @@ To restart it:
 > cd /home/monitor/OnlineMonitor
 > nohup ./OnlineMonitor_wd.sh >>OnlineMonitor_wd.log 2>&1 </dev/zero &
 ```
+## DAQStatusServer
+**DAQStatusServer** reports the current status of the DAQ system, including information on the run configuration, the acquired events, the trigger rates, and so on. It also issues warnings and alarms if problems are present.
+
+The service runs under the `monitor` account on `l0padme3`.
+
+To check if the process is running:
+```
+ps -fu monitor | grep DAQStatusServer_wd.sh | grep -v grep
+monitor    8390   8045  0 09:59 pts/2    00:00:01 /bin/bash ./DAQStatusServer_wd.sh
+```
+To restart it:
+```
+> cd /home/monitor/DAQStatusServer
+> nohup ./DAQStatusServer_wd.sh >> DAQStatusServer_wd.log 2>&1 </dev/zero &
+```
