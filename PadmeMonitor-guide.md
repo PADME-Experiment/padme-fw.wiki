@@ -1,7 +1,7 @@
 # Shifter's guide to PadmeMonitor
-The PadmeMonitor monitoring system is composed of several agents which must run on the `l0padme3` server.
+The PadmeMonitor monitoring system is composed of several agents which must run on the `l0padme3` server. Most servers are controlled by simple "watch-dog" scripts which check for the existance of the needed processes and restart them in case of problems, so the need for intervention from the shifter should be minimal.
 
-Below is the list of all required agents with the commands to check if they are correctly running and to restart it.
+In case of mulfunctions (plots empty or not being updated) the shifter should check for the existance of the needed processes and restart them. Also, all the processes must be restarted by hand in case of a general shutdown of the DAQ system. Below is the list of all required agents with the commands to check if they are correctly running and to restart them in case of crashes.
 
 ## PadmeMonitor
 **PadmeMonitor** is the central server which receives the data from all the other agents and serves them as web pages. It is based on the node.js package and the Plotly.js libraries.
