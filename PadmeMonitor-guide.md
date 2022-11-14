@@ -74,7 +74,7 @@ The service runs under the `monitor` account on `l0padme3`.
 
 To check if the process is running:
 ```
-[monitor@l0padme3 PadmeMonitor]$ ps -fu monitor | grep OnlineMonitor_wd.sh | grep -v grep
+> ps -fu monitor | grep OnlineMonitor_wd.sh | grep -v grep
 monitor    8726   8045  0 10:01 pts/2    00:00:02 /bin/bash ./OnlineMonitor_wd.sh
 ```
 To restart it:
