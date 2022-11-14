@@ -107,7 +107,7 @@ monitor   11058   8045  0 10:14 pts/2    00:00:01 /bin/bash ./ServerMonitor_wd.s
 ```
 To restart it:
 ```
-> cd /home/monitor/ ServerMonitor
+> cd /home/monitor/ServerMonitor
 > nohup ./ServerMonitor_wd.sh >> ServerMonitor_wd.log 2>&1 </dev/zero &
 ```
 
