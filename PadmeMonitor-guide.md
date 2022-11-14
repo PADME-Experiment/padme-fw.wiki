@@ -1,7 +1,9 @@
 # Shifter's guide to PadmeMonitor
-The PadmeMonitor monitoring system is composed of several agents which must run on the `l0padme3` server. Most servers are controlled by simple "watch-dog" scripts which check for the existance of the needed processes and restart them in case of problems, so the need for intervention from the shifter should be minimal.
+The PadmeMonitor monitoring system is composed of several agents running on the `l0padme3` server. Most agents are controlled by simple "watch-dog" scripts which check for the existance of the needed processes and restart them in case of problems. The need for intervention from the shifter should be minimal.
 
-In case of mulfunctions (plots empty or not being updated) the shifter should check for the existance of the needed processes and restart them. Also, all the processes must be restarted by hand in case of a general shutdown of the DAQ system. Below is the list of all required agents with the commands to check if they are correctly running and to restart them in case of crashes.
+In case of mulfunctions (some/all plots are empty or not being updated) the shifter should check for the existance of the related processes and restart them if needed. Also, all the processes must be restarted by hand in case of a general shutdown of the DAQ system.
+
+Below is the list of all required agents with the commands to check if they are correctly running and to restart them in case of crashes.
 
 ## PadmeMonitor
 **PadmeMonitor** is the central server which receives the data from all the other agents and serves them as web pages. It is based on the node.js package and the Plotly.js libraries.
@@ -42,7 +44,7 @@ The service runs under the `monitor` account on `l0padme3`.
 
 To check if the process is running:
 ```
-> ps -fu monitor | grep run_t_2022 | grep -v grep
+> ps -fu monitor | grep run_t_2022.sh | grep -v grep
 monitor   13833   8045  0 10:26 pts/2    00:00:01 /bin/bash ./run_t_2022.sh
 ```
 To restart it:
@@ -87,7 +89,7 @@ The service runs under the `monitor` account on `l0padme3`.
 
 To check if the process is running:
 ```
-ps -fu monitor | grep DAQStatusServer_wd.sh | grep -v grep
+> ps -fu monitor | grep DAQStatusServer_wd.sh | grep -v grep
 monitor    8390   8045  0 09:59 pts/2    00:00:01 /bin/bash ./DAQStatusServer_wd.sh
 ```
 To restart it:
