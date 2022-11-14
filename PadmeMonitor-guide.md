@@ -51,4 +51,17 @@ To restart it:
 > nohup ./run_t_2022.sh >> run_t_2022.log 2>&1 </dev/zero &
 ```
 ## OnlineRecoMonitor
-**OnlineRecoMonitor** converts the root histogram files produced by RecoMonitor and Trends to the format used by PadmeMonitor
+**OnlineRecoMonitor** converts the root histogram files produced by RecoMonitor and Trends to the format used by PadmeMonitor.
+
+The service runs under the `monitor` account on `l0padme3`.
+
+To check if the process is running:
+```
+> ps -fu monitor | grep OnlineRecoMonitor_wd.sh | grep -v grep
+monitor    8764   8045  0 10:01 pts/2    00:00:02 /bin/bash ./OnlineRecoMonitor_wd.sh
+```
+To restart it:
+```
+> cd /home/monitor/OnlineMonitor
+> nohup ./OnlineRecoMonitor_wd.sh >>OnlineRecoMonitor_wd.log 2>&1 </dev/zero &
+```
