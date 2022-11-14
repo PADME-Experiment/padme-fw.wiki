@@ -21,14 +21,12 @@
 - [[ NEW -  New Target HV/LV setup and monitor with old DCS ]] 
 - [[ NEW - New Lumi CALO setup and monitor with old DCS ]]
 - [[ NEW - New Sofia DCS start and stop infos ]]
+- [[PadmeMonitor guide]]
 - [[NEW Timepix manual]]
 - [[Setup vetos]]
-- [[Restart Reco online, RecoMonitor and trends]]
 - [[Run list]]
 - [[Set up to its standard value  one single HV channel]]
 - [[MIMOSA operation]]
-- [[How to restart the DAQ status monitor in DCS summary page]]
-- [[How to restart the monitor]]
 - [[ECAL Temperature readout]]
 - [[Guide for remote shifters]]
 
@@ -45,4 +43,7 @@
 - [[Data acquisition of Timepix3]]
 - [[Timepix hard reset]]
 - [[Timepix manual]]
+- [[Restart Reco online, RecoMonitor and trends]]
+- [[How to restart the DAQ status monitor in DCS summary page]]
+- [[How to restart the monitor]]
 
