@@ -68,5 +68,8 @@ ERROR while reading header of file /home/daq/DAQ/local/streams/run_0000000_20181
 
 In this case, you need to remove all the files inside the DAQ/local/streams folder, in **every machine** (that means daq user for l1padme3, l1padme4, l0padme4, l0padme5).
 
+## Clean up check
+To check if the clean up procedure was correctly executed and the DAQ system is ready to be restarted the shifter can use the scripts described in the **Verifying DAQ and ADC boards status** section of [[Running the DAQ]].
+
 ## Notes
 When this procedure is completed you can restart the DAQ system as described in [[Running the DAQ]].
