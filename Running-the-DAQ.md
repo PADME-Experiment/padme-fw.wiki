@@ -83,7 +83,7 @@ full2022
 ```
 
 ## Initializing a new run
-Before initializing a new run it is good practice to verify if the DAQ system is clean and the ADC boards are accessible. The procedure for this is described in the **Verifying DAQ and ADC boards status** section below.
+Before initializing a new run it is good practice to verify if the DAQ system is clean and the ADC boards are accessible. The procedure for this is described in the **Verifying DAQ status** section below.
 ```
 SEND (q or Q to Quit): new_run
 Sending new_run
@@ -237,14 +237,15 @@ An example of problems linked to the **trigger board loosing packets** looks lik
 ```
 N.B. in some occasions, a single trigger event is not reported to the DAQ system by the Trigger Board. In this case the system will report the standard error messages but will be able to automatically recover from the problem: only stop the run if you see the error messages repeating over and over.
 
-## Verifying DAQ and ADC boards status
-Before starting a new run, it is good practice to verify the overall status of the DAQ system and of the ADC boards. This is particularly important after a run was stopped because of a DAQ problem.
+## Verifying DAQ status
+Before starting a new run, it is good practice to verify the overall status of the DAQ system, of the online VME/NIM crates and of the ADC boards. This is particularly important after a run was stopped because of a DAQ problem.
 
-The script to be used for this are:
-* **CleanupCheck** to check the status of the DAQ system
+The scripts to be used for this are:
+* **CleanupCheck** to check the software status of the DAQ system
+* **OnlineCrateCheck** to check if all VME and NIM crates are up
 * **ADCBoardCheck** to check if all ADC boards are correctly accessible and ready for DAQ
 
-Both script must be run on the **l0padme1** node as user **daq** from the **DAQ** directory (i.e. from the same place where you run the RunControl). The expected output when the system is in the correct state are:
+The three scripts must be run on the **l0padme1** node as user **daq** from the **DAQ** directory (i.e. from the same place where you run the RunControl). The expected output when the system is in the correct state are:
 ```
 [daq@l0padme1 DAQ]$ ./CleanupCheck
 
@@ -264,6 +265,12 @@ Node l0padme5 cleanup status OK
 Node l0padme1 cleanup status OK
 
 CleanupCheck OK - All DAQ nodes are in a clean state: you can restart the run
+
+[daq@l0padme1 DAQ]$ ./OnlineCrateCheck
+NIM Crate right READY
+NIM Crate left  READY
+VME Crate right READY
+VME Crate left  READY
 
 [daq@l0padme1 DAQ]$ ./ADCBoardCheck
 Board 0 READY
