@@ -300,4 +300,6 @@ Board 24 READY
 Board 25 READY
 Board 28 READY
 ```
-Should any problem be found, this is reported by the scripts together with the instructions to solve them. **N.B.** no corrective action is taken by the scripts themselves to avoid any possible interference with an ongoing run.
+Should any problem be found, this is reported by the scripts together with the instructions to solve them.
+
+**N.B.** no corrective action is taken by the scripts themselves to avoid any possible interference with an ongoing run.
