@@ -1,4 +1,8 @@
-To access the PADME data you must be logged on a GRID UI node (User Interface). At LNF these are, e.g., atlasui, atlaswn180, padmeui...
+To access the PADME data you must be logged on a GRID UI node (User Interface).
+
+On the LNF Tier2 site the available UIs are **atlasui, atlaswn170, atlaswn171, atlaswn180**, all of them using CentOS 7. If you need an account on these UIs you can send an email to emanuele.leonardi@roma1.infn.it to request it.
+
+The **padmeui** server is also available but it is reserved for production activities: please contact Emanuele if you need to use it.
 
 To access the data you must first create a VO-enabled proxy certificate based on you private certificate. The command to do this is:
 ```
