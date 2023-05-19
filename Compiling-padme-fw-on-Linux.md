@@ -50,4 +50,4 @@ After compiling PadmeRoot (see above), `cd` to the PadmeReco directory and use t
 cp -r config.template/ config/
 ```
 
-to copy the "config" and make all the changes you need without compromising the original develop. Then issue the `make` command.
+to copy the "config" and make all the changes you need without compromising the original develop configuration. Then issue the `make` command.
