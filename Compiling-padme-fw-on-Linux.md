@@ -44,4 +44,8 @@ bin/Linux-g++/PADMEMC
 ### Compiling PadmeReco
 PadmeReco is the program which reconstructs physics event starting either from rawdata events coming from the PADME DAQ or from mcdata events produced by PadmeMC.
 
-After compiling PadmeRoot (see above), just `cd` to the PadmeReco directory and issue the `make` command.
+After compiling PadmeRoot (see above), `cd` to the PadmeReco directory and use this command:
+
+cp -r config.template/ config/
+
+to copy the "config" and make all the changes you need without compromising the original develop. Then issue the `make` command.
