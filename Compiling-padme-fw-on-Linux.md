@@ -46,6 +46,8 @@ PadmeReco is the program which reconstructs physics event starting either from r
 
 After compiling PadmeRoot (see above), `cd` to the PadmeReco directory and use this command:
 
+```
 cp -r config.template/ config/
+```
 
 to copy the "config" and make all the changes you need without compromising the original develop. Then issue the `make` command.
