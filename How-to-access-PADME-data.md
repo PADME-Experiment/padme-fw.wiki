@@ -11,7 +11,7 @@ voms-proxy-init --voms vo.padme.org
 
 The system will ask for your PEM passphrase and will create a proxy certificate which is valid for 12 hours (you can extend it to 24 hours by adding the  `--valid 24:00` option to the command. 24 hours is the maximum validity time for a proxy) and can be used to access all PADME data, both at CNAF and at LNF.
 
-As explained in [[PADME on the Grid|Padme Grid]], all PADME data are initially stored into the INFN-CNAF tape library where they can be accessed using the [GFAL commands](https://dmc.web.cern.ch/projects/gfal-2/documentation) at the URI `srm://storm-fe-archive.cr.cnaf.infn.it:8444/srm/managerv2?SFN=/padmeTape`
+As explained in [[PADME on the Grid|Padme Grid]], all PADME data are initially stored into the INFN-CNAF tape library where they can be accessed using the GFAL commands (documented [here](https://www.mankier.com/package/gfal2-util-scripts) or [here](https://dmc.web.cern.ch/projects/gfal-2/documentation)) at the URI `srm://storm-fe-archive.cr.cnaf.infn.it:8444/srm/managerv2?SFN=/padmeTape`
 
 To, e.g., get a list of all runs acquired in 2020 the command to use is:
 ```
