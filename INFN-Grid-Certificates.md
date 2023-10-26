@@ -2,7 +2,7 @@
 
 I dipendenti e associati INFN **registrati in AAI** possono ottenere un certificato personale abilitato per i servizi GRID seguendo la procedura descritta in [questa pagina](https://confluence.infn.it/display/TD/8+-+Digital+Personal+Certificates+and+Proxies+management). Per semplicità, questa procedura può essere effettuata da un browser installato nella macchina dove si intende utilizzare il certificato.
 
-**ATTENZIONE! Ricordarsi di selezionare "GEANT IGTF-MICS Personal"**
+**ATTENZIONE! Ricordarsi di selezionare "GEANT Personal Authentication"**
 
 Alla fine della procedura sarà possibile scaricare un file in formato **.p12** contenente il nuovo certificato.
 
