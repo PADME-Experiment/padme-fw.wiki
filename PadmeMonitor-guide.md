@@ -5,6 +5,14 @@ In case of mulfunctions (some/all plots are empty or not being updated) the shif
 
 Below is the list of all required agents with the commands to check if they are correctly running and to restart them in case of crashes.
 
+* [PadmeMonitor](#PadmeMonitor)
+* [RecoMonitor](#RecoMonitor)
+* [Trends](#Trends)
+* [OnlineRecoMonitor](#OnlineRecoMonitor)
+* [OnlineMonitor](#OnlineMonitor)
+* [DAQStatusServer](#DAQStatusServer)
+* [ServerMonitor](#ServerMonitor)
+
 ## PadmeMonitor
 **PadmeMonitor** is the central server which receives the data from all the other agents and serves them as web pages. It is based on the node.js package and the Plotly.js libraries.
 
