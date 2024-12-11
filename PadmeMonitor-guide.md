@@ -12,6 +12,7 @@ Below is the list of all required agents with the commands to check if they are 
 * [OnlineMonitor](#OnlineMonitor)
 * [DAQStatusServer](#DAQStatusServer)
 * [ServerMonitor](#ServerMonitor)
+* [DCS] (#DCS)
 
 ## PadmeMonitor
 **PadmeMonitor** is the central server which receives the data from all the other agents and serves them as web pages. It is based on the node.js package and the Plotly.js libraries.
@@ -121,3 +122,17 @@ To restart it:
 > nohup ./ServerMonitor_wd.sh >> ServerMonitor_wd.log 2>&1 </dev/zero &
 ```
 
+## DCS
+To start the standard DCS you have to log in as dcs@l0padme1 (ask F. Ferrarotto or E. Leonardi for the password if you don't yet know)
+
+and check if it's already commands b
+show_threads_dcs_kernel
+
+If it shows you a number of threads , it's already running  **ELSE** you have to start it by issuing :
+start_dcs
+- this will start the standard DCS main program
+- then you have to start a number of "ancillary" programs doing mainly the timeplots by issuing :
+start_ancillary_procs
+
+show_threads_dcs_kernel
+...
