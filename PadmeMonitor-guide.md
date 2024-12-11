@@ -123,6 +123,8 @@ To restart it:
 ```
 
 ## DCS
+**DCS** starts the main Detector Control System stuff for monitoring teh experiment status.
+
 To start the standard DCS you have to log in as dcs@l0padme1 (ask F. Ferrarotto or E. Leonardi for the password if you don't yet know)
 
 and check if it's already commands b
