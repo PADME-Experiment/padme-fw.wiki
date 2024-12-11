@@ -12,7 +12,8 @@ Below is the list of all required agents with the commands to check if they are 
 * [OnlineMonitor](#OnlineMonitor)
 * [DAQStatusServer](#DAQStatusServer)
 * [ServerMonitor](#ServerMonitor)
-* [DCS] (#DCS)
+* [DCS](#DCS)
+ 
 
 ## PadmeMonitor
 **PadmeMonitor** is the central server which receives the data from all the other agents and serves them as web pages. It is based on the node.js package and the Plotly.js libraries.
@@ -123,18 +124,38 @@ To restart it:
 ```
 
 ## DCS
-**DCS** starts the main Detector Control System stuff for monitoring teh experiment status.
+**DCS** starts the main Detector Control System stuff for monitoring the experiment status.
+
+The **DCS** service runs under the `dcs` account on `l0padme1`.
 
 To start the standard DCS you have to log in as dcs@l0padme1 (ask F. Ferrarotto or E. Leonardi for the password if you don't yet know)
 
-and check if it's already commands b
+and check if it's already running by issuing :
+```
 show_threads_dcs_kernel
+```
 
-If it shows you a number of threads , it's already running  **ELSE** you have to start it by issuing :
+If it shows you a number of threads , it's already running and everything is **OK** ,  **ELSE** you have to start it by issuing :
+```
 start_dcs
+```
 - this will start the standard DCS main program
 - then you have to start a number of "ancillary" programs doing mainly the timeplots by issuing :
+```
 start_ancillary_procs
+```
+- do not worry : the procedure will check if these programs are already running and, in case, will restart those missing
 
-show_threads_dcs_kernel
-...
+To check all these programs are running you can issue :
+```
+show_ancillary_prog
+```
+- this will show you the list of "ancillary" programs running on the machine
+
+In case you want to kill them all you have to issue :+1: 
+```
+kill_ancillary_progs
+```
+and restart them after as specified above
+
+
