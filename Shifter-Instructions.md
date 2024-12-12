@@ -30,6 +30,7 @@
 - [[MIMOSA operation]]
 - [[ECAL Temperature readout]]
 - [[Guide for remote shifters]]
+- [[MicroMega chamber operation]]
 
 
 ---------------------------------------
