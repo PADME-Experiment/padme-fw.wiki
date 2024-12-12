@@ -21,9 +21,7 @@
 - [[ NEW -  New Target HV/LV setup and monitor with old DCS ]] 
 - [[ NEW - New Lumi CALO setup and monitor with old DCS ]]
 - [[ NEW - New Sofia DCS start and stop infos ]]
-- [[ NEW : DHSTB01 magnetic field camera ]]
 - [[PadmeMonitor guide]]
-- [[NEW Timepix manual]]
 - [[Setup vetos]]
 - [[Run list]]
 - [[Set up to its standard value  one single HV channel]]
@@ -48,4 +46,7 @@
 - [[Restart Reco online, RecoMonitor and trends]]
 - [[How to restart the DAQ status monitor in DCS summary page]]
 - [[How to restart the monitor]]
+- [[ NEW : DHSTB01 magnetic field camera ]]
+- [[NEW Timepix manual]]
+
 
