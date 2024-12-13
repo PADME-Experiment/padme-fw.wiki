@@ -25,3 +25,46 @@ The first port is connected to the J2 port of the 10.0.3.2 SRS Board.
 The third port is connected to the J2 port of the 10.0.4.2 SRS Board. 
 
 
+
+
+Before starting a physics run after a maintenance, you should do a pedestal run. 
+(It is not needed to do a pedestal run before every physics run) 
+
+You should connect to each of the two SRS boards individually and load the correct files. 
+
+6 apv - time with 675 ns
+
+To start the DAQ, you should be in the following directory: 
+
+/to-be-filled/chamber/acq_DAQ/... 
+
+The command to start the DAQ is: ./browser --online 
+
+Set in the monitoring system the type of run you will perform. 
+In this case it will be pedestal run. 
+
+
+When starting a pedestal run - the messages should turn in green. 
+If there is something in red, as usual, this means there is an error.
+
+2000 pedestals should be collected
+After that - stop the DAQ 
+The important file will be run28.root 
+
+Before starting a Physics run, the file with the pedestals should be loaded. 
+
+Again, it should be loaded on the both boards. 
+
+The command to start the DAQ is again: ./browser --online
+
+Set in the monitoring system the type of run you will perform. 
+In this case it will be physics run. 
+
+When everything is done - start the run. If everything is green - it is ok! 
+If there is something in red - there is an error. 
+
+
+
+ 
+
+
