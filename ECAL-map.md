@@ -16,10 +16,10 @@ Please note that when we started cabling, we decided to divide the calorimeter i
 
 In sheet no. 2 there is the list of SUs, divided in left part and right part. Also here a legend of board/channel is given in the right part of the sheet.
 
-You can find a two .txt maps in the links here listed. The first contains the information for HV equalized to 15 pC/MeV:
+You can find a two .txt maps in the links here listed. The first contains the information for HV equalized to 15 pC/MeV (November 14th, 2022):
 
-https://1drv.ms/t/s!AgAlXtdcDGHzkdkhlV9RIsE_zGVgDg?e=imSnKg
+https://1drv.ms/t/c/f3610c5cd75e2500/EQAlXtdcDGEggPOhbAQAAAAB4UmNoJsJpMnDCZV05kCXGg?e=m58ke8
 
 while in the second HVs are equalized to 20 pC/MeV:
 
-https://1drv.ms/t/s!AgAlXtdcDGHzj-INkf-Xt2JmsWhtqA
+https://1drv.ms/t/c/f3610c5cd75e2500/EQAlXtdcDGEggPMN8QMAAAABeu6Jn1GX8Jk6hTLrx7Xnyw?e=YyTNhF
