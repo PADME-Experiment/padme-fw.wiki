@@ -18,14 +18,12 @@
 - [[Switch ON/OFF SAC]]
 - [[Diamond and Mimosa step motors - how to]]
 - [[Target and Mimosa Position -  Target Monitoring]]
-- [[ NEW -  New Target HV/LV setup and monitor with old DCS ]] 
-- [[ NEW - New Lumi CALO setup and monitor with old DCS ]]
-- [[ NEW - New Sofia DCS start and stop infos ]]
+- [[ New Target HV/LV setup and monitor with old DCS ]] 
+- [[ New Lumi CALO setup and monitor with old DCS ]]
+- [[ New Sofia DCS start and stop infos ]]
 - [[PadmeMonitor guide]]
-- [[Setup vetos]]
 - [[Run list]]
 - [[Set up to its standard value  one single HV channel]]
-- [[MIMOSA operation]]
 - [[ECAL Temperature readout]]
 - [[Guide for remote shifters]]
 - [[MicroMegas chamber operation]]
@@ -48,5 +46,8 @@
 - [[How to restart the monitor]]
 - [[ NEW : DHSTB01 magnetic field camera ]]
 - [[NEW Timepix manual]]
+- [[Setup vetos]]
+- [[MIMOSA operation]]
+
 
 
