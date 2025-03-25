@@ -32,15 +32,17 @@ SETTING UP AND DOWN HV
 2) go to the padme-dcs folder
      cd padme-dcs
 
- -  to set up All channels to the standard voltage 
+ -  to set up ALL channels to the standard voltage 
   ./onvolt_chamber_all.exe
+   --> the standard voltage map is on padme-dcs/maps/chambermap_2024.txt (ASCII editable file)
  - to set down ALL channels to 0
   ./offvolt_chamber_all.cc
- - to set  ALl channels to the standard values (BUT it does NOT put it ON !)
+ - to set  ALL channels to the standard values (BUT it does NOT put it ON !)
   ./setvolt_chamber_all.exe
+   --> the standard voltage map is on padme-dcs/maps/chambermap_2024.txt
  - to set a single channel to a whatever value
   ./setvolt_chamber_single.exe  
-   -> it will ask you which channel (number from 0 to 12) and voltage to set 
+   -> it will ask you which channel (number from 0 to 12) and voltage to set (0 to 500 V)
    -->  *** USE with caution !!!! *** 
 
  The HV monitoring will be started within the auxiliary programs by the DCS automatically and will give
