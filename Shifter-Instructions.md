@@ -26,7 +26,7 @@
 - [[Set up to its standard value  one single HV channel]]
 - [[ECAL Temperature readout]]
 - [[Guide for remote shifters]]
-- [[MicroMegas chamber operation]]
+- [[NEW - MicroMegas chamber operation]]
 
 
 ---------------------------------------
