@@ -1,3 +1,5 @@
+by F. Ferrarotto 4/4/2025
+
 The Micromegas has been connected to board 14 in the PADME HV crate. The channels are from 0 to 11 and the names are below. The most important parameters:
 
 HV limit - 550 V
@@ -81,7 +83,7 @@ SETTING UP AND DOWN DRIFT
 
 
 ---------------------------------------
-FLOWMETER
+FLOWMETER (-> see monitoring page) 
 
-A small script is being prepared by Fabio (operating on a raspberry) to poll and set the Bronkhorst argon flowmeter (flow controller) based on the "propar" lib, https://bronkhorst-propar.readthedocs.io/en/latest/
+A small script has  been prepared by Fabio (operating on a raspberry) to poll and set the Bronkhorst argon flowmeter (flow controller) based on the "propar" lib, https://bronkhorst-propar.readthedocs.io/en/latest/
 
