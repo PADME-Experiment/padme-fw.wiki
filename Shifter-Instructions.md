@@ -11,22 +11,22 @@
 - [[Reset NIM crates and Vetos]]
 - [[Trigger distribution problems]]
 - [[ECAL map]]
-- [[SAC map]]
 - [[TARGET map]]
 - [[Check ECAL/SAC HV]]
 - [[Switch ON/OFF ECAL]]
-- [[Switch ON/OFF SAC]]
 - [[Diamond and Mimosa step motors - how to]]
 - [[Target and Mimosa Position -  Target Monitoring]]
-- [[ New Target HV/LV setup and monitor with old DCS ]] 
-- [[ New Lumi CALO setup and monitor with old DCS ]]
-- [[ New Sofia DCS start and stop infos ]]
+- [[ Target HV/LV setup and monitor with old DCS ]] 
+- [[ Lumi CALO setup and monitor with old DCS ]]
+- [[ Sofia DCS start and stop infos ]]
 - [[PadmeMonitor guide]]
 - [[Run list]]
 - [[Set up to its standard value  one single HV channel]]
 - [[ECAL Temperature readout]]
 - [[Guide for remote shifters]]
 - [[NEW - MicroMegas chamber operation]]
+- [[NEW - MicroMegas chamber monitor]]
+
 
 
 ---------------------------------------
@@ -48,6 +48,10 @@
 - [[NEW Timepix manual]]
 - [[Setup vetos]]
 - [[MIMOSA operation]]
+- [[SAC map]]
+- [[Switch ON/OFF SAC]]
+
+
 
 
 
