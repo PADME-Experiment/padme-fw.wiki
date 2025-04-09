@@ -51,13 +51,12 @@ Board 28 is the ADC board collecting data from the diamond target. It is located
 
 To reset the board the shifter must be logged on **l0padme1** as **daq** (usual password). From the **DAQ** directory the procedure to reset the VME crate is:
 ```
-[daq@l0padme1 DAQ]$ tools/board28 reset
+[daq@l0padme1 DAQ]$ tools/power_board28 reset
 Resetting Board 28 - Please wait...
 Board 28 is now OFF
 .........
 Board 28 is back ON
 ```
-
 
 # OLD procedure -- discouraged by now
 
