@@ -6,7 +6,7 @@ when starting all other DCS tasks.
 To be precise : the readout of the flowmeter, chamber temperature and streaming via webcam of the bubbler are running on 
 one of the raspberry (the one attached to the new camera frame) with the address : **192.168.62.104**. 
 You can access this raspberry with 
-  **ssh -Y pi@192.168.62.104**  (password : ask Chiara)
+  **ssh -Y pi@192.168.62.107**  (password : ask Chiara)
 from the machines in the DCS area.   
 
 The readout tasks should start **AUTOMATICALLY** when powering up the raspberry and should run continously communicationg with DCS via memcache.
@@ -14,7 +14,7 @@ The readout tasks should start **AUTOMATICALLY** when powering up the raspberry 
 Also the flowmeter control is running there.
 If you want to access the flowmeter control directory go to padme/flowmeter/python : all scripts are there.
 
-The webcam streaming in real time  the bubbler is available at : **http://192.168.62.104:8080/stream_simple.html** and ts task should be starting automatically at bootup.
+The webcam streaming in real time  the bubbler is available at : **http://192.168.62.107:8080/stream_simple.html** and ts task should be starting automatically at bootup.
 
 
 ***
