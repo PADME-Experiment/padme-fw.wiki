@@ -4,7 +4,7 @@ All tasks for the monitoring of the micromegas chamber have been integrated into
 when starting all other DCS tasks.
 
 To be precise : the readout of the flowmeter, chamber temperature and streaming via webcam of the bubbler are running on 
-one of the raspberry (the one attached to the new camera frame) with the address : **192.168.62.104**. 
+one of the raspberry (the one attached to the new camera frame) with the address : **192.168.62.107**. 
 You can access this raspberry with 
   **ssh -Y pi@192.168.62.107**  (password : ask Chiara)
 from the machines in the DCS area.   
