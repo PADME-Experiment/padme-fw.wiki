@@ -9,6 +9,19 @@ Last login: Mon Oct  8 09:39:46 2018 from padmecr4.lnf.infn.it
 ```
 N.B. if you are doing a remote shift (i.e. from outside the laboratory), you must first connect to the INFN-LNF VPN following the procedure described in the [[Guide for remote shifters]].
 
+
+## Before running...
+
+Check if ADC boards, NIM-VME crates and the DAQ setup (CleanUpCheck) are ready to start taking data. To do so:
+
+```
+[daq@l0padme1 DAQ]$ source BeforeRunning.sh
+
+``` 
+If the output is all green and "READY" or/and "OK" you can proceed
+Otherwise fix all the issues (look at the dedicated wikis)  
+
+
 ## Starting the RunControl server
 All DAQ procedures are handled through the RunControl server. This is a daemon process running on l0padme1.
 
@@ -27,16 +40,6 @@ Starting RunControlServer in background
 ```
 All output from the RunControl server process is written to the `log/RunControlServer.log` file in the DAQ directory. Looking into this file can help troubleshooting DAQ problems.
 
-##Before running...
-
-Check if ADC boards, NIM-VME crates and the DAQ setup (CleanUpCheck) are ready to start taking data. To do so:
-
-```
-[daq@l0padme1 DAQ]$ source BeforeRunning.sh
-
-``` 
-If the output is all green and "READY" or/and "OK" you can proceed
-Otherwise fix all the issues (look at the dedicated wikis)  
 
 ## Starting the RunControl client
 
