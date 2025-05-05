@@ -27,6 +27,17 @@ Starting RunControlServer in background
 ```
 All output from the RunControl server process is written to the `log/RunControlServer.log` file in the DAQ directory. Looking into this file can help troubleshooting DAQ problems.
 
+##Before running...
+
+Check if ADC boards, NIM-VME crates and the DAQ setup (CleanUpCheck) are ready to start taking data. To do so:
+
+```
+[daq@l0padme1 DAQ]$ source BeforeRunning.sh
+
+``` 
+If the output is all green and "READY" or/and "OK" you can proceed
+Otherwise fix all the issues (look at the dedicated wikis)  
+
 ## Starting the RunControl client
 
 The RunControl client is used to issue commands to the RunControl server (start a new run, stop the run, ...). To start the client:
