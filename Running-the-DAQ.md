@@ -18,8 +18,7 @@ Check if ADC boards, NIM-VME crates and the DAQ setup (CleanUpCheck) are ready t
 [daq@l0padme1 DAQ]$ source BeforeRunning.sh
 
 ``` 
-If the output is all green and "READY" or/and "OK" you can proceed
-Otherwise fix all the issues (look at the dedicated wikis)  
+If the output is all green and "READY" or/and "OK" you can proceed, otherwise fix all the issues (look at the dedicated wikis)  
 
 
 ## Starting the RunControl server
