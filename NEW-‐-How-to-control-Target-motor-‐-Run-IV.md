@@ -50,7 +50,7 @@ $$
 \Delta V = -141.7671 \cdot x + 899.3565
 $$
 
-Where \( \Delta V \) is the read voltage, \( x \) is position on the ruler.
+Where $$\Delta V$$ is the read voltage, $$x$$ is position on the ruler.
 
 [Gefran Transducer Info](https://www.gefran.it/prodotti/sensori-di-posizione/potenziometri/pa1-potenziometro-con-stelo/)
 
