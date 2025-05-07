@@ -1,6 +1,6 @@
 
 
-##OLD VERSION BELOW!!!##
+## OLD VERSION BELOW!!! ##
 
 Operating Voltage of the motor drivers:  28 to 48 V DC (to be checked on the LV supply during access to the BTF experimental area - Target area -).   
 
