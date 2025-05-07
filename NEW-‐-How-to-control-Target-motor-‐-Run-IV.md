@@ -28,13 +28,12 @@ The N5 Nanotec controller is managed using Plug&Drive (Windows) on the Target PC
   
 [Download TeamViewer](https://www.teamviewer.com/it/)
 
-In order to really control the motor, the procedure consists in connecting the controller, setting the proper configuration values and do operations using NanoJ codes or directly the graphic interface. NanoJ codes are written in a syntax similar to Java and C++ (here a reference
-[Reference - NanoJ code](https://www.nanotec.com/eu/en/knowledge-base-article/nanoj-v2-library)
+In order to really control the motor, the procedure consists in connecting the controller, setting the proper configuration values and do operations using NanoJ codes or directly the graphic interface. NanoJ codes are written in a syntax similar to Java and C++ ([Reference - NanoJ code](https://www.nanotec.com/eu/en/knowledge-base-article/nanoj-v2-library))
 
 **Reminders:**
 
 - After changing values in the GUI, click **Apply** and **Save**.
-- Monitor camera at: [http://192.168.62.106:8080](http://192.168.62.106:8080)
+- Monitor camera (stream panel) at: [http://192.168.62.106:8080](http://192.168.62.106:8080)
 - DCS Monitor: [http://l0padme3.lnf.infn.it:9090/dcs](http://l0padme3.lnf.infn.it:9090/dcs)
 
 ### Position References
@@ -62,15 +61,20 @@ Mechanical stops:
 - On-beam: above 5.8 cm, approx. 50 (potentiometer)
 
 If hit, reboot the system.
+NB: Figuring out that you have hit an end-of-run is not so easy from remote, so be careful!
 
 ### Procedure
 
 1. Launch Plug&Drive software
-2. Connect to IP: `192.168.62.200`
-3. Verify setup under **Setup → Drive** and **Setup → Current**
-4. Check motor and brake parameters...
-
-
+2. Connect the controller in **Recently Used** selecting its IP address: `192.168.62.200`
+3. Check the setup configuration under **Setup → Drive** and **Setup → Current**:
+   1. **Drive**: check the values under both the **Motor** and **Brake** sections. Motor → Motor drive submode select **Stepper**, Pole pair count **50**, Step angle **1.8**. Brake → all the time should be **100**. We operate in **Open Loop** mode.
+   1. **Current**: all the current values should be **2000 mA**, that is the maximum current supported by the motor. To be noticed: Open loop current reduction value/factor usually takes random numbers when restart the software, it has to be **50%**. 
+4. Move the target using NanoJ codes or operating in Profile Velocity/Position (which is not currently operational) mode.
+   1. **NanoJ**: currently we are using the NanoJ codes only to verify if the controller works and receives commands. Pressing the button of the NanoJ operations, a window with a tutorial code for **Profile Velocity** mode will appear. Running this code you move for a second the motor in a direction and for an other second in the opposite direction to leave the target in the original position. After these two movements, it will reset all the variables used to the starting values
+   1. **Graphic Interface**: currently we can move the system only in the Profile Velocity mode. This mode consists in selecting the speed (negative = on beam direction, positive = out of the beam line) and activate the operation until the operator presses **quickstop**. The suggested speeds are in between -10 and 10 (no units here, just the number you can see on the panel), with a value ~|2| for the fine tuning.
+       
 ###
-**Author:** M. Mancini, for more information marco.mancini@lnf.infn.it
+**Author:** M. Mancini.
+for more information or the pdf version, please contact marco.mancini@lnf.infn.it
 
