@@ -2,6 +2,8 @@
 
 These notes serve as a practical guide for operating the PADME target system. The first section describes how to set up the hardware connections, including cabling, power supplies, digitizer, network, and control systems, with illustrative pictures provided where useful. The second section focuses on the currently adopted Ethernet-based control system, detailing its functionalities, software interface, monitoring tools (including camera and position tracking), and usage instructions. The third section explains how to control the target movement using the legacy CAN-USB controller, although this is no longer the standard. 
 
+All the credentials needed are written on the "target pc access" ELog entry of 07.05.2025
+
 ## Table of Contents
 
 - [Hardware Set-Up and Connections](#hardware-set-up-and-connections)
@@ -22,15 +24,12 @@ The system is powered by two HV power supplies: one for the target at -250 V a
 
 ## Ethernet-Controlled Motor Controller
 
-The N5 Nanotec controller is managed using Plug&Drive (Windows) on the Target PC. Password:
-
-Remote access via TeamViewer: in the ELOG %%% 
+The N5 Nanotec controller is managed using Plug&Drive (Windows) on the Target PC. For remote control, use Team Viewer application
   
-
 [Download TeamViewer](https://www.teamviewer.com/it/)
 
-Use NanoJ code (Java/C++ style):  
-[Reference - NanoJ v2 Library](https://www.nanotec.com/eu/en/knowledge-base-article/nanoj-v2-library)
+In order to really control the motor, the procedure consists in connecting the controller, setting the proper configuration values and do operations using NanoJ codes or directly the graphic interface. NanoJ codes are written in a syntax similar to Java and C++ (here a reference
+[Reference - NanoJ code](https://www.nanotec.com/eu/en/knowledge-base-article/nanoj-v2-library)
 
 **Reminders:**
 
