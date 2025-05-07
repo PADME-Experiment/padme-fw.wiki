@@ -1,35 +1,24 @@
 # PADME Target Notes
 
-**Author:** M. Mancini, for the PADME collaboration
-
-## Abstract
-
-These notes serve as a practical guide for operating the PADME target system. The first section describes how to set up the hardware connections, including cabling, power supplies, digitizer, network, and control systems, with illustrative pictures provided where useful. The second section explains how to control the target movement using the legacy CAN-USB controller, although this is no longer the standard. The third section focuses on the currently adopted Ethernet-based control system, detailing its functionalities, software interface, monitoring tools (including camera and position tracking), and usage instructions.
+These notes serve as a practical guide for operating the PADME target system. The first section describes how to set up the hardware connections, including cabling, power supplies, digitizer, network, and control systems, with illustrative pictures provided where useful. The second section focuses on the currently adopted Ethernet-based control system, detailing its functionalities, software interface, monitoring tools (including camera and position tracking), and usage instructions. The third section explains how to control the target movement using the legacy CAN-USB controller, although this is no longer the standard. 
 
 ## Table of Contents
 
-- [Introduction](#introduction)
 - [Hardware Set-Up and Connections](#hardware-set-up-and-connections)
-- [CAN-USB Motor Controller](#can-usb-motor-controller)
 - [Ethernet-Controlled Motor Controller](#ethernet-controlled-motor-controller)
+- [CAN-USB Motor Controller](#can-usb-motor-controller)
 
 ---
 
-## Introduction
-
-...
-
 ## Hardware Set-Up and Connections
 
-The Active Diamond Target detector area is the one between the DHSTB002 BTF magnet and the PADME magnet. The Run IV target position has been moved downstream by 30 cm...
+The Active Diamond Target detector area is the one between the DHSTB002 BTF magnet and the PADME magnet. The Run IV target position has been moved downstream by 30 cm. Starting from the gate valve of the beam pipe, there are 2 components before the PADME vacuum chamber: the bellow and the cross, where the target is. 
+The whole target front-end electronics is inside one of the cross arms, namely on the door side. The target can be moved in and out of the beam line with a system of a Pfeiffer and Nanotec stepper motor, controlled with a Nanotec motor controller (USB-Can controller during first 3 runs and an ethernet controlled one during Run IV). A small camera and a Gefran Transducer are installed for movements monitoring.
 
 The system is powered by two HV power supplies: one for the target at -250 V and one for the motors at 24 V. This is based on the N5 controller manual:
 
 [Download Nanotec documentation](https://www.nanotec.com/eu/it/prodotti/1599-n5-1-2-controllo-motore-per-canopen)
 
-## CAN-USB Motor Controller
-
-...
 
 ## Ethernet-Controlled Motor Controller
 
@@ -81,3 +70,8 @@ If hit, reboot the system.
 2. Connect to IP: `192.168.62.200`
 3. Verify setup under **Setup → Drive** and **Setup → Current**
 4. Check motor and brake parameters...
+
+
+###
+**Author:** M. Mancini, for more information marco.mancini@lnf.infn.it
+
