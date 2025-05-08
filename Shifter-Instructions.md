@@ -26,6 +26,7 @@
 - [[Guide for remote shifters]]
 - [[NEW - MicroMegas chamber operation]]
 - [[NEW - MicroMegas chamber monitor]]
+- [[NEW ‐ MicroMegas DAQ instructions]]
 - [[NEW ‐ How to control Target motor ‐ Run IV]]
 
 
