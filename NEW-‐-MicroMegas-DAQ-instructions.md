@@ -1,0 +1,97 @@
+# DAQ MM
+
+**Computer**: `daq@l0padme2`  
+**Password**: `work-1`  
+**Directory**: `/home/daq/MMdaq/acquisition`
+
+---
+
+### What’s in the directory
+- `SRSDCS.v1.5.4` to configure SRS  
+- `mmdaq3` contains the server (`MMDAQServer_708`) and the browser (`MMDAQBrowser_726`) to run the DAQ  
+- `raw` contains data raw files  
+
+---
+
+## STEP 1: Configure the SRS (Optional)
+
+- Make sure the trigger is **OFF** before configuring SRS  
+- If you need to re-start the SRS look at the section **“Controller Remoto SRS”**  
+
+**To configure SRS:**
+- Run: `./SRS`  
+-- Address: `10.0.3.2`  
+-- Enable expert mode + write the address  
+-- Click on **Connect**  
+-- Click on **Load**:  
+  `/home/daq/MMdaq/acquisition/mmdaq3/MMDAQServer_708/mmdaq3-server/config_2FEC_PADME_BTF/sdc_FEC_15_16APV_TRGVeto_675.txt`  
+-- Click on **Download to HW**  
+-- **Check for errors**: every odd column should only contain zeroes  
+-- Finished → **OK**  
+-- Click on **Acquisition ON**  
+-- Click on **Trigger EXTERNAL**  
+-- Click on **Disconnect**  
+-- **Repeat for the other FEC** with IP `10.0.4.2'
+-- **Leave this open in this panel of the terminal**
+
+
+---
+
+## STEP 2: Run DAQ
+
+- Check if the trigger is **ON**
+
+**SERVER**: open a new panel in the terminal  
+- Directory: `/home/daq/MMdaq/acquisition/mmdaq3/MMDAQServer_708/mmdaq3-server`  
+- Run: `./mmdaq3-server`  
+
+**BROWSER**: Open a new panel in the terminal  
+- Directory: `/home/daq/MMdaq/acquisition/mmdaq3/MMDAQBrowser_726`  
+- Run: `./browser --online &`  
+
+---
+
+## Pedestal Run
+
+- Click on **Pedestal**  
+- Check **Write File**  
+- Click on **Daq Config File**  
+- Navigate into:  
+  `/home/daq/MMdaq/acquisition/mmdaq3/MMDAQServer_708/mmdaq3-server/config_2FEC_PADME_BTF/`  
+- Select: `Daq_config.xml`  
+- Click on **Open**  
+- Wait until the bar become green  
+- **Check zero suppression factor**: should be `1` for pedestal  
+- Click on **Start**  
+- Once the run is started, click on **“TestBeam_setup_down”** and then on **Readout** to check that the RawUdp frames look fine for all the APVs.  
+- Go to the server terminal and check that there are **no error messages** that appear during the run  
+
+**To stop the run:**
+- Click on **Stop**  
+- Click on **Kill Server**  
+- Close the browser  
+
+---
+
+## Physics Run
+
+- Click on **Physics**  
+- Check **Write File**  
+- Click on **Daq Config File**  
+- Navigate into:  
+  `/home/daq/MMdaq/acquisition/mmdaq3/MMDAQServer_708/mmdaq3-server/config_2FEC_PADME_BTF/`  
+- Select: `Daq_config.xml`  
+- Click on **Open**  
+- Wait until the bar become green  
+- Click on **Pedestal** (below the Daq Config File button)  
+- Navigate into: `/home/daq/MMdaq/acquisition/raw`  
+- Select the file that corresponds to the **Pedestal run**  
+- Set the **Zero Suppression Factor** to `0.5` (**press Enter** once the value is set to send the command)  
+- Click on **Start**  
+- Once the run is started, click on **“TestBeam_setup_down”** and then on **Readout/Event1D/Statistics** to check that everything is working fine  
+- Go to the server terminal and check that there are **no error messages** that appear during the run  
+
+**To stop the run:**
+- Click on **Stop**  
+- Click on **Kill Server**  
+- Close the browser  
