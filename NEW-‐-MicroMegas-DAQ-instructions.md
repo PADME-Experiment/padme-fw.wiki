@@ -31,9 +31,9 @@
 -- Click on **Acquisition ON**  
 -- Click on **Trigger EXTERNAL**  
 -- Click on **Disconnect**  
--- **Repeat for the other FEC** with IP `10.0.4.2'
--- **Leave this open in this panel of the terminal**
-
+-- **Repeat for the other FEC** with IP `10.0.4.2'  
+-- **Leave this open in this panel of the terminal**  
+-- NB after the first FEC configuration, all the lights will remain green and on 
 
 ---
 
@@ -95,3 +95,6 @@
 - Click on **Stop**  
 - Click on **Kill Server**  
 - Close the browser  
+
+###
+** Author: Chiara Arcangeletti, William Natale - for any question contact them at chiara.arcangeletti@lnf.infn.it - william.natale@lnf.infn.it
