@@ -47,7 +47,7 @@ The potentiometer has a 100 μm precision. Active range: 7.5 cm. Mechanical 
 Initial calibration (05.05.2025):
 
 $$
-\Delta V = -141.7671 \cdot x + 899.3565
+\Delta V = -141.7 \cdot x + 900.3
 $$
 
 Where $$\Delta V$$ is the read voltage, $$x$$ is position on the ruler.
