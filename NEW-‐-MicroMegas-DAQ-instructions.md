@@ -20,21 +20,20 @@
 
 **To configure SRS:**
 - Run: `./SRS`  
--- Address: `10.0.3.2`  
--- Enable expert mode + write the address  
--- Click on **Connect**  
--- Click on **Load**:  
+- Address: `10.0.3.2`  
+- Enable expert mode + write the address  
+- Click on **Connect**  
+- Click on **Load**:  
   `/home/daq/MMdaq/acquisition/mmdaq3/MMDAQServer_708/mmdaq3-server/config_2FEC_PADME_BTF/sdc_FEC_15_16APV_TRGVeto_675.txt`  
--- Click on **Download to HW**  
--- **Check for errors**: every odd column should only contain zeroes  
--- Finished → **OK**  
--- Click on **Acquisition ON**  
--- Click on **Trigger EXTERNAL**  
--- Click on **Disconnect**  
--- **Repeat for the other FEC** with IP `10.0.4.2'  
+- Click on **Download to HW**  
+- **Check for errors**: every odd column should only contain zeroes  
+- Finished → **OK**  
+- Click on **Acquisition ON**  
+- Click on **Trigger EXTERNAL**  
+- Click on **Disconnect**  
+- **Repeat for the other FEC** with IP `10.0.4.2'  
    NB after the first FEC configuration, all the lights will remain green and on 
-
--- **Leave this open in this panel of the terminal**  
+- **Leave this open in this panel of the terminal**  
 
 ---
 
