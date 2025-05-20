@@ -70,7 +70,8 @@
 - Click on **Start**  (if all is went at the best the button should be turn green)
 - Go to the server terminal and check that after the `======== STARTING PEDESTALS RUN ========` it waits the trigger showing `- 0, 0` or `\ 0, 0` or `/ 
   0, 0` (with the slash moving)
-  NB: during the configuration for the starting of the run there should pop out some warnings (in orange), don't worry about that
+  
+NB: during the configuration for the starting of the run there should pop out some warnings (in orange), don't worry about that
 - Turn the trigger on
 - Once the run is started, click on **“TestBeam_setup_down”** and then on **Readout** to check that the RawUdp frames look fine for all the APVs.  
 - Go to the server terminal and check that there are **no error messages** that appear during the run  
