@@ -43,8 +43,10 @@
 - Directory: `/home/daq/MMdaq/acquisition/mmdaq3/MMDAQServer_708/mmdaq3-server`  
 - Run: `./mmdaq3-server`  
   NB: when the server starts there is an error message in red: 
+
   `ERROR: BAD CONFIG CDaqServerConfig::read_config_file() '': 
    <unspecified file>: cannot open file` 
+
   don't worry about that, it's normal, you can check that all is working right if you see as last message: `MSG:  CDaqServer running...`
 - Then you can open the browser.
 
