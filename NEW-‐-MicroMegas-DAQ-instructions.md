@@ -47,7 +47,8 @@
   `ERROR: BAD CONFIG CDaqServerConfig::read_config_file() '': 
    <unspecified file>: cannot open file` 
 
-  don't worry about that, it's normal, you can check that all is working right if you see as last message: `MSG:  CDaqServer running...`
+  don't worry about that, it's normal, you can check that all is working right if you see as last message:
+  `MSG:  CDaqServer running...`
 - Then you can open the browser.
 
 
