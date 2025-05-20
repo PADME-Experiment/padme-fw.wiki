@@ -68,9 +68,10 @@
 - Wait until the bar become green  
 - **Check zero suppression factor**: should be `1` for pedestal  
 - Click on **Start**  (if all is went at the best the button should be turn green)
-- Go to the server terminal and check that after the `======== STARTING PEDESTALS RUN ========` it waits the trigger showing `- 0, 0` or `\ 0, 0` or `/ 0, 0` (with the slash moving)
-- Turn the trigger on
+- Go to the server terminal and check that after the `======== STARTING PEDESTALS RUN ========` it waits the trigger showing `- 0, 0` or `\ 0, 0` or `/ 
+  0, 0` (with the slash moving)
   NB: during the configuration for the starting of the run there should pop out some warnings (in orange), don't worry about that
+- Turn the trigger on
 - Once the run is started, click on **“TestBeam_setup_down”** and then on **Readout** to check that the RawUdp frames look fine for all the APVs.  
 - Go to the server terminal and check that there are **no error messages** that appear during the run  
 
@@ -97,7 +98,8 @@
 - Wait until the bar becomes green 
 - Set the **Zero Suppression Factor** to `0.5` and **press Enter** once the value is set to send the command (you can check if the command is been taken if in the browser terminal there's a line saying: `CDaqClientIpc::send_commands() --> sent:'zsapv=0.5'`)  
 - Click on **Start**  (if all is went at the best the button should be turn green)
-- Go to the server terminal and check that after the `======== STARTING PHYSICS RUN ========` it waits the trigger from PADME showing `- 0, 0` or `\ 0, 0` or `/ 0, 0` (with the slash moving)
+- Go to the server terminal and check that after the `======== STARTING PHYSICS RUN ========` it waits the trigger from PADME showing `- 0, 0` or `\ 0, 
+  0` or `/ 0, 0` (with the slash moving)
   NB: during the configuration for the starting of the run there should pop out some warnings (in orange), don't worry about that
 - Once the run is started, and the trigger is going, click on **“TestBeam_setup_down”** and then on **Readout/Event1D** to check that there is something in all the plots  
 - Go to the server terminal and check that there are **no error messages** that appear during the run  
