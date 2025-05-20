@@ -98,9 +98,10 @@
 - Wait until the bar becomes green  
 - Click on **Pedestal File** (below the Daq Config File button)  
 - Navigate into: `/home/daq/MMdaq/acquisition/raw`  
-- Select the file that corresponds to the **Pedestal run** (if you didn't do a new pedestal run, check on elog to see what pedestal run to use)
+- Select the file that corresponds to the **Pedestal run** (if you didn't do a new pedestal run, check on elog to see what pedestal run was used previously)
 - Wait until the bar becomes green 
-- Set the **Zero Suppression Factor** to `0.5` and **press Enter** once the value is set to send the command (you can check if the command is been taken if in the browser terminal there's a line saying: `CDaqClientIpc::send_commands() --> sent:'zsapv=0.5'`)  
+- Set the **Zero Suppression Factor** to `0.5` and **press Enter** once the value is set to send the command 
+  NB: you can check if the command is been taken if in the browser terminal there's a line saying: `CDaqClientIpc::send_commands() --> sent:'zsapv=0.5'` 
 - Click on **Start**  (if all is went at the best the button should be turn green)
 - Go to the server terminal and check that after the `======== STARTING PHYSICS RUN ========` it waits the trigger from PADME showing `- 0, 0` or `\ 0, 
   0` or `/ 0, 0` (with the slash moving)
