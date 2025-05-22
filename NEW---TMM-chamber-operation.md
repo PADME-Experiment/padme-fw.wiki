@@ -2,11 +2,11 @@ by F. Ferrarotto 21/5/2025
 
 The TMM Chamber has been connected to board 14 in the PADME HV crate. The channels are from 20 to 22 and the names are below. 
 
-`
-TMMCHAN2     │   0.00 V   2.000 uA    0.050 V  -0.0115 uA Off          │14.0020 
-TMMCHAN1     │ 300.00 V  10.000 uA    0.254 V  -0.0055 uA Off          │14.0021 
-TMMCHAN0     │ 300.00 V  10.000 uA    0.110 V  -0.0105 uA Off          │14.0022 
-`
+
+`TMMCHAN2     │   0.00 V   2.000 uA             │14.0020 `
+`TMMCHAN1     │ 300.00 V  10.000 uA             │14.0021 `
+`TMMCHAN0     │ 300.00 V  10.000 uA             │14.0022 `
+
 
 
 The most important parameters:
