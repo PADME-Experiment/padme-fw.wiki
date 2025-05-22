@@ -7,11 +7,11 @@ TMMCHAN2     │   0.00 V   2.000 uA             │14.0020
 
 TMMCHAN1     │ 300.00 V  10.000 uA             │14.0021 
 
-TMMCHAN0     │ 300.00 V  10.000 uA             │14.0022 
+TMMCHAN0     │   0.00 V   2.000 uA             │14.0022 
 
 The most important parameters:
 
-HV limit - 300 V Current limit - 100 uA Ramp up rate - 1V / second (at most)
+HV limit : 300 V - Current limit : 100 uA - Ramp up rate : 1V / second (at most)
 
 Monitoring step - 20 second. To monitor: Voltage, Current , status should be sufficient
 
@@ -49,7 +49,7 @@ SETTING UP AND DOWN DRIFT   (Module 6, channel 28)
    for password ask to : emanuele.leonardi@roma1.infn.it or fabio.ferrarotto@roma1.infn.it
 2) go to the padme-dcs folder -> cd padme-dcs
 
- -  to set up All channels to the standard voltage (3000 V as on the HV Crate) :
+ -  to set up All channels to the standard voltage (300 V as on the HV Crate) :
    ./onvolt_tmmdrift_all.exe
  - to set down ALL channels to 0 :
   ./offvolt_tmmdrift_all.cc
