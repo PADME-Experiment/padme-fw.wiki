@@ -4,16 +4,14 @@ The TMM Chamber has been connected to board 14 in the PADME HV crate. The channe
 
 
 TMMCHAN2     │   0.00 V   2.000 uA             │14.0020 
+
 TMMCHAN1     │ 300.00 V  10.000 uA             │14.0021 
+
 TMMCHAN0     │ 300.00 V  10.000 uA             │14.0022 
-
-
 
 The most important parameters:
 
 HV limit - 300 V Current limit - 100 uA Ramp up rate - 1V / second (at most)
-
-
 
 Monitoring step - 20 second. To monitor: Voltage, Current , status should be sufficient
 
