@@ -13,6 +13,8 @@ The most important parameters:
 
 HV limit : 300 V - Current limit : 100 uA - Ramp up rate : 1V / second (at most)
 
+--> At the moment ONLY TMMCHAN1 has to be set up <-----
+
 Monitoring step - 20 second. To monitor: Voltage, Current , status should be sufficient
 
 At some point we should also include this in the DCS database 
