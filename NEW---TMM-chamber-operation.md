@@ -18,6 +18,9 @@ HV limit : 300 V - Current limit : 100 uA - Ramp up rate : 1V / second (at most)
 Monitoring step - 20 second. To monitor: Voltage, Current , status should be sufficient
 
 At some point we should also include this in the DCS database 
+
+-----------------------------------------------------
+
 SETTING UP AND DOWN HV
 
 1) log on the l0padme1 machine as dcs : ssh (-Y) dcs@l0padme1
