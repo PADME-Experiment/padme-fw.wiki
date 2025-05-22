@@ -48,7 +48,7 @@ SETTING UP AND DOWN HV
 
 -----------------------------------------------------
 
-SETTING UP AND DOWN DRIFT   (Module 6, channel 28)
+SETTING UP AND DOWN DRIFT   (Module 6, channel 38)
 
 1) log on the l0padme1 machine as dcs : ssh (-Y) dcs@l0padme1
    for password ask to : emanuele.leonardi@roma1.infn.it or fabio.ferrarotto@roma1.infn.it
