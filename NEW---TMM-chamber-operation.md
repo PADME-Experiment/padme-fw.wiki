@@ -24,13 +24,13 @@ SETTING UP AND DOWN HV
      cd padme-dcs
 
  -  to set up ALL channels to the standard voltage
-  ./onvolt_mmt_all.exe
-   --> the standard voltage map is on padme-dcs/maps/mmtmap_2024.txt (ASCII editable file)
+  ./onvolt_tmm_all.exe
+   --> the standard voltage map is on padme-dcs/maps/tmmmap_2024.txt (ASCII editable file)
  - to set down ALL channels to 0
-  ./offvolt_mmt_all.cc
+  ./offvolt_tmm_all.cc
  - to set  ALL channels to the standard values (BUT it does NOT put it ON !)
-  ./setvolt_mmt_all.exe
-   --> the standard voltage map is on padme-dcs/maps/mmtmap_2024.txt
+  ./setvolt_tmm_all.exe
+   --> the standard voltage map is on padme-dcs/maps/tmmmap_2024.txt
 
  The HV monitoring will be started within the auxiliary programs by the DCS automatically and will give
 
@@ -39,35 +39,30 @@ SETTING UP AND DOWN HV
 
  data  will be available also (at ~20 sec frequency) inside the Padme dcs monitoring at :
        http://l0padme3.lnf.infn.it:9090/dcs
-  --> inside the menu go to CHAMBER/MMT/CHAMBER_MMT
+  --> inside the menu go to CHAMBER/TMM/CHAMBER_TMM
 
 -----------------------------------------------------
 
-SETTING UP AND DOWN DRIFT
+SETTING UP AND DOWN DRIFT   (Module 6, channel 28)
 
 1) log on the l0padme1 machine as dcs : ssh (-Y) dcs@l0padme1
    for password ask to : emanuele.leonardi@roma1.infn.it or fabio.ferrarotto@roma1.infn.it
 2) go to the padme-dcs folder -> cd padme-dcs
 
  -  to set up All channels to the standard voltage (3000 V as on the HV Crate) :
-   ./onvolt_mmtdrift_all.exe
+   ./onvolt_tmmdrift_all.exe
  - to set down ALL channels to 0 :
-  ./offvolt_mmtdrift_all.cc
+  ./offvolt_tmmdrift_all.cc
  - to set  ALl channels to a desired voltage (AND it does set it ON!)
-  ./setvolt_mmtdrift.exe
+  ./setvolt_tmmdrift.exe
     --> it will ask you which voltage you want to set it at (max 3000 V)
 
  The DRIFT Voltage monitoring will be started within the auxiliary programs by the DCS automatically and will give
 
-1) the current values with timestamp in : padme-dcs/data/CHAMBDRIFT.txt
-2) a history file (frequency each 2 secs) in : padme-dcs/history/CHAMBDRIFT.txt
+1) the current values with timestamp in : padme-dcs/data/MMTDRIFT.txt
+2) a history file (frequency each 2 secs) in : padme-dcs/history/MMTDRIFT.txt
 
  data  will be available also (at ~20 sec frequency) inside the Padme dcs monitoring at :
        http://l0padme3.lnf.infn.it:9090/dcs
-  --> inside the menu go to CHAMBER/MMT/CHAMBER_MMT
+  --> inside the menu go to CHAMBER/TMM/CHAMBER_TMM
 
-
----------------------------------------
-FLOWMETER (-> see monitoring page)
-
-A small script has  been prepared by Fabio (operating on a raspberry) to poll and set the Bronkhorst argon flowmeter (flow controller) based on the "propar" lib, https://bronkhorst-propar.readthedocs.io/en/latest/
