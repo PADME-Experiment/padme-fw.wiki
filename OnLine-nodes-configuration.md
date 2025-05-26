@@ -399,9 +399,11 @@ mkdir -p /mnt/l1padme2/data
 ```
 Then edit file /etc/fstab and add lines
 ```
-192.168.60.2:/home/daq/DAQ /home/daq/DAQ nfs defaults 0 0
-192.168.60.5:/data /mnt/l1padme1/data nfs defaults 0 0
-192.168.60.6:/data /mnt/l1padme2/data nfs defaults 0 0
+192.168.60.2:/data/daq/DAQ /home/daq/DAQ nfs defaults 0 0   # Main DAQ directory: needed everywhere
+192.168.60.2:/data/dcs /mnt/l0padme1/dcs nfs defaults 0 0   # DCS directory: needed by l0padme3 for backup purposes
+192.168.60.5:/data /mnt/l1padme1 nfs defaults 0 0           # l1padme1(3) data directory: PADME DAQ data
+192.168.60.6:/data /mnt/l1padme2 nfs defaults 0 0           # l1padme2(4) data directory: PADME DAQ data
+192.168.60.8:/data /mnt/l0padme2 nfs defaults 0 0           # l0padme2 data directory: Chamber DAQ data
 ```
 Finally mount new filesystems with
 ```
