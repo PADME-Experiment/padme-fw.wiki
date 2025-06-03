@@ -2,6 +2,7 @@
 
 **Computer**: `daq@l0padme2`  
 **Password**: ask Emanuele Leonardi 
+
 **Directory**: `/home/daq/MMdaq/acquisition`
 
 ---
