@@ -1,7 +1,7 @@
 # DAQ MM
 
 **Computer**: `daq@l0padme2`  
-**Password**: `work-1`  
+**Password**: ask Emanuele Leonardi 
 **Directory**: `/home/daq/MMdaq/acquisition`
 
 ---
@@ -14,6 +14,7 @@
 ---
 
 ## STEP 1: Configure the SRS (Optional)
+NB: this step is needed only if you restart the SRS.
 
 - Make sure the trigger is **OFF** before configuring SRS  
 - If you need to re-start the SRS look at the section **“Controller Remoto SRS”**  
@@ -97,7 +98,7 @@
 - Click on **Open**  
 - Wait until the bar becomes green  
 - Click on **Pedestal File** (below the Daq Config File button)  
-- Navigate into: `/home/daq/MMdaq/acquisition/raw`  
+- Navigate into: `/home/daq/MMdaq/acquisition/raw/pedestals`  
 - Select the file that corresponds to the **Pedestal run** (if you didn't do a new pedestal run, check on elog to see what pedestal run was used previously)
 - Wait until the bar becomes green 
 - Set the **Zero Suppression Factor** to `0.5` and **press Enter** once the value is set to send the command 
