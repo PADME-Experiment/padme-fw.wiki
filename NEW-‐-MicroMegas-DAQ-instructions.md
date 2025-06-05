@@ -58,7 +58,7 @@ NB: this step is needed only if you restart the SRS.
 - Directory: `/home/daq/MMdaq/acquisition/mmdaq3/MMDAQBrowser_726`  
 - Run: `./browser --online &`  
 
-NB: before starting the server and open the browser check that there aren't any old browser left open. If there are (also stuck) please kill them before. 
+ NB: before starting the server and open the browser check that there aren't any old browser left open. If there are (also stuck) please kill them before starting new daq. 
 ---
 
 ## Pedestal Run: 
