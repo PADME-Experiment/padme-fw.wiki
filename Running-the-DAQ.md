@@ -19,7 +19,8 @@ Check if ADC boards, NIM-VME crates and the DAQ setup (CleanUpCheck) are ready t
 
 ``` 
 If the output is all green and "READY" or/and "OK" you can proceed, otherwise fix all the issues (look at the dedicated wikis)  
-
+NB: this script just checks if everything is okay and does not interfere with the RunControl
+NB-2: If new_run and/or start_run commands are already sent the script is not reliable, it will find processes initialised by those two commands faking issues.
 
 ## Starting the RunControl server
 All DAQ procedures are handled through the RunControl server. This is a daemon process running on l0padme1.
