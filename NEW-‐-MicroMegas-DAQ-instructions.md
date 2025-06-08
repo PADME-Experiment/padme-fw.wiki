@@ -40,7 +40,8 @@ NB: this step is needed only if you restart the SRS.
 ---
 
 ## STEP 2: Run DAQ
-  NB: before starting the server and open the browser check that there aren't any old browser left open. If there are (also stuck) please kill them before starting new daq.
+
+  **BEFORE STARTING: before starting the server and open the browser check that there aren't any old browser left open. If there are (also stuck) please kill them before starting new daq.**
 
 **SERVER**: open a new panel in the terminal  
 - Directory: `/home/daq/MMdaq/acquisition/mmdaq3/MMDAQServer_708/mmdaq3-server`  
