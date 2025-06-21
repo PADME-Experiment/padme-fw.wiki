@@ -27,6 +27,7 @@
 - [[NEW - MicroMegas chamber operation]]
 - [[NEW - MicroMegas chamber monitor]]
 - [[NEW ‐ MicroMegas DAQ instructions]]
+- [[NEW - TMM chamber DAQ]]
 - [[NEW - TMM chamber operation]]
 - [[NEW ‐ How to control Target motor ‐ Run IV]]
 
