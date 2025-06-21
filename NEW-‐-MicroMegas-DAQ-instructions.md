@@ -18,7 +18,7 @@
 - `Password`: work-1
 - `Directory`: data/daq/DAQ/tools
 - `to power OFF the SRS`:    ./power_chamber off
-- `to power it back ON`:     ./power_chamber off
+- `to power it back ON`:     ./power_chamber on
 
 
 ---
