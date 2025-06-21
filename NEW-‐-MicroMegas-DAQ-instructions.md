@@ -13,7 +13,7 @@
 - `raw` contains data raw files  
 
 ---
-### If a power cycle of the SRS is needed:
+### If a power cycle of the SRS is needed (Optional):
 - `Log on computer`: daq@l0padme1
 - `Password`: work-1
 - `Directory`: data/daq/DAQ/tools
