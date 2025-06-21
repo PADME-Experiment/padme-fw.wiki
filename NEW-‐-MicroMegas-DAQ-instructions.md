@@ -15,7 +15,6 @@
 ---
 ### If a power cycle of the SRS is needed (Optional):
 - `Log on computer`: daq@l0padme1
-- `Password`: work-1
 - `Directory`: data/daq/DAQ/tools
 - `to power OFF the SRS`:    ./power_chamber off
 - `to power it back ON`:     ./power_chamber on
@@ -79,6 +78,8 @@ NB: this step is needed only if you restart the SRS.
 - Click on **Open**  
 - Wait until the bar become green  
 - **Check zero suppression factor**: should be `1` for pedestal  
+**To start the run:**
+- Before giving Start command execute new_run on the main RunControl
 - Click on **Start**  (if all is went at the best the button should be turn green)
 - Go to the server terminal and check that after the `======== STARTING PEDESTALS RUN ========` it waits the trigger showing `- 0, 0` or `\ 0, 0` or `/ 
   0, 0` (with the slash moving)
