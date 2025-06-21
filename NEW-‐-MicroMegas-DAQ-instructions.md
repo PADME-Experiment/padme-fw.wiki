@@ -13,6 +13,17 @@
 - `raw` contains data raw files  
 
 ---
+If a power cycle of the SRS is needed:
+Log on computer: daq@l0padme1
+Password: work-1
+Directory: data/daq/DAQ/tools
+to power OFF the SRS:
+./power_chamber off
+to power it back ON:
+./power_chamber off
+
+
+---
 
 ## STEP 1: Configure the SRS (Optional)
 NB: this step is needed only if you restart the SRS.
@@ -21,17 +32,18 @@ NB: this step is needed only if you restart the SRS.
 - If you need to re-start the SRS look at the section **“Controller Remoto SRS”**  
 
 **To configure SRS:**
-- Run: `./SRS`  
+- cd /home/daq/MMdaq/acquisition/SRSDCS.v1.5.4
+- Run: `./SRSDCS` 
+Check the address of the FEC and change it! 
 - Address: `10.0.3.2`  
 - Enable expert mode + write the address  
 - Click on **Connect**  
 - Click on **Load**:  
   `/home/daq/MMdaq/acquisition/mmdaq3/MMDAQServer_708/mmdaq3-server/config_2FEC_PADME_BTF/sdc_FEC_15_16APV_TRGVeto_675.txt`  
-- Click on **Download to HW**  
-- **Check for errors**: every odd column should only contain zeroes  
+- Click on **Download to HW** -> **Check for errors**: every odd (ERROR) column should only contain zeroes  
 - Finished → **OK**  
-- Click on **Acquisition ON**  
-- Click on **Trigger EXTERNAL**  
+- Click on **Acquisition ON**  -> button should become green
+- Click on **Trigger EXTERNAL**  -> button should become green
 - Click on **Disconnect**  
 - **Repeat for the other FEC** with IP `10.0.4.2` 
    NB after the first FEC configuration, all the lights will remain green and on 
