@@ -132,4 +132,4 @@ NB: this step is needed only if you restart the SRS.
 - Close the browser  
 
 
-**Author**: Chiara Arcangeletti, William Natale - for any question contact them at chiara.arcangeletti@lnf.infn.it - william.natale@lnf.infn.it
+**Author**: Chiara Arcangeletti, William Natale, Giada Mancini - for any question contact them at chiara.arcangeletti@lnf.infn.it - william.natale@lnf.infn.it, giada.mancini@lnf.infn.it
