@@ -1,15 +1,28 @@
+###log in 
+- ssh daq@l0padme6
+- pwd: work-1
+
+
+### Open the server:
+- cd ~/chamber/MMDAQ3-Source-ROOT6/mmdaq3-server
+- ./mmdaq3-server
+
+### Open the Browser:
+- cd ~/chamber/MMDAQ3-Source-ROOT6/eventbrowser
+- ./browser --online 
+
 ## Physics Run
 
 - Click on **Physics**  
 - Check **Write File**  
 - Click on **Daq Config File**  
 - Navigate into:  
-  `/home/daq/MMdaq/acquisition/mmdaq3/MMDAQServer_708/mmdaq3-server/config_2FEC_PADME_BTF/`  
+  `~/chamber/MMDAQ3-Source-ROOT6/Configuration/config_1FEC_FINAL`  
 - Select: `DAQ_config.xml`  
 - Click on **Open**  
 - Wait until the bar becomes green  
 - Click on **Pedestal File** (below the Daq Config File button)  
-- Navigate into: `/home/daq/MMdaq/acquisition/raw/pedestals`  
+- Navigate into: `~/chamber/data_TMM/pedestal/`  
 - Select the file that corresponds to the **Pedestal run** (if you didn't do a new pedestal run, check on elog to see what pedestal run was used previously)
 - Wait until the bar becomes green 
 - Set the **Zero Suppression Factor** to `0.5` and **press Enter** once the value is set to send the command 
