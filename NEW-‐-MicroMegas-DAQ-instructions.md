@@ -14,13 +14,11 @@
 
 ---
 ### If a power cycle of the SRS is needed:
-Log on computer: daq@l0padme1
-Password: work-1
-Directory: data/daq/DAQ/tools
-to power OFF the SRS:
-./power_chamber off
-to power it back ON:
-./power_chamber off
+- `Log on computer`: daq@l0padme1
+- `Password`: work-1
+- `Directory`: data/daq/DAQ/tools
+- `to power OFF the SRS`:    ./power_chamber off
+- `to power it back ON`:     ./power_chamber off
 
 
 ---
