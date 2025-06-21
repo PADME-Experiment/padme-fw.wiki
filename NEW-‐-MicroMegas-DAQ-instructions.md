@@ -40,8 +40,8 @@ NB: this step is needed only if you restart the SRS.
   `/home/daq/MMdaq/acquisition/mmdaq3/MMDAQServer_708/mmdaq3-server/config_2FEC_PADME_BTF/sdc_FEC_15_16APV_TRGVeto_675.txt`  
 - Click on **Download to HW** -> **Check for errors**: every odd (ERROR) column should only contain zeroes  
 - Finished → **OK**  
-- Click on **Acquisition ON**  -> button should become green
-- Click on **Trigger EXTERNAL**  -> button should become green
+- Click on **Acquisition ON**  -> button should become/stay green
+- Click on **Trigger EXTERNAL**  -> button should become/stay green
 - Click on **Disconnect**  
 - **Repeat for the other FEC** with IP `10.0.4.2` 
    NB after the first FEC configuration, all the lights will remain green and on 
