@@ -1,13 +1,13 @@
-### First log in 
-- ssh daq@l0padme6
+### First log in on l0padme6 but using its ip number
+- ssh daq@192.168.60.10
 
 
-### Open the server:
-- cd ~/chamber/MMDAQ3-Source-ROOT6/mmdaq3-server
+### Start the server:
+- cdserver        %Alias to go to the right directory
 - ./mmdaq3-server
 
 ### Open the Browser:
-- cd ~/chamber/MMDAQ3-Source-ROOT6/eventbrowser
+- cdbrowser     %Alias to go to the right directory
 - ./browser --online 
 
 ## Physics Run
