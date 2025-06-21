@@ -32,7 +32,7 @@ NB: this step is needed only if you restart the SRS.
 **To configure SRS:**
 - cd /home/daq/MMdaq/acquisition/SRSDCS.v1.5.4
 - Run: `./SRSDCS` 
-Check the address of the FEC and change it! 
+- Check the address of the FEC and change it! 
 - Address: `10.0.3.2`  
 - Enable expert mode + write the address  
 - Click on **Connect**  
