@@ -124,7 +124,7 @@ Same as for the MM, here you operate the browser that controls the TMM server. I
 2. Start the MM chamber server (terminal window 2)
 3. Launch the MM chamber browser (terminal window 3). It needs time to load properly. Load the configuration and pedestals, set zsup and "Write file". **Do not press start yet!**
 4. Start the TMM chamber server (terminal window 4)
-5. Launch the TMM chamber browser (terminal window 3). It needs time to load properly. Load the configuration and pedestals, set zsup and "Write file". **Do not press start yet!**
+5. Launch the TMM chamber browser (terminal window 5). It needs time to load properly. Load the configuration and pedestals, set zsup and "Write file". **Do not press start yet!**
 6. Check if new_run executed successfully.
 7. Click **Start** in the MM browser (terminal window 3) and TMM browser (terminal window 5). The start button should turn in green. The two servers should have the number of triggers (0 at this moment) and the rotating dash on the last row.
 8. Do start_run in the PADME DAQ (terminal window 1).
