@@ -3,11 +3,11 @@
 
 
 ### Start the server:
-- cdserver        %Alias to go to the right directory
+- **cdserver**  alias to go to the right directory ("/home/daq/chamber/MMDAQ3-Source-ROOT6/mmdaq3-server")
 - ./mmdaq3-server
 
 ### Open the Browser:
-- cdbrowser     %Alias to go to the right directory
+- cdbrowser alias to go to the right directory ("/home/daq/chamber/MMDAQ3-Source-ROOT6/eventbrowser")
 - ./browser --online 
 
 ## Physics Run
