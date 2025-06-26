@@ -3,6 +3,9 @@
 
 
 ### Start the server:
+- log in monitor@l0padme3
+- open a new terminal with *screen -D -R tmm* (with capital D and R, everything else in lower case)
+- open the TMM server in this environment
 - **cdserver**  alias to go to the right directory ("/home/daq/chamber/MMDAQ3-Source-ROOT6/mmdaq3-server")
 - ./mmdaq3-server
 
@@ -37,6 +40,12 @@
   NB: during the configuration for the starting of the run there should pop out some warnings (in orange), don't worry about that
 - Once the run is started, and the trigger is going, click on **“TestBeam_setup_down”** and then on **Readout/Event1D** to check that there is something in all the plots  
 - Go to the server terminal and check that there are **no error messages** that appear during the run  
+
+**To monitor the run:**
+- access to the TMM screen terminal in monitor@l0padme3 
+- screen -D -R tmm
+- look to the counter in the bottom part
+- to close the terminal ctrl+a - d (close and detach)
 
 **To stop the run:**
 - Click on **Stop**  
