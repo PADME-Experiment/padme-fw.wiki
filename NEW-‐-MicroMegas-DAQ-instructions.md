@@ -13,7 +13,7 @@
 - `raw` contains data raw files  
 
 ---
-### If a power cycle of the SRS is needed (Optional):
+### If a power cycle of the SRS is needed (always whenever the chamber DAQ is stuck):
 - `Log on computer`: daq@l0padme1
 - `Directory`: data/daq/DAQ/tools
 - `to power OFF the SRS`:    ./power_chamber off
@@ -53,8 +53,10 @@ NB: this step is needed only if you restart the SRS.
 
   **BEFORE STARTING: before starting the server and open the browser check that there aren't any old browser left open. If there are (also stuck) please kill them before starting new daq.**
 
-**SERVER**: open a new panel in the terminal  
-- command **cdserver** for going into `/home/daq/MMdaq/acquisition/mmdaq3/MMDAQServer_708/mmdaq3-server` directory
+**SERVER**: 
+- log in monitor@l0padme3
+- open a new terminal with *screen -D -R chamber* (with capital D and R, everything else in lower case)
+- open the MM server in this environment- command **cdserver** for going into `/home/daq/MMdaq/acquisition/mmdaq3/MMDAQServer_708/mmdaq3-server` directory
 - Run: `./mmdaq3-server`  
   `MSG:  CDaqServer running...`
 - Then you can open the browser.
@@ -121,6 +123,12 @@ NB: this step is needed only if you restart the SRS.
   NB: during the configuration for the starting of the run there should pop out some warnings (in orange), don't worry about that
 - Once the run is started, and the trigger is going, click on **“TestBeam_setup_down”** and then on **Readout/Event1D** to check that there is something in all the plots  
 - Go to the server terminal and check that there are **no error messages** that appear during the run  
+
+**To monitor the run:**
+- access to the MM chamber screen terminal in monitor@l0padme3 
+- screen -D -R chamber
+- look to the counter in the bottom part
+- to close the terminal ctrl+a - d (close and detach)
 
 **To stop the run:**
 - Click on **Stop**  
