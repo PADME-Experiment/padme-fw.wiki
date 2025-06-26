@@ -1,5 +1,5 @@
 ### First log in on l0padme6 but using its ip number
-- ssh daq@192.168.60.10
+- ssh daq@192.168.60.10 
 
 
 ### Start the server:
