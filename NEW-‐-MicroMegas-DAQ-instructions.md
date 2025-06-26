@@ -54,14 +54,14 @@ NB: this step is needed only if you restart the SRS.
   **BEFORE STARTING: before starting the server and open the browser check that there aren't any old browser left open. If there are (also stuck) please kill them before starting new daq.**
 
 **SERVER**: open a new panel in the terminal  
-- go to `/home/daq/MMdaq/acquisition/mmdaq3/MMDAQServer_708/mmdaq3-server` directory using: **dserver**
+- command **cdserver** for going into `/home/daq/MMdaq/acquisition/mmdaq3/MMDAQServer_708/mmdaq3-server` directory
 - Run: `./mmdaq3-server`  
   `MSG:  CDaqServer running...`
 - Then you can open the browser.
 
 
 **BROWSER**: Open a new panel in the terminal  
-- go to `/home/daq/MMdaq/acquisition/mmdaq3/MMDAQBrowser_726` directory using: **cdbrowser**
+- command **cdbrowser** for going into `/home/daq/MMdaq/acquisition/mmdaq3/MMDAQBrowser_726` directory using: 
 - Run: `./browser --online &`  
 
  
