@@ -1,7 +1,7 @@
 # MM Shifter instruction
 Go to `monitor@l0padme3` (for the password ask Emanuele Leonardi) and open a screen session:
 `screen -D -R chamber`  
-here there shold be a connection to `daq@l0padme2:/home/daq/MMdaq/acquisition/mmdaq3/MMDAQServer_708/mmdaq3-server` with the server running. If not you can start a new run following the instruction in ## Physics Run  
+here there shold be a connection to `daq@l0padme2:/home/daq/MMdaq/acquisition/mmdaq3/MMDAQServer_708/mmdaq3-server` with the server running. If not you can start a new run following the instruction in ##Physics Run  
 
 **Computer**: `daq@l0padme2`  
 **Password**: ask Emanuele Leonardi 
