@@ -1,8 +1,23 @@
 # MM Shifter instruction
-Go to `monitor@l0padme3` (for the password ask Emanuele Leonardi) and open a screen session:
+When taking over the DAQ control, go to `monitor@l0padme3` (for the password ask Emanuele Leonardi) and open a screen session:
 `screen -D -R chamber`  
-here there shold be a connection to `daq@l0padme2:/home/daq/MMdaq/acquisition/mmdaq3/MMDAQServer_708/mmdaq3-server` with the server running. If not you can start a new run following the instruction in ##Physics Run  
+here there shold be a connection to `daq@l0padme2:/home/daq/MMdaq/acquisition/mmdaq3/MMDAQServer_708/mmdaq3-server` with the server running. If not you can start a new run following the instruction in MM DAQ -> PHYSICS RUN below.
+To open the browser for the MM DAQ open a new a window in `daq@l0padme2` and type `cdbrowser` (you should be in `/home/daq/MMdaq/acquisition/mmdaq3/MMDAQBrowser_726`), then run the browser with:
+`./browser --online &`  
+NB: check that there aren't any other browsers open before running a new one. 
+When finishing the shift, before passing the control to the new shifter, close the browser, and detach the screen session with `ctrl+D A`.
 
+# TMM Shifter instruction
+When taking over the DAQ control, go to `monitor@l0padme3` (for the password ask Emanuele Leonardi) and open a screen session:
+`screen -D -R tmm`  
+here there shold be a connection to `daq@192.168.60.10:/home/daq/chamber/MMDAQ3-Source-ROOT6/mmdaq3-server` with the server running. If not you can start a new run following the instruction in TMM DAQ -> PHYSICS RUN below.
+To open the browser for the MM DAQ open a new a window in `daq@192.168.60.10` and type `cdbrowser` (you should be in `/home/daq/chamber/MMDAQ3-Source-ROOT6/eventbrowser), then run the browser with:
+`./browser --online &`  
+NB: check that there aren't any other browsers open before running a new one. 
+When finishing the shift, before passing the control to the new shifter, close the browser, and detach the screen session with `ctrl+D A`.
+
+   
+# DAQ MM
 **Computer**: `daq@l0padme2`  
 **Password**: ask Emanuele Leonardi 
 
