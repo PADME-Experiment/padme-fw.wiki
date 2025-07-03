@@ -36,4 +36,4 @@ $ chmod 400 userkey.pem
 
 Your certificate is now ready.
 
-**Please note**: for the VOMS system to recognize them, the name of the pem-format certificates MUST be **usercert.pem** and **userkey.pem**.
+**Please note**: for the VOMS system to recognize them, the name of the pem-format certificates **MUST** be `usercert.pem` and `userkey.pem`.
