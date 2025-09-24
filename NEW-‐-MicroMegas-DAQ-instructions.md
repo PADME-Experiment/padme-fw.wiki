@@ -61,7 +61,7 @@ NB: this step is needed only if you restart the SRS.
 - Click on **Acquisition ON**  -> button should become/stay green
 - Click on **Trigger EXTERNAL**  -> button should become/stay green
 - Click on **Disconnect**  
-- **Repeat for the other FEC** with IP `10.0.4.2` 
+- **Repeat for the other FEC** with IP `10.0.0.2` 
    NB after the first FEC configuration, all the lights will remain green and on 
 - **Leave this open in this panel of the terminal**  
 
