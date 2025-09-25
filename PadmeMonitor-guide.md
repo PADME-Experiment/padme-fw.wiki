@@ -94,7 +94,7 @@ To restart it:
 > nohup ./OnlineMonitor_wd.sh >>OnlineMonitor_wd.log 2>&1 </dev/zero &
 ```
 ## ChamberMonitor
-**ChamberMonitor** and **SmallChamberMonitor** produce plot related to the new MicroMegas chambers. They runs in real time analyzing the rawdata files while they are written and writing its output directly in the format used by PadmeMonitor.
+**ChamberMonitor** and **SmallChamberMonitor** produce plots related to the new MicroMegas chambers. They runs in real time analyzing the rawdata files while they are written and writing its output directly in the format used by PadmeMonitor.
 
 The service runs under the `monitor` account on `l0padme3`.
 
