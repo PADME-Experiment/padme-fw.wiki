@@ -94,20 +94,22 @@ To restart it:
 > cd /home/monitor/OnlineMonitor
 > nohup ./OnlineMonitor_wd.sh >>OnlineMonitor_wd.log 2>&1 </dev/zero &
 ```
-## ChamberMonitor
-**ChamberMonitor** produces plot related to the new MicroMegas chamber. It runs in real time analyzing the rawdata files while they are written and writing its output directly in the format used by PadmeMonitor.
+## ChamberMonitor and SmallChamberMonitor
+**ChamberMonitor** and **SmallChamberMonitor** produce plot related to the new MicroMegas chambers. They runs in real time analyzing the rawdata files while they are written and writing its output directly in the format used by PadmeMonitor.
 
 The service runs under the `monitor` account on `l0padme3`.
 
-To check if the process is running:
+To check if the processes are running:
 ```
 > ps -fu monitor | grep ChamberMonitor_wd.sh | grep -v grep
 monitor    8726   8045  0 10:01 pts/2    00:00:02 /bin/bash ./ChamberMonitor_wd.sh
+monitor   66255 127148  0 17:25 pts/17   00:00:00 /bin/bash ./SmallChamberMonitor_wd.sh
 ```
-To restart it:
+To restart them:
 ```
 > cd /home/monitor/OnlineMonitor
 > nohup ./ChamberMonitor_wd.sh 1>>ChamberMonitor_wd.log 2>&1 </dev/zero &
+> nohup ./SmallChamberMonitor_wd.sh 1>>SmallChamberMonitor_wd.log 2>&1 </dev/zero &
 ```
 ## DAQStatusServer
 **DAQStatusServer** reports the current status of the DAQ system, including information on the run configuration, the acquired events, the trigger rates, and so on. It also issues warnings and alarms if problems are present.
