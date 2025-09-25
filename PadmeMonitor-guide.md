@@ -13,7 +13,6 @@ Below is the list of all required agents with the commands to check if they are 
 * [ChamberMonitor](#ChamberMonitor)
 * [DAQStatusServer](#DAQStatusServer)
 * [ServerMonitor](#ServerMonitor)
-* [ServerMonitor](#ServerMonitor)
 * [DCS](#DCS)
  
 
