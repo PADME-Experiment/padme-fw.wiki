@@ -2,7 +2,7 @@
 
 These notes serve as a practical guide for operating the PADME target system. The first section describes how to set up the hardware connections, including cabling, power supplies, digitizer, network, and control systems, with illustrative pictures provided where useful. The second section focuses on the currently adopted Ethernet-based control system, detailing its functionalities, software interface, monitoring tools (including camera and position tracking), and usage instructions. The third section explains how to control the target movement using the legacy CAN-USB controller, although this is no longer the standard. 
 
-All the credentials needed are written on the "target pc access" ELog entry of 07.05.2025
+All the credentials needed are written on the "Target pc access" ELog entry from 22.06.2025, #13 in the "Memo" section of the ELog.
 
 ## Table of Contents
 
