@@ -55,13 +55,13 @@ The service runs under the `monitor` account on `l0padme3`.
 
 To check if the process is running:
 ```
-> ps -fu monitor | grep run_t_2022.sh | grep -v grep
-monitor   13833   8045  0 10:26 pts/2    00:00:01 /bin/bash ./run_t_2022.sh
+> ps -fu monitor | grep run_t_2025.sh | grep -v grep
+monitor   13833   8045  0 10:26 pts/2    00:00:01 /bin/bash ./run_t_2025.sh
 ```
 To restart it:
 ```
 > cd /home/monitor/DigiDaq/Trends
-> nohup ./run_t_2022.sh >> run_t_2022.log 2>&1 </dev/zero &
+> nohup ./run_t_2025.sh >> run_t_2025.log 2>&1 </dev/zero &
 ```
 ## OnlineRecoMonitor
 **OnlineRecoMonitor** converts the root histogram files produced by RecoMonitor and Trends to the format used by PadmeMonitor.
