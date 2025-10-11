@@ -93,6 +93,18 @@ To restart it:
 > cd /home/monitor/OnlineMonitor
 > nohup ./OnlineMonitor_wd.sh >>OnlineMonitor_wd.log 2>&1 </dev/zero &
 ```
+If **the OnlineMonitor appears to be stuck**, i.e. the LeadGlass plots are not updated while, e.g., the Chamber plots are, you may try killing the OnlineMonitor watchdog, then the OnlineMonitor process itself, and then restarting the watchdog:
+```
+> ps -fu monitor | grep OnlineMonitor_wd.sh | grep -v grep
+monitor    8726   8045  0 10:01 pts/2    00:00:02 /bin/bash ./OnlineMonitor_wd.sh
+> kill 8726
+[monitor@l0padme3 OnlineMonitor]$ ps -fu monitor | grep '\./OnlineMonitor' | grep -v grep
+monitor   61410  61394  6 09:37 pts/0    00:00:33 ./OnlineMonitor -f -r -I -R run_0080601_20251011_064201 -D /mnt/l1padme2/DAQ/2025/rawdata -c config/OnlineMonitor.cfg -o /home/monitor/PadmeMonitor/watchdir -s run/run_0080601_20251011_064201.stop
+> kill 61410
+> cd /home/monitor/OnlineMonitor
+> nohup ./OnlineMonitor_wd.sh >>OnlineMonitor_wd.log 2>&1 </dev/zero &
+```
+
 ## ChamberMonitor
 **ChamberMonitor** and **SmallChamberMonitor** produce plots related to the new MicroMegas chambers. They runs in real time analyzing the rawdata files while they are written and writing its output directly in the format used by PadmeMonitor.
 
