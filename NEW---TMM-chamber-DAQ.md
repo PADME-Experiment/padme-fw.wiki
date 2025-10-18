@@ -48,6 +48,8 @@
 - to close the terminal ctrl+a - d (close and detach)
 
 **To stop the run:**
+after having stopped the Run_Control
+
 - Click on **Stop**  
 - Click on **Kill Server**  
 - Close the browser  
