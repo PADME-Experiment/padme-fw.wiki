@@ -17,7 +17,7 @@ voms-proxy-init --voms vo.padme.org
 
 The system will ask for your PEM passphrase and will create a proxy certificate which is valid for 12 hours (you can extend it to 24 hours by adding the  `--valid 24:00` option to the command. 24 hours is the maximum validity time for a proxy) and can be used to access all PADME data, both at CNAF and at LNF.
 
-**Important Since December 2025 the VOMS client commands (`voms-proxy-init` and `voms-proxy-info`) need a special environment variable to be set to be able to interact with the vo.padme.org VOMS servers in Padova and Bologna. To set this variable you must edit the `~/.bashrc` file and add this line toward the end of the file:**
+**Important Note: Since December 2025 the VOMS client commands (`voms-proxy-init` and `voms-proxy-info`) need a special environment variable to be set to be able to interact with the vo.padme.org VOMS servers in Padova and Bologna. To set this variable you must edit the `~/.bashrc` file and add this line toward the end of the file:**
 ```
 export VOMS_CLIENTS_JAVA_OPTIONS="-XX:+UseSerialGC -Xmx32m"
 ```
