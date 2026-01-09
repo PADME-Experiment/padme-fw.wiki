@@ -1,6 +1,12 @@
 To access the PADME data you must be logged on a GRID UI node (User Interface).
 
-On the LNF Tier2 site the available UIs are **atlasui, atlaswn170, atlaswn171, atlaswn180**, all of them using CentOS 7. If you need an account on these UIs you can send an email to emanuele.leonardi@roma1.infn.it to request it.
+On the LNF Tier2 site the available UIs are:
+
+AlmaLinux 9: **tier2-ui004**
+
+CentOS 7: **tier2-ui001**, **tier2-ui002**,  **tier2-ui006**
+
+If you need an account on these UIs you can send an email to emanuele.leonardi@roma1.infn.it to request it.
 
 The **padmeui** server is also available but it is reserved for production activities: please contact Emanuele if you need to use it.
 
@@ -10,6 +16,12 @@ voms-proxy-init --voms vo.padme.org
 ```
 
 The system will ask for your PEM passphrase and will create a proxy certificate which is valid for 12 hours (you can extend it to 24 hours by adding the  `--valid 24:00` option to the command. 24 hours is the maximum validity time for a proxy) and can be used to access all PADME data, both at CNAF and at LNF.
+
+**Important Since December 2025 the VOMS client commands (`voms-proxy-init` and `voms-proxy-info`) need a special environment variable to be set to be able to interact with the vo.padme.org VOMS servers in Padova and Bologna. To set this variable you must edit the `~/.bashrc` file and add this line toward the end of the file:**
+```
+export VOMS_CLIENTS_JAVA_OPTIONS="-XX:+UseSerialGC -Xmx32m"
+```
+**Once this is done, you should log out and then log in again to correctly define the variable.**
 
 As explained in [[PADME on the Grid|Padme Grid]], all PADME data are initially stored into the INFN-CNAF tape library where they can be accessed using the GFAL commands (documented [here](https://www.mankier.com/package/gfal2-util-scripts) or [here](https://dmc.web.cern.ch/projects/gfal-2/documentation)) at the URI `srm://storm-fe-archive.cr.cnaf.infn.it:8444/srm/managerv2?SFN=/padmeTape`
 
