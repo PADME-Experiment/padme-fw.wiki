@@ -45,7 +45,7 @@ while the command for same operation but from the LNF Tier2 storage system is:
 ```
 gfal-copy root://atlasse.lnf.infn.it//dpm/lnf.infn.it/home/vo.padme.org/daq/2019/rawdata/run_0000000_20190201_161616/run_0000000_20190201_161616_lvl1_00_178.root file:///tmp/run_0000000_20190201_161616_lvl1_00_178.root
 ```
-To transfer a full run, one can use the [`TransferRun.py`](https://github.com/PADME-Experiment/padme-cdr/wiki/CDR-Tools#transferrun) script available from the [padme-cdr package](https://github.com/PADME-Experiment/padme-cdr).
+To transfer a full run, one can use the [`TransferRun.py`](https://github.com/PADME-Experiment/padme-cdr/wiki/CDR-Tools#transferrun) script available from the [padme-cdr package](https://github.com/PADME-Experiment/padme-cdr). Please contact Emanuele if you need to use these commands.
 
 If files are available at the LNF Tier2 site, they can also be directly accessed from PadmeReco and PadmeAnalysis using the xrootd protocol with URI `root://atlasse.lnf.infn.it//dpm/lnf.infn.it/home/vo.padme.org` and the usual local path. 
 
