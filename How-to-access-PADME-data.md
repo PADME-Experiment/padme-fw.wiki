@@ -2,7 +2,7 @@ To access the PADME data you must be logged on a GRID UI node (User Interface).
 
 On the LNF Tier2 site the available UIs are:
 
-AlmaLinux 9: **tier2-ui004**
+AlmaLinux 9: **tier2-ui003**, **tier2-ui004**
 
 CentOS 7: **tier2-ui001**, **tier2-ui002**,  **tier2-ui006**
 
