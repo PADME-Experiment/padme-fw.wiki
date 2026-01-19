@@ -4,7 +4,9 @@ On the LNF Tier2 site the available UIs are:
 
 AlmaLinux 9: **tier2-ui003**, **tier2-ui004**
 
-CentOS 7: **tier2-ui001**, **tier2-ui002**,  **tier2-ui006**
+CentOS 7: **tier2-ui001**, **tier2-ui002**
+
+An up-to-date list of available UIs can be seen in this [dedicated page](https://confluence.infn.it/spaces/LNFUS/pages/983498763/User-Interfaces+Tier3).
 
 If you need an account on these UIs you can send an email to emanuele.leonardi@roma1.infn.it to request it.
 
