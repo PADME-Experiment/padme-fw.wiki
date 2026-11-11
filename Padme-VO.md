@@ -12,6 +12,22 @@ The PADME experiment's VO is called **vo.padme.org** and is managed via a VOMS (
 
 ### Joining the PADME VO
 
-In order to join ther PADME VO each user must first obtain a GRID-enabled certificate and install it in their browser. Instructions on how to do this depend on the user's home institute. INFN users can refer to [[this page|INFN Grid Certificates]].
+In order to join ther PADME VO you must first obtain a GRID-enabled certificate and install it in your browser. Instructions on how to do this depend on the user's home institute. INFN users can refer to [[this page|INFN Grid Certificates]].
 
-Once the certificate is installed in the browser, the user can go to the [VOMS registration page](https://voms2.cnaf.infn.it:8443/voms/vo.padme.org) using the GRID-enabled certificate for authentication and request to become member of the PADME VO.
+Once the certificate is installed in the browser, the user can go to the IAM registration page to request access to the PADME VO:
+
+1. From your browser (this must be the same browser where you installed the certificate) go to the [INFN IAM login page](https://iam-t1-computing.cloud.cnaf.infn.it/)
+2. Access the site using your INFN AAI credentials (click on INFN AAI button and complete the usual authentication procedure).
+3. If this is your first login to the site, you will be asked to register: verify that all your data are correct, add your Institute (e.g. Roma1) and give “Member of the PADME VO” as the reason to request access.
+4. An email will be sent to you with a link to confirm your identity: look for the email in your inbox or spam folders and click on the link in the email.
+5. Wait for a confirmation email from the IAM administrators that your account has been approved. This usually takes a few hours.
+6. Once the IAM administrators’ email arrives, you will be asked to set a password for your account.
+7. At this point you can go to the IAM login page again and login using the INFN AAI button (don’t use the account/password system).
+8)	Once you are in your IAM Home page, click on the “Link certificate” button in the “X.509 certificates” section.
+9)	Finally, in the “Group requests” section click on the “Join a group” button and on the pop-up window write “vo.padme.org” as group name and “Member of the PADME collaboration” as motivation.
+10)	As soon as your request is approved by the IAM group manager, you will receive an e-mail confirming that you can start using the IAM-based VOMS server.
+11)	You may want to verify the correct functioning of your certificate by logging on a LNF Tier2 UI and issuing the command
+
+voms-proxy-init2 --voms vo.padme.org --vomses /etc/vomses/vo.padme.org-voms-padme.cloud.cnaf.infn.it --valid 288:00
+
+N.B. when the transition to the new system will be completed, the “--vomses /etc/vomses/vo.padme.org-voms-padme.cloud.cnaf.infn.it” will not bee needed anymore.
