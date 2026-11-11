@@ -28,8 +28,8 @@ Assuming that the .p12 certificate file is located in your home directory and is
 $ cd $HOME
 $ mkdir .globus
 $ cd .globus
-$ openssl pkcs12 -clcerts -nokeys  -in $HOME/certs.p12 -out usercert.pem
-$ openssl pkcs12          -nocerts -in $HOME/certs.p12 -out userkey.pem
+$ openssl pkcs12 -clcerts -legacy -nokeys  -in $HOME/certs.p12 -out usercert.pem
+$ openssl pkcs12          -legacy -nocerts -in $HOME/certs.p12 -out userkey.pem
 $ chmod 600 usercert.pem
 $ chmod 400 userkey.pem
 ```
